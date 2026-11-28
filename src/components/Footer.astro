@@ -15,7 +15,6 @@ const navLinks = [
 	{ href: routePath('conseil', lang), label: t('nav.consulting') },
 	{ href: routePath('formation', lang), label: t('nav.training') },
 	// FR-only offer page, no EN/ZH version yet: only listed for lang === 'fr'.
-	{ href: lang === 'fr' ? routePath('diagnosticIA', lang) : undefined, label: 'Diagnostic IA' },
 	{ href: getLocalePath(lang, '/publications'), label: t('nav.publications') },
 	{ href: routePath('recherche', lang), label: t('nav.research') },
 	{ href: routePath('presse', lang), label: t('nav.press') },

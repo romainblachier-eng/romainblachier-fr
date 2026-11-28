@@ -88,6 +88,12 @@
 /zh/blog/tribune-taipei-times  /zh/publications/taipei-times/tribune-taipei-times/  301
 
 # ---------------------------------------------------------------------------
+# Offer page removed (2026-11-28): links already shared land on Conseil
+# ---------------------------------------------------------------------------
+/diagnostic-ia   /conseil  301
+/diagnostic-ia/  /conseil  301
+
+# ---------------------------------------------------------------------------
 # /blog kept as an alias of /publications (catch-all, after the specific rules)
 # ---------------------------------------------------------------------------
 /blog/*      /publications/     301

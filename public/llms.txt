@@ -6,8 +6,9 @@ Près de deux décennies dans le secteur de l'électricité renouvelable, douze 
 
 ## Pages principales
 
-- [Accueil](https://romainblachier.fr/) : présentation, publications récentes, enseignement, contact
+- [Accueil](https://romainblachier.fr/) : présentation, activités et publics, publications récentes, contact
 - [Missions & conseil](https://romainblachier.fr/conseil) : types de missions, étude de cas, cadre d'intervention (via Lapin Bleu SASU)
+- [Formation & enseignement](https://romainblachier.fr/formation) : formats (cours, formations sur mesure, formation d'élus, conférences), thèmes, établissements
 - [Recherche](https://romainblachier.fr/recherche) : gouvernance de la transition électrique, publications à comité de lecture, notes et terrains
 - [Publications](https://romainblachier.fr/publications/) : tribunes et analyses parues en France et à l'international (Le Temps, Taipei Times, Revue Conflits, African Arguments…)
 - [Presse & médias](https://romainblachier.fr/presse) : sujets d'intervention, biographies prêtes à l'emploi, photo, contact direct
