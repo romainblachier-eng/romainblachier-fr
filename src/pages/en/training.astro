@@ -1,0 +1,116 @@
+---
+import Page from '../../layouts/Page.astro';
+import TrainingLogosBand from '../../components/TrainingLogosBand.astro';
+import { teachingInstitutions, upcomingInstitutions, institutionLabel } from '../../data/profile';
+
+const taught = teachingInstitutions.map((i) => institutionLabel(i, 'en'));
+const upcoming = upcomingInstitutions.map((i) => institutionLabel(i, 'en')).join(', ');
+---
+
+<Page
+	title={"Training & teaching"}
+	description={"University and business school courses, bespoke training, training for elected officials, keynotes: energy, geopolitics, Taiwan and the Indo-Pacific. In French, English and Spanish."}
+	lang="en"
+	routeKey="formation"
+>
+	<h1 class="page-title">Training &amp; teaching</h1>
+	<p class="page-lede">Energy, geopolitics, public policy: courses, bespoke training and keynotes, in French, English and Spanish.</p>
+	<div class="page-body ip-split">
+<section class="ip-sec ip-sec--intro">
+<div class="ip-sec-body">
+<p>I have been teaching since 2010 and I design training for audiences that start from very different places: business school students, senior executives, elected officials, public servants. The content changes every time. The method does not: start from their files, show how an energy policy actually gets decided, and leave them something they can use the next day.</p>
+
+<p>Training outside the academic setting is carried by <strong>Lapin Bleu SASU</strong> (Lyon), a registered training provider (NDA 84692485869).</p>
+</div>
+</section>
+
+<section class="ip-sec">
+<h2>Formats</h2>
+<div class="ip-sec-body">
+<div class="ip-cards ip-cards--2">
+<div class="hp-feature ip-card">
+	<h3>Academic teaching</h3>
+	<p>Lectures, tutorials and seminars at French universities and business schools, from Bachelor to Master and executive education. Dissertation supervision and examination panels.</p>
+	<div class="ip-card-foot">
+		<span class="hp-feature-kind">For:</span> programme directors and academic leads.
+	</div>
+</div>
+
+<div class="hp-feature ip-card">
+	<h3>Bespoke training</h3>
+	<p>Modules built on a prior diagnosis: executive seminars, team training, thematic workshops. The content starts from the organization's own files, not from a catalogue.</p>
+	<div class="ip-card-foot">
+		<span class="hp-feature-kind">For:</span> public and private organizations, continuing-education providers.
+	</div>
+</div>
+
+<div class="hp-feature ip-card">
+	<h3>Training for elected officials</h3>
+	<p>Energy, crisis communications, institutional relations and public affairs, drawing on twelve years of executive office in the City and then the Metropolitan area of Lyon.</p>
+	<div class="ip-card-foot">
+		<span class="hp-feature-kind">For:</span> local elected officials and their teams, and the bodies that train them.
+	</div>
+</div>
+
+<div class="hp-feature ip-card">
+	<h3>Keynotes and panels</h3>
+	<p>Energy markets, geopolitics, Taiwan and the Indo-Pacific: keynotes, panel discussions and seminar sessions.</p>
+	<div class="ip-card-foot">
+		<span class="hp-feature-kind">For:</span> companies, institutions, professional associations, events.
+	</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ip-sec">
+<h2>Topics</h2>
+<div class="ip-sec-body">
+<ul class="ip-list">
+<li><strong>Energy.</strong> Energy markets and geopolitics (oil and OPEC+, gas, electricity), the energy transition and energy sovereignty, nuclear power, African energy systems.</li>
+<li><strong>Taiwan and the Indo-Pacific.</strong> Energy security, semiconductors, China-Taiwan relations.</li>
+<li><strong>Public policy.</strong> Comparative political systems, local governance, public affairs and institutional relations, strategic and crisis communications.</li>
+</ul>
+<p>These are the topics of my publications: a course rests on work participants can read. <a href="/en/publications/">See the publications</a>.</p>
+</div>
+</section>
+
+<section class="ip-sec">
+<h2>How a training course is built</h2>
+<div class="ip-sec-body">
+<ul class="ip-list">
+<li><strong>Prior diagnosis.</strong> Who the participants are, where they start from, which files they work on.</li>
+<li><strong>Design.</strong> A programme written for that audience, with cases drawn from its sector and its own files.</li>
+<li><strong>Delivery.</strong> In person or online, in French, English or Spanish.</li>
+</ul>
+</div>
+</section>
+
+<section class="ip-sec">
+<h2>Where I teach</h2>
+<div class="ip-sec-body">
+<ul class="hp-tags">
+	{taught.map((name) => <li class="hp-tag">{name}</li>)}
+</ul>
+<p class="ip-note">Institutions where I have taught since 2010, at different times and for varying durations. Scheduled for 2026-2027: {upcoming}. In addition, an annual guest lecture series in Spanish at the Universidad de Granada.</p>
+<TrainingLogosBand heading="Organizations I train for" />
+</div>
+</section>
+
+<section class="ip-sec">
+<h2>Working framework</h2>
+<div class="ip-sec-body">
+<ul>
+<li>Teaching languages: French, English, Spanish.</li>
+<li>Based in Lyon, working in France and internationally.</li>
+<li>Training carried by Lapin Bleu, a registered training provider.</li>
+</ul>
+
+<p class="ip-note">Need a study or a diagnosis rather than training? See <a href="/en/consulting">consulting assignments</a>.</p>
+
+<p class="ip-actions"><a href="/en/contact" class="btn btn-primary">Ask for a programme →</a></p>
+</div>
+</section>
+
+	</div>
+</Page>

@@ -324,6 +324,15 @@ p { text-wrap: pretty }
 }
 .lang-row a.active { background: var(--ink); border-color: var(--ink); color: #fff }
 
+/* Six links: tighten the row on narrow desktops so nothing wraps or overflows. */
+.nav-link { white-space: nowrap }
+@media (min-width: 960px) and (max-width: 1179px) {
+	.nav-panel { gap: .6rem }
+	.internal-links { gap: 0 }
+	.nav-link { padding: 0 .5rem; font-size: .84rem }
+	.nav-actions { gap: .5rem }
+}
+
 /* Under 960 px the links and actions fold into a panel opened by the toggle. */
 @media (max-width: 959px) {
 	:root { --header-h: 64px }

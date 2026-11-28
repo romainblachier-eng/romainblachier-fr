@@ -21,6 +21,7 @@ export type Lang = keyof typeof ui;
  */
 export const localizedRoutes = {
 	conseil: { fr: '/conseil', en: '/en/consulting' },
+	formation: { fr: '/formation', en: '/en/training' },
 	presse: { fr: '/presse', en: '/en/press' },
 	recherche: { fr: '/recherche', en: '/en/research' },
 	diagnosticIA: { fr: '/diagnostic-ia' },

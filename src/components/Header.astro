@@ -6,12 +6,13 @@ import { routePath, localizedRoutes, type RouteKey } from "../i18n/routes";
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
-// Conseil, Recherche and Presse have no Chinese version yet: routePath returns
+// Conseil, Formation, Recherche and Presse have no Chinese version yet: routePath returns
 // undefined and the link is simply not rendered, rather than pointing at a 404.
 // Home is reached through the name, Contact through the button on the right.
 const navLinks = [
 	{ href: getLocalePath(lang, '/publications'), label: t('nav.publications') },
 	{ href: routePath('conseil', lang), label: t('nav.consulting') },
+	{ href: routePath('formation', lang), label: t('nav.training') },
 	{ href: routePath('recherche', lang), label: t('nav.research') },
 	{ href: routePath('presse', lang), label: t('nav.press') },
 	{ href: getLocalePath(lang, '/a-propos'), label: t('footer.about') },

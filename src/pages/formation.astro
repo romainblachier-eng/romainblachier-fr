@@ -1,0 +1,116 @@
+---
+import Page from '../layouts/Page.astro';
+import TrainingLogosBand from '../components/TrainingLogosBand.astro';
+import { teachingInstitutions, upcomingInstitutions, institutionLabel } from '../data/profile';
+
+const taught = teachingInstitutions.map((i) => institutionLabel(i, 'fr'));
+const upcoming = upcomingInstitutions.map((i) => institutionLabel(i, 'fr')).join(', ');
+---
+
+<Page
+	title={"Formation & enseignement"}
+	description={"Cours en grande école et à l'université, formations sur mesure, formation d'élus, conférences : énergie, géopolitique, Taïwan et Indo-Pacifique. En français, anglais et espagnol."}
+	lang="fr"
+	routeKey="formation"
+>
+	<h1 class="page-title">Formation &amp; enseignement</h1>
+	<p class="page-lede">Énergie, géopolitique, action publique&nbsp;: des cours, des formations sur mesure et des conférences, en français, en anglais et en espagnol.</p>
+	<div class="page-body ip-split">
+<section class="ip-sec ip-sec--intro">
+<div class="ip-sec-body">
+<p>J'enseigne depuis 2010 et je conçois des formations pour des publics qui n'ont pas le même point de départ&nbsp;: étudiants de grande école, cadres dirigeants, élus, agents publics. Le contenu change à chaque fois. La méthode, non&nbsp;: partir de leurs dossiers, montrer comment une politique énergétique se décide vraiment, et laisser de quoi s'en servir le lendemain.</p>
+
+<p>Les formations hors cadre académique sont portées par <strong>Lapin Bleu SASU</strong> (Lyon), organisme de formation déclaré sous le numéro NDA 84692485869.</p>
+</div>
+</section>
+
+<section class="ip-sec">
+<h2>Formats</h2>
+<div class="ip-sec-body">
+<div class="ip-cards ip-cards--2">
+<div class="hp-feature ip-card">
+	<h3>Enseignement académique</h3>
+	<p>Cours magistraux, travaux dirigés et séminaires en grandes écoles et à l'université, du Bachelor au Master et en formation continue. Direction de mémoires et participation aux jurys de soutenance.</p>
+	<div class="ip-card-foot">
+		<span class="hp-feature-kind">Pour&nbsp;:</span> responsables de programme et directions pédagogiques.
+	</div>
+</div>
+
+<div class="hp-feature ip-card">
+	<h3>Formations sur mesure</h3>
+	<p>Modules bâtis sur un diagnostic préalable&nbsp;: séminaires de direction, formations d'équipes, journées thématiques. Le contenu part des dossiers de l'organisation, pas d'un catalogue.</p>
+	<div class="ip-card-foot">
+		<span class="hp-feature-kind">Pour&nbsp;:</span> organisations publiques et privées, organismes de formation continue.
+	</div>
+</div>
+
+<div class="hp-feature ip-card">
+	<h3>Formation d'élus</h3>
+	<p>Énergie, communication de crise, relations institutionnelles et affaires publiques, avec douze ans de mandat exécutif à la Ville puis à la Métropole de Lyon comme point d'appui.</p>
+	<div class="ip-card-foot">
+		<span class="hp-feature-kind">Pour&nbsp;:</span> élus locaux et leurs équipes, organismes de formation d'élus.
+	</div>
+</div>
+
+<div class="hp-feature ip-card">
+	<h3>Conférences et tables rondes</h3>
+	<p>Marchés de l'énergie, géopolitique, Taïwan et Indo-Pacifique&nbsp;: conférences, tables rondes et interventions en séminaire.</p>
+	<div class="ip-card-foot">
+		<span class="hp-feature-kind">Pour&nbsp;:</span> entreprises, institutions, associations professionnelles, événements.
+	</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ip-sec">
+<h2>Thèmes</h2>
+<div class="ip-sec-body">
+<ul class="ip-list">
+<li><strong>Énergie.</strong> Marchés et géopolitique de l'énergie (pétrole et OPEP+, gaz, électricité), transition et souveraineté énergétiques, nucléaire, systèmes énergétiques africains.</li>
+<li><strong>Taïwan et Indo-Pacifique.</strong> Sécurité énergétique, semi-conducteurs, relations Chine-Taïwan.</li>
+<li><strong>Action publique.</strong> Systèmes politiques comparés, gouvernance locale, affaires publiques et relations institutionnelles, communication stratégique et de crise.</li>
+</ul>
+<p>Ces thèmes sont ceux de mes publications&nbsp;: un cours s'appuie sur des travaux que les participants peuvent lire. <a href="/publications/">Voir les publications</a>.</p>
+</div>
+</section>
+
+<section class="ip-sec">
+<h2>Comment se construit une formation</h2>
+<div class="ip-sec-body">
+<ul class="ip-list">
+<li><strong>Diagnostic préalable.</strong> Qui sont les participants, d'où ils partent, sur quels dossiers ils travaillent.</li>
+<li><strong>Conception.</strong> Un programme écrit pour ce public, avec des cas tirés de son secteur et de ses dossiers.</li>
+<li><strong>Animation.</strong> En présentiel ou à distance, en français, en anglais ou en espagnol.</li>
+</ul>
+</div>
+</section>
+
+<section class="ip-sec">
+<h2>Où j'enseigne</h2>
+<div class="ip-sec-body">
+<ul class="hp-tags">
+	{taught.map((name) => <li class="hp-tag">{name}</li>)}
+</ul>
+<p class="ip-note">Établissements où je suis intervenu depuis 2010, à des périodes et sur des durées variables. Programmé pour 2026-2027&nbsp;: {upcoming}. S'y ajoute un cycle invité annuel en espagnol à l'Universidad de Granada.</p>
+<TrainingLogosBand heading="J'interviens comme formateur pour" />
+</div>
+</section>
+
+<section class="ip-sec">
+<h2>Cadre d'intervention</h2>
+<div class="ip-sec-body">
+<ul>
+<li>Langues d'enseignement&nbsp;: français, anglais, espagnol.</li>
+<li>Basé à Lyon, interventions en France et à l'international.</li>
+<li>Formations portées par Lapin Bleu, organisme de formation déclaré.</li>
+</ul>
+
+<p class="ip-note">Un besoin d'étude ou de diagnostic plutôt que de formation&nbsp;? Voir <a href="/conseil">les missions de conseil</a>.</p>
+
+<p class="ip-actions"><a href="/contact" class="btn btn-primary">Demander un programme →</a></p>
+</div>
+</section>
+
+	</div>
+</Page>

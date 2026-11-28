@@ -170,6 +170,7 @@ const publicationsHref = getLocalePath(lang, "/publications/");
 const ntuArticleHref = getLocalePath(lang, "/publications/taipei-times/taipei-times-transition-energetique-taiwan/");
 const conseilHref = routePath("conseil", lang);
 const rechercheHref = routePath("recherche", lang);
+const formationHref = routePath("formation", lang);
 
 // Icônes au trait (même grammaire que Lucide), dessinées en ligne pour ne pas
 // charger de bibliothèque côté client.
@@ -181,17 +182,17 @@ const icons = {
 };
 
 const services = [
-	{ icon: icons.teach, title: t("services.teaching.title"), desc: t("services.teaching.desc"), href: "#formateur", link: t("services.teaching.link") },
-	{ icon: icons.write, title: t("services.writing.title"), desc: t("services.writing.desc"), href: publicationsHref, link: `${t("nav.publications")} →` },
-	{ icon: icons.advise, title: t("services.expertise.title"), desc: t("services.expertise.desc"), href: conseilHref, link: `${t("nav.consulting")} →` },
-	{ icon: icons.research, title: t("services.research.title"), desc: t("services.research.desc"), href: rechercheHref, link: `${t("nav.research")} →` },
+	{ icon: icons.teach, title: t("services.teaching.title"), audience: t("services.teaching.for"), desc: t("services.teaching.desc"), href: formationHref ?? "#formateur", link: t("services.teaching.link") },
+	{ icon: icons.write, title: t("services.writing.title"), audience: t("services.writing.for"), desc: t("services.writing.desc"), href: publicationsHref, link: `${t("nav.publications")} →` },
+	{ icon: icons.advise, title: t("services.expertise.title"), audience: t("services.expertise.for"), desc: t("services.expertise.desc"), href: conseilHref, link: `${t("nav.consulting")} →` },
+	{ icon: icons.research, title: t("services.research.title"), audience: t("services.research.for"), desc: t("services.research.desc"), href: rechercheHref, link: `${t("nav.research")} →` },
 ];
 
 const formats = [
 	{ title: t("formateur.academic.title"), desc: t("formateur.academic.desc") },
 	{ title: t("formateur.custom.title"), desc: t("formateur.custom.desc") },
 	{ title: t("formateur.elus.title"), desc: t("formateur.elus.desc") },
-	{ title: t("formateur.notes.title"), desc: t("formateur.notes.desc") },
+	{ title: t("formateur.talks.title"), desc: t("formateur.talks.desc") },
 ];
 
 const stats = [
@@ -216,7 +217,7 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 						{t("hero.cta")}
 						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={arrow} />
 					</a>
-					<a class="btn btn-outline" href={publicationsHref}>{t("hero.secondary")}</a>
+					<a class="btn btn-outline" href="#services">{t("hero.secondary")}</a>
 				</div>
 			</div>
 			<figure class="hp-hero-portrait">
@@ -253,6 +254,35 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 	<section class="hp-press" aria-label={copy.pressLabel}>
 		<p class="hp-press-label">{copy.pressLabel}</p>
 		<MediaLogosBand />
+	</section>
+
+	<!-- Ce que je fais -->
+	<section class="hp-section hp-services" id="services" aria-labelledby="hp-services-title">
+		<div class="hp-wrap">
+			<div class="hp-head hp-head--split reveal">
+				<div>
+					<p class="hp-overline">{copy.servicesOverline}</p>
+					<h2 class="hp-title" id="hp-services-title">{t("services.title")}</h2>
+				</div>
+				<p class="hp-intro">{t("services.intro")}</p>
+			</div>
+			<ol class="hp-services-grid">
+				{services.map((s, i) => (
+					<li class="hp-service reveal">
+						<div class="hp-service-top">
+							<span class="hp-service-icon">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={s.icon} />
+							</span>
+							<span class="hp-service-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+						</div>
+						<h3>{s.title}</h3>
+						<p class="hp-service-for"><span>{t("services.for")}</span> {s.audience}</p>
+						<p>{s.desc}</p>
+						{s.href && <a class="link-arrow" href={s.href}>{s.link}</a>}
+					</li>
+				))}
+			</ol>
+		</div>
 	</section>
 
 	<!-- À la une -->
@@ -318,35 +348,7 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 		</section>
 	)}
 
-	<!-- Ce que je fais -->
-	<section class="hp-section hp-services" aria-labelledby="hp-services-title">
-		<div class="hp-wrap">
-			<div class="hp-head hp-head--split reveal">
-				<div>
-					<p class="hp-overline">{copy.servicesOverline}</p>
-					<h2 class="hp-title" id="hp-services-title">{t("services.title")}</h2>
-				</div>
-				<p class="hp-intro">{t("services.intro")}</p>
-			</div>
-			<ol class="hp-services-grid">
-				{services.map((s, i) => (
-					<li class="hp-service reveal">
-						<div class="hp-service-top">
-							<span class="hp-service-icon">
-								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={s.icon} />
-							</span>
-							<span class="hp-service-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
-						</div>
-						<h3>{s.title}</h3>
-						<p>{s.desc}</p>
-						{s.href && <a class="link-arrow" href={s.href}>{s.link}</a>}
-					</li>
-				))}
-			</ol>
-		</div>
-	</section>
-
-	<!-- Expertise & formation -->
+	<!-- Formation & enseignement -->
 	<section class="hp-section hp-training" id="formateur" aria-labelledby="hp-training-title">
 		<div class="hp-wrap">
 			<div class="hp-head hp-head--split reveal">
@@ -384,6 +386,7 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 			<div class="hp-training-logos">
 				<TrainingLogosBand heading={t("formateur.clients")} />
 			</div>
+			{formationHref && <p class="hp-training-more"><a class="link-arrow" href={formationHref}>{t("formateur.cta")}</a></p>}
 		</div>
 	</section>
 
