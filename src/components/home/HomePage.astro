@@ -40,14 +40,14 @@ const copy = {
 			{ kind: t("alaune.kind.journal"), source: "La Revue de l'Énergie", text: "« La fenêtre de rente : la sortie émirienne de l'OPEP+ comme aboutissement », n° 685 (2026/4), p. 48-62", href: CAIRN, link: "Lire sur Cairn →" },
 			{ kind: t("alaune.kind.conference"), source: t("alaune.conference.title"), text: t("alaune.conference.topic"), href: AIEE, link: t("alaune.conference.link") },
 		],
-		// Conférence invitée NTU du 1er décembre 2026 : à retirer après cette date (elle reste dans
-		// la liste des conférences de la page Recherche). Source : échanges avec Stephen M. Griffith
-		// et lettre d'invitation des 10-11 novembre 2026.
+		// Communications retenues pour 2027 (remplace la conférence NTU du 1er décembre 2026, qui
+		// reste dans la liste de la page Recherche). Sources : courriel du CTHS du 1er décembre 2026
+		// et courriel des World Sustainable Energy Days du 2 décembre 2026. À revoir après mai 2027.
 		next: {
-			kind: "Prochaine intervention · mardi 1er décembre 2026",
-			source: "National Taiwan University",
-			text: "Conférence invitée, en ligne et en anglais, dans le cours « Decarbonization Strategies » de Stephen M. Griffith (département des sciences de l'atmosphère). Les étudiants auront lu et discuté mon article du Taipei Times sur la transition énergétique de Taïwan ; je le prolonge avec la demande industrielle et le réseau électrique.",
-			link: "L'article lu en cours →",
+			kind: "À venir · 2027",
+			source: "Deux communications retenues",
+			text: "Aux World Sustainable Energy Days (Wels, Autriche, 2-5 mars 2027), un poster qui compare la France et Taïwan face aux nouvelles demandes de raccordement sur des réseaux électriques saturés. Au 151e Congrès national des sociétés historiques et scientifiques (CTHS, Lyon, 12-14 mai 2027), une communication sur le « bouclier de silicium » à l'épreuve de la vulnérabilité électrique taïwanaise.",
+			link: "Les conférences →",
 		},
 		proofLabel: "Repères",
 		pressLabel: "Dans la presse",
@@ -77,10 +77,10 @@ const copy = {
 			{ kind: t("alaune.kind.conference"), source: t("alaune.conference.title"), text: t("alaune.conference.topic"), href: AIEE, link: t("alaune.conference.link") },
 		],
 		next: {
-			kind: "Upcoming talk · Tuesday 1 December 2026",
-			source: "National Taiwan University",
-			text: "Guest lecture, online and in English, in the Decarbonization Strategies course taught by Stephen M. Griffith (Department of Atmospheric Sciences). Students will have read and discussed my Taipei Times article on Taiwan's energy transition; I take it further, to industrial demand and the power grid.",
-			link: "The article read in class →",
+			kind: "Upcoming · 2027",
+			source: "Two papers accepted",
+			text: "At the World Sustainable Energy Days (Wels, Austria, 2–5 March 2027), a poster comparing how France and Taiwan handle new grid connection requests on saturated power grids. At the 151st National Congress of Historical and Scientific Societies (CTHS, Lyon, 12–14 May 2027), a paper on Taiwan's “silicon shield” and its electricity vulnerability.",
+			link: "Talks and conferences →",
 		},
 		proofLabel: "Key facts",
 		pressLabel: "In the press",
@@ -110,10 +110,10 @@ const copy = {
 			{ kind: t("alaune.kind.conference"), source: t("alaune.conference.title"), text: t("alaune.conference.topic"), href: AIEE, link: t("alaune.conference.link") },
 		],
 		next: {
-			kind: "近期活動 · 2026 年 12 月 1 日（週二）",
-			source: "國立臺灣大學",
-			text: "應大氣科學系 Stephen M. Griffith 老師之邀，以英語線上客座演講，課程為「Decarbonization Strategies」。學生將先閱讀並討論我在《台北時報》談台灣能源轉型的文章；我會在此基礎上，進一步談產業用電需求與電網。",
-			link: "課堂閱讀的文章 →",
+			kind: "近期活動 · 2027 年",
+			source: "兩篇論文獲接受",
+			text: "世界永續能源日（World Sustainable Energy Days，奧地利韋爾斯，2027 年 3 月 2–5 日）：海報論文，比較法國與臺灣如何因應飽和電網上的新增併網需求。第 151 屆法國全國歷史與科學學會大會（CTHS，里昂，2027 年 5 月 12–14 日）：論文探討臺灣的「矽盾」及其電力脆弱性。",
+			link: "了解更多 →",
 		},
 		proofLabel: "重點",
 		pressLabel: "媒體",
@@ -166,9 +166,10 @@ const proof: { label: TagKey; value: TagKey; href?: string }[] = [
 // et HAL), à la demande de Romain (12/11/2026).
 
 const publicationsHref = getLocalePath(lang, "/publications/");
-const ntuArticleHref = getLocalePath(lang, "/publications/taipei-times/taipei-times-transition-energetique-taiwan/");
 const conseilHref = routePath("conseil", lang);
 const rechercheHref = routePath("recherche", lang);
+// Lien du bloc « À venir » : la page Recherche, ou À propos là où elle n'existe pas (zh).
+const nextHref = rechercheHref ?? getLocalePath(lang, "/a-propos/");
 const formationHref = routePath("formation", lang);
 
 // Icônes au trait (même grammaire que Lucide), dessinées en ligne pour ne pas
@@ -296,7 +297,7 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 				<p class="hp-feature-kind">{copy.next.kind}</p>
 				<h3 class="hp-feature-source">{copy.next.source}</h3>
 				<p class="hp-feature-text">{copy.next.text}</p>
-				<a class="link-arrow" href={ntuArticleHref}>{copy.next.link}</a>
+				<a class="link-arrow" href={nextHref}>{copy.next.link}</a>
 			</article>
 			<div class="hp-featured-grid">
 				{copy.featured.map((item) => (
