@@ -41,6 +41,7 @@ const MEDIA_OPTIONS = [
   { value: "les-echos", label: "Les Echos" },
   { value: "domino-theory", label: "Domino Theory" },
   { value: "african-energy", label: "African Energy" },
+  { value: "gabonreview", label: "Gabonreview" },
 ];
 
 // Champs communs aux trois collections de publications (FR / EN / ZH).
