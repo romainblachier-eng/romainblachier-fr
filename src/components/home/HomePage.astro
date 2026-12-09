@@ -6,6 +6,8 @@
 import "../../styles/home.css";
 import { Image } from "astro:assets";
 import portrait from "../../assets/portrait.jpg";
+import interVisual from "../../assets/france-inter-un-jour-dans-le-monde.webp";
+import interLogo from "../../assets/france-inter-logo.svg";
 import conferencePhoto from "../../assets/conference-france-taiwan-2026.jpg";
 import MediaLogosBand from "../MediaLogosBand.astro";
 import ContactForm from "../ContactForm.astro";
@@ -31,9 +33,12 @@ const AIEE = "https://www.aieesymposium.eu/";
 // Page de correspondant sur le site d'African Energy (rubrique « Our staff »).
 const AFRICAN_ENERGY_STAFF = "https://www.africa-energy.com/about-african-energy/staff-romain-blachier";
 
+const FRANCE_INTER = "https://www.radiofrance.fr/franceinter/podcasts/l-invite-d-un-jour-dans-le-monde/l-invite-d-un-jour-dans-le-monde-du-mercredi-09-decembre-2026-1323373";
+
 type TagKey = Parameters<typeof t>[0];
 const copy = {
 	fr: {
+		podcast: { kind: 'Podcast · 9 décembre 2026', title: '« La Chine installe près de la moitié des centrales nucléaires dans le monde »', text: 'Invité de Fabienne Sintes dans « Un jour dans le monde » sur France Inter : pourquoi y a-t-il un retour du nucléaire ?', link: 'Écouter l’émission (16 min) →', alt: 'Visuel France Inter : Romain Blachier, invité d’« Un jour dans le monde » de Fabienne Sintes, à 18h20' },
 		featured: [
 			{ kind: t("alaune.kind.tribune"), source: "Les Echos", text: "Affaire Mbappé : « Les ligues et les clubs devraient appliquer aux recettes chinoises une décote pour risque politique, comme le fait un investisseur dans un pays instable »", href: LES_ECHOS, link: "Lire la tribune →" },
 			{ kind: t("alaune.kind.tribune"), source: "Le Monde", text: "« Centrales nucléaires à l'arrêt : le scénario combinant canicule durable, eau trop chaude et baisse des débits met à mal le parc français »", href: LE_MONDE, link: "Lire la tribune →" },
@@ -70,6 +75,7 @@ const copy = {
 		topics: ["tag.energy_markets", "tag.geopolitics", "tag.oil", "tag.africa", "tag.taiwan", "tag.nuclear", "tag.transition", "tag.renewables", "tag.sovereignty"],
 	},
 	en: {
+		podcast: { kind: 'Podcast · 9 December 2026', title: '“China is building nearly half of the world’s nuclear power plants”', text: 'Guest of Fabienne Sintes on “Un jour dans le monde”, France Inter: why is nuclear power making a comeback?', link: 'Listen to the programme (16 min, in French) →', alt: 'France Inter visual: Romain Blachier, guest on Fabienne Sintes’s “Un jour dans le monde” at 6:20 pm' },
 		featured: [
 			{ kind: t("alaune.kind.tribune"), source: "Les Echos", text: "The Mbappé affair: \"Leagues and clubs should apply a political-risk discount to Chinese revenue, as an investor does in an unstable country\"", href: LES_ECHOS, link: "Read the op-ed (in French) →" },
 			{ kind: t("alaune.kind.tribune"), source: "Le Monde", text: "\"Nuclear reactors shut down: the combination of a lasting heatwave, water that is too warm and falling river flows is straining the French fleet\"", href: LE_MONDE, link: "Read the op-ed (in French) →" },
@@ -103,6 +109,7 @@ const copy = {
 		topics: ["tag.energy_markets", "tag.geopolitics", "tag.oil", "tag.africa", "tag.taiwan", "tag.nuclear", "tag.transition", "tag.renewables", "tag.sovereignty"],
 	},
 	zh: {
+		podcast: { kind: 'Podcast · 2026 年 12 月 9 日', title: '〈全球近半數核電機組由中國興建〉', text: '受邀於法國國際廣播電台（France Inter）Fabienne Sintes 主持的節目《Un jour dans le monde》：核能為何回歸？', link: '收聽節目（16 分鐘，法語）→', alt: 'France Inter 節目宣傳圖：Romain Blachier 受邀上《Un jour dans le monde》' },
 		featured: [
 			{ kind: t("alaune.kind.tribune"), source: "《回聲報》Les Echos", text: "姆巴佩事件：〈聯賽與球會應對中國收入計入政治風險折價，一如投資人面對不穩定國家〉", href: LES_ECHOS, link: "閱讀全文（法文）→" },
 			{ kind: t("alaune.kind.tribune"), source: "《世界報》Le Monde", text: "〈核電機組停機：持續熱浪、水溫過高與河川流量下降的疊加情境，正衝擊法國核電機隊〉", href: LE_MONDE, link: "閱讀全文（法文）→" },
@@ -136,6 +143,7 @@ const copy = {
 		topics: ["tag.energy_markets", "tag.geopolitics", "tag.oil", "tag.africa", "tag.taiwan", "tag.nuclear", "tag.transition", "tag.sovereignty"],
 	},
 }[lang] as {
+	podcast: { kind: string; title: string; text: string; link: string; alt: string };
 	featured: { kind: string; source: string; text: string; href: string; link: string }[];
 	next: { kind: string; source: string; text: string; link: string };
 	proofLabel: string;
@@ -256,6 +264,24 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 	<section class="hp-press" aria-label={copy.pressLabel}>
 		<p class="hp-press-label">{copy.pressLabel}</p>
 		<MediaLogosBand />
+	</section>
+
+	<!-- Passage radio mis en avant -->
+	<section class="hp-section hp-podcast" aria-labelledby="hp-podcast-title">
+		<div class="hp-wrap">
+			<article class="hp-podcast-card reveal">
+				<a class="hp-podcast-visual" href={FRANCE_INTER} target="_blank" rel="noopener noreferrer">
+					<Image src={interVisual} alt={copy.podcast.alt} widths={[420, 640, 960]} sizes="(max-width: 859px) 90vw, 420px" />
+				</a>
+				<div class="hp-podcast-body">
+					<Image class="hp-podcast-logo" src={interLogo} alt="France Inter" width={64} height={64} />
+					<p class="hp-feature-kind">{copy.podcast.kind}</p>
+					<h2 class="hp-podcast-title" id="hp-podcast-title">{copy.podcast.title}</h2>
+					<p>{copy.podcast.text}</p>
+					<a class="btn btn-primary" href={FRANCE_INTER} target="_blank" rel="noopener noreferrer">{copy.podcast.link}</a>
+				</div>
+			</article>
+		</div>
 	</section>
 
 	<!-- Ce que je fais -->

@@ -41,6 +41,7 @@ const MEDIA_OPTIONS = [
   { value: "les-echos", label: "Les Echos" },
   { value: "domino-theory", label: "Domino Theory" },
   { value: "african-energy", label: "African Energy" },
+  { value: "france-inter", label: "France Inter" },
   { value: "gabonreview", label: "Gabonreview" },
   { value: "gabon-media-time", label: "Gabon Media Time" },
 ];

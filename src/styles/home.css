@@ -233,6 +233,17 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 }
 
 /* À la une */
+.hp-podcast-card {
+	display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem);
+	align-items: center; padding: clamp(1rem, 3vw, 2rem);
+	border: 1px solid var(--line-strong); border-radius: 16px; box-shadow: var(--shadow-md); background: #fff;
+}
+.hp-podcast-visual img { display: block; width: 100%; height: auto; border-radius: 10px }
+.hp-podcast-body { display: flex; flex-direction: column; align-items: flex-start; gap: .9rem }
+.hp-podcast-logo { border-radius: 8px }
+.hp-podcast-title { font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.2; margin: 0 }
+@media (max-width: 859px) { .hp-podcast-card { grid-template-columns: minmax(0, 1fr) } }
+
 .hp-featured { padding-top: 0 }
 .hp-featured .hp-head { margin-bottom: 1.25rem }
 .hp-featured-grid {
