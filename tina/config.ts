@@ -42,6 +42,7 @@ const MEDIA_OPTIONS = [
   { value: "domino-theory", label: "Domino Theory" },
   { value: "african-energy", label: "African Energy" },
   { value: "gabonreview", label: "Gabonreview" },
+  { value: "gabon-media-time", label: "Gabon Media Time" },
 ];
 
 // Champs communs aux trois collections de publications (FR / EN / ZH).
