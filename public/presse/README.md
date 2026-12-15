@@ -1,11 +1,10 @@
 # Portraits presse
 
-Deux fichiers sont servis par les pages `/presse` et `/en/press` :
+Deux fichiers sont servis par les pages `/presse` et `/en/press`, tous deux en
+1080 × 1350 px, photos Mark Holdefehr (crédit incrusté, à conserver) :
 
-- `romain-blachier-portrait.jpg` : portrait principal, de face, bras croisés.
-  1080 × 1350 px, photo Mark Holdefehr (crédit incrusté, à conserver).
-- `romain-blachier-portrait-2.jpg` : portrait de trois quarts, regard de côté.
-  724 × 1086 px.
+- `romain-blachier-portrait.jpg` : portrait principal, en costume, bras croisés.
+- `romain-blachier-portrait-2.jpg` : portrait rapproché, chemise noire.
 
 Ces formats conviennent à un usage web éditorial. Pour un tirage papier, une
 rédaction demandera le fichier d'origine du photographe (≥ 2000 px de large) — à
