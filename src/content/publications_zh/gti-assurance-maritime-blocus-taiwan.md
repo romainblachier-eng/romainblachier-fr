@@ -9,7 +9,7 @@ pubDate: 2026-10-14T12:00:00.000Z
 heroImage: '../../assets/global-taiwan-institute-logo.png'
 ---
 
-我在**[Global Taiwan Brief](https://globaltaiwan.org/2026/10/before-the-blockade/)**——華盛頓智庫全球台灣研究所（Global Taiwan Institute）的刊物——發表分析：**〈Before the Blockade: Marine Insurance's Relevance to Taiwan's Energy Lifeline〉**，即「封鎖之前：海上保險與台灣能源命脈」。文章刊於 2026 年 10 月 14 日（第 11 卷第 17 期）。
+我在《**[Global Taiwan Brief](https://globaltaiwan.org/2026/10/before-the-blockade/)**》——華盛頓智庫全球台灣研究所（Global Taiwan Institute）的刊物——發表分析：**〈Before the Blockade: Marine Insurance's Relevance to Taiwan's Energy Lifeline〉**，即「封鎖之前：海上保險與台灣能源命脈」。文章刊於 2026 年 10 月 14 日（第 11 卷第 17 期）。
 
 ## 論點
 

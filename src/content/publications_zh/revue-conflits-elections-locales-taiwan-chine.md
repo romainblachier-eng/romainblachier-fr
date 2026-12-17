@@ -9,7 +9,7 @@ pubDate: 2026-12-01T07:50:00.000Z
 heroImage: '../../assets/revue-conflits-logo.jpg'
 ---
 
-我在**[《Revue Conflits》](https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/)**發表文章〈Élections locales à Taïwan : les enjeux pour la Chine〉（台灣地方選舉：對中國的意義），刊於 2026 年 12 月 1 日。
+我在《**[Revue Conflits](https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/)**》發表文章〈Élections locales à Taïwan : les enjeux pour la Chine〉（台灣地方選舉：對中國的意義），刊於 2026 年 12 月 1 日。
 
 在 11 月 28 日的地方選舉中，北京願意對話的國民黨，在原本執政的十四個縣市中失去六個，賴清德總統所屬的民進黨因而受益。這是 2014 年以來，選民首次懲罰在野黨，而非總統所屬陣營。我認為這是北京的挫敗：北京寄望於鄭麗文領導的國民黨，習近平並在 4 月接見了她。我也引用一項 2020 年進行、刊登於《美國政治學評論》的實驗，說明過於明顯的親北京管道雖能拉攏部分選民，卻會讓最有戒心的人更加疏遠。
 

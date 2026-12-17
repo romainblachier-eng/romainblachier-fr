@@ -9,7 +9,7 @@ pubDate: 2026-10-13T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'
 ---
 
-我在**[Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/10/13/2003865856)**發表分析〈Taiwan’s nuclear restart faces an environmental review dispute〉，刊於 2026 年 10 月 13 日專題（Features）版第 12 版。
+我在《**[Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/10/13/2003865856)**》發表分析〈Taiwan’s nuclear restart faces an environmental review dispute〉，刊於 2026 年 10 月 13 日專題（Features）版第 12 版。
 
 9 月 24 日，核能安全委員會（核安會）核准台電為馬鞍山核能電廠提出的再運轉計畫；後續仍有工程與檢查要完成，經濟部長認為最快也要 2028 年才可能重啟。本文探討一個尚無定論的問題：電廠重啟前，是否必須進行環境影響評估？環境部認為不必，部分團體與法律學者則持相反看法，而環評法的相關認定標準對執照更新隻字未提。比利時的先例：歐盟法院在 2019 年要求 Doel 1、2 號機延役須先進行評估，延役之後訴訟仍未停止。
 

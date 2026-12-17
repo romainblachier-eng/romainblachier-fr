@@ -9,7 +9,7 @@ pubDate: 2026-08-02T08:00:00.000Z
 heroImage: '../../assets/african-arguments-logo.svg'
 ---
 
-評論發表於**[African Arguments](https://africanarguments.org)**，非洲政治、經濟與社會議題的重要英語評論平台。
+評論發表於《**[African Arguments](https://africanarguments.org)**》，非洲政治、經濟與社會議題的重要英語評論平台。
 
 ## 摘要
 

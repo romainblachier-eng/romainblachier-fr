@@ -8,7 +8,7 @@ description: "在中央廣播電臺節目《Taiwan vs. the World》中受訪，�
 pubDate: 2026-06-13T12:00:00.000Z
 ---
 
-我受邀參與 Julien Oeuillet 在**中央廣播電臺（Radio Taiwan International）**主持的節目 **[Taiwan vs. the World](https://www.rti.org.tw/en/programnews?uid=4&pid=106416)**。中央廣播電臺是台灣的國家對外公共廣播電臺，自台北以約十五種語言向全球播送，是台灣對國際發聲的主要管道——從台灣的視角報導新聞、社會與國際事務。
+我受邀參與 Julien Oeuillet 在**中央廣播電臺**（Radio Taiwan International）主持的節目 **[Taiwan vs. the World](https://www.rti.org.tw/en/programnews?uid=4&pid=106416)**。中央廣播電臺是台灣的國家對外公共廣播電臺，自台北以約十五種語言向全球播送，是台灣對國際發聲的主要管道——從台灣的視角報導新聞、社會與國際事務。
 
 ## 主題：城市對城市外交
 
