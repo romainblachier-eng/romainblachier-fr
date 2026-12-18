@@ -88,6 +88,12 @@ const publicationFields = [
   },
   {
     type: "string",
+    name: "youtubeId",
+    label: "Vidéo YouTube (identifiant de 11 caractères, après « v= »)",
+    description: "Facultatif. La vidéo se lit dans la fiche ; l'image principale sert de vignette.",
+  },
+  {
+    type: "string",
     name: "description",
     label: "Description (SEO)",
     required: true,

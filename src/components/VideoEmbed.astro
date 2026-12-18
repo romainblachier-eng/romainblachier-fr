@@ -1,0 +1,60 @@
+---
+// Vidéo YouTube intégrée. Seule une image du site s'affiche au chargement : le
+// lecteur (youtube-nocookie.com) n'est appelé qu'au clic, donc aucun script ni
+// cookie tiers avant. Sans JavaScript, le clic ouvre la vidéo sur YouTube.
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+	id: string;
+	title: string;
+	poster: ImageMetadata;
+	alt: string;
+	lang?: string;
+	sizes?: string;
+}
+const { id, title, poster, alt, lang = 'fr', sizes = '(max-width: 859px) 90vw, 680px' } = Astro.props;
+const play = { fr: 'Lire la vidéo', en: 'Play the video', zh: '播放影片' }[lang] ?? 'Lire la vidéo';
+---
+
+<div class="video-embed">
+	<a href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noopener" data-youtube={id} data-title={title} aria-label={`${play} : ${title}`}>
+		<Image src={poster} alt={alt} widths={[420, 640, 960, 1280]} sizes={sizes} />
+		<span class="video-embed-play" aria-hidden="true">
+			<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a.6.6 0 0 0 .92.5l10.2-6.5a.6.6 0 0 0 0-1L8.92 5a.6.6 0 0 0-.92.5z"/></svg>
+		</span>
+	</a>
+</div>
+
+<style>
+	.video-embed { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: var(--night) }
+	.video-embed a { display: block; width: 100%; height: 100% }
+	.video-embed a:focus-visible { outline: 3px solid var(--spark); outline-offset: -3px }
+	.video-embed img { display: block; width: 100%; height: 100%; margin: 0; object-fit: cover; border-radius: 0 }
+	.video-embed-play {
+		/* En bas à gauche, pour ne pas masquer le visage au centre de l'image. */
+		position: absolute; left: clamp(.75rem, 3%, 1.5rem); bottom: clamp(.75rem, 3%, 1.5rem); width: clamp(52px, 11%, 72px); aspect-ratio: 1; border-radius: 50%;
+		display: grid; place-items: center; color: #fff; background: rgba(11, 27, 43, .82);
+		box-shadow: 0 6px 24px rgba(0, 0, 0, .35); transition: background .2s;
+	}
+	.video-embed-play svg { width: 48%; height: 48% }
+	.video-embed a:hover .video-embed-play { background: var(--accent-warm) }
+	.video-embed :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0 }
+</style>
+
+<script>
+	document.querySelectorAll<HTMLAnchorElement>('a[data-youtube]').forEach((link) => {
+		link.addEventListener('click', (e) => {
+			if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+			e.preventDefault();
+			const frame = document.createElement('iframe');
+			frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.youtube}?autoplay=1&rel=0&playsinline=1`;
+			frame.title = link.dataset.title ?? '';
+			frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+			frame.allowFullscreen = true;
+			frame.referrerPolicy = 'strict-origin-when-cross-origin';
+			link.replaceWith(frame);
+			frame.focus();
+		});
+	});
+</script>

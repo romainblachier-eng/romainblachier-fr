@@ -4,6 +4,7 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
+import VideoEmbed from '../components/VideoEmbed.astro';
 import { getLangFromUrl, useTranslations, getLocalePath } from '../i18n/utils';
 
 interface Props {
@@ -15,12 +16,13 @@ interface Props {
 	media: string;
 	mediaSlug: string;
 	lienCanonique?: string;
+	youtubeId?: string;
 	chapo?: string;
 	kind?: string;
 	lang?: string;
 }
 
-const { title, description, pubDate, updatedDate, heroImage, media, mediaSlug, lienCanonique, chapo, kind } = Astro.props;
+const { title, description, pubDate, updatedDate, heroImage, media, mediaSlug, lienCanonique, youtubeId, chapo, kind } = Astro.props;
 const lang = Astro.props.lang || getLangFromUrl(Astro.url);
 const t = useTranslations(lang as 'fr' | 'en' | 'zh');
 const htmlLang = lang === 'zh' ? 'zh-Hant' : lang;
@@ -58,6 +60,7 @@ const breadcrumbSchema = {
 			.title h1 { margin: 0 0 0.5em 0; font-size: clamp(1.9rem, 4vw, 2.75rem); line-height: 1.15; letter-spacing: -.02em; }
 			.media-badge { display: inline-block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: rgb(var(--gray)); margin-bottom: 0.5em; }
 			.chapo { font-size: 1.15rem; color: rgb(var(--gray)); font-weight: 500; text-align: center; max-width: 640px; margin: 0 auto 1em; }
+			.video { margin: 0 0 1.75em; }
 			.date { margin-bottom: 0.5em; color: rgb(var(--gray)); }
 			.cta-external { display: block; width: 720px; max-width: calc(100% - 2em); margin: 1.5em auto; text-align: center; }
 			.print-only { margin: 0; font-size: 0.95rem; color: rgb(var(--gray)); }
@@ -73,7 +76,7 @@ const breadcrumbSchema = {
 			</nav>
 			<article>
 				<div class="hero-image">
-					{heroImage && <Image width={1020} height={510} src={heroImage} alt={title} />}
+					{heroImage && !youtubeId && <Image width={1020} height={510} src={heroImage} alt={title} />}
 				</div>
 				<div class="prose">
 					<div class="title">
@@ -83,11 +86,14 @@ const breadcrumbSchema = {
 						{chapo && <p class="chapo">{chapo}</p>}
 						<hr />
 					</div>
+					{youtubeId && heroImage && (
+						<div class="video"><VideoEmbed id={youtubeId} title={title} poster={heroImage} alt={title} lang={lang} /></div>
+					)}
 					<slot />
 				</div>
 				<div class="cta-external">
 					{lienCanonique
-						? <a href={lienCanonique} target="_blank" rel="noopener nofollow">{t('publications.external')} : {media} ↗</a>
+						? <a href={lienCanonique} target="_blank" rel="noopener nofollow">{youtubeId ? t('publications.watch') : `${t('publications.external')} : ${media}`} ↗</a>
 						: <p class="print-only">{t('publications.print_only')}</p>}
 				</div>
 			</article>

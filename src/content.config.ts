@@ -17,6 +17,8 @@ const publicationSchema = ({ image }: { image: Function }) =>
 		mediaSlug: z.string(),
 		// Optional: some pieces run in print only and have no online source URL.
 		lienCanonique: z.string().url().optional(),
+		// Identifiant d'une vidéo YouTube, lue dans la fiche (heroImage sert alors de vignette).
+		youtubeId: z.string().regex(/^[\w-]{11}$/).optional(),
 		chapo: z.string().optional(),
 		kind: z.enum(['tribune', 'citation', 'interview']).default('tribune'),
 	});

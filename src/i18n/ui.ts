@@ -132,6 +132,7 @@ export const ui = {
 		'footer.elsewhere': 'Ailleurs',
 		'footer.rights': 'Tous droits réservés.',
 		'publications.external': 'Lire sur le média',
+		'publications.watch': 'Voir sur YouTube',
 		'publications.print_only': 'Article paru en édition imprimée.',
 		'publications.published_in': 'Publié dans',
 		'publications.cited_in': 'Cité dans',
@@ -161,6 +162,7 @@ export const ui = {
 		'latest.overline': 'Publications',
 		'latest.title': 'Publications récentes',
 		'latest.read': 'Lire l\'article →',
+		'latest.watch': 'Voir la vidéo →',
 		'latest.read_summary': 'Lire le résumé →',
 		'latest.all': 'Toutes les publications →',
 		// SEO
@@ -292,6 +294,7 @@ export const ui = {
 		'footer.elsewhere': 'Elsewhere',
 		'footer.rights': 'All rights reserved.',
 		'publications.external': 'Read on the publisher',
+		'publications.watch': 'Watch on YouTube',
 		'publications.print_only': 'Published in print.',
 		'publications.published_in': 'Published in',
 		'publications.cited_in': 'Quoted in',
@@ -321,6 +324,7 @@ export const ui = {
 		'latest.overline': 'Publications',
 		'latest.title': 'Recent publications',
 		'latest.read': 'Read the article →',
+		'latest.watch': 'Watch the video →',
 		'latest.read_summary': 'Read the summary →',
 		'latest.all': 'All publications →',
 		// SEO
@@ -449,6 +453,7 @@ export const ui = {
 		'footer.elsewhere': '其他平台',
 		'footer.rights': '版權所有。',
 		'publications.external': '前往媒體閱讀',
+		'publications.watch': '在 YouTube 觀看',
 		'publications.print_only': '本文刊於紙本。',
 		'publications.published_in': '發表於',
 		'publications.cited_in': '受訪／引述於',
@@ -478,6 +483,7 @@ export const ui = {
 		'latest.overline': '媒體發表',
 		'latest.title': '近期發表',
 		'latest.read': '閱讀文章 →',
+		'latest.watch': '觀看影片 →',
 		'latest.read_summary': '閱讀摘要 →',
 		'latest.all': '所有發表 →',
 		// SEO
