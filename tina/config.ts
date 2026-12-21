@@ -45,6 +45,7 @@ const MEDIA_OPTIONS = [
   { value: "france-inter", label: "France Inter" },
   { value: "gabonreview", label: "Gabonreview" },
   { value: "gabon-media-time", label: "Gabon Media Time" },
+  { value: "gabonactu", label: "Gabonactu" },
 ];
 
 // Champs communs aux trois collections de publications (FR / EN / ZH).
