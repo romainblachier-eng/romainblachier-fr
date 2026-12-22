@@ -241,20 +241,11 @@ const rechercheHref = routePath("recherche", lang);
 const nextHref = rechercheHref ?? getLocalePath(lang, "/a-propos/");
 const formationHref = routePath("formation", lang);
 
-// Icônes au trait (même grammaire que Lucide), dessinées en ligne pour ne pas
-// charger de bibliothèque côté client.
-const icons = {
-	teach: '<path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/>',
-	write: '<path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
-	advise: '<circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"/>',
-	research: '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
-};
-
 const services = [
-	{ icon: icons.teach, title: t("services.teaching.title"), audience: t("services.teaching.for"), desc: t("services.teaching.desc"), href: formationHref ?? "#formateur", link: t("services.teaching.link") },
-	{ icon: icons.write, title: t("services.writing.title"), audience: t("services.writing.for"), desc: t("services.writing.desc"), href: publicationsHref, link: `${t("nav.publications")} →` },
-	{ icon: icons.advise, title: t("services.expertise.title"), audience: t("services.expertise.for"), desc: t("services.expertise.desc"), href: conseilHref, link: `${t("nav.consulting")} →` },
-	{ icon: icons.research, title: t("services.research.title"), audience: t("services.research.for"), desc: t("services.research.desc"), href: rechercheHref, link: `${t("nav.research")} →` },
+	{ title: t("services.teaching.title"), audience: t("services.teaching.for"), desc: t("services.teaching.desc"), href: formationHref ?? "#formateur", link: t("services.teaching.link") },
+	{ title: t("services.writing.title"), audience: t("services.writing.for"), desc: t("services.writing.desc"), href: publicationsHref, link: `${t("nav.publications")} →` },
+	{ title: t("services.expertise.title"), audience: t("services.expertise.for"), desc: t("services.expertise.desc"), href: conseilHref, link: `${t("nav.consulting")} →` },
+	{ title: t("services.research.title"), audience: t("services.research.for"), desc: t("services.research.desc"), href: rechercheHref, link: `${t("nav.research")} →` },
 ];
 
 const formats = [
@@ -279,7 +270,7 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 		<div class="hp-wrap hp-hero-grid">
 			<div class="hp-hero-copy">
 				<h1 class="hp-hero-title">Romain <span>Blachier</span></h1>
-				<p class="hp-hero-role">{t("hero.subtitle")}</p>
+				<p class="hp-hero-role">{t("hero.subtitle").split("|").map((part) => <span>{part.trim()}</span>)}</p>
 				<p class="hp-hero-lede">{t("hero.pitch")}</p>
 				<div class="hp-hero-ctas">
 					<a class="btn btn-primary" href="#contact">
@@ -331,22 +322,16 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 				</div>
 				<p class="hp-intro">{t("services.intro")}</p>
 			</div>
-			<ol class="hp-services-grid">
-				{services.map((s, i) => (
+			<ul class="hp-services-grid">
+				{services.map((s) => (
 					<li class="hp-service reveal">
-						<div class="hp-service-top">
-							<span class="hp-service-icon">
-								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={s.icon} />
-							</span>
-							<span class="hp-service-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
-						</div>
 						<h3>{s.title}</h3>
 						<p class="hp-service-for"><span>{t("services.for")}</span> {s.audience}</p>
 						<p>{s.desc}</p>
 						{s.href && <a class="link-arrow" href={s.href}>{s.link}</a>}
 					</li>
 				))}
-			</ol>
+			</ul>
 		</div>
 	</section>
 

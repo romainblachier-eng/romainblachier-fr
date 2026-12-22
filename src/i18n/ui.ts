@@ -16,7 +16,7 @@ export const ui = {
 		'nav.menu': 'Menu',
 		'nav.main': 'Navigation principale',
 		// Hero
-		'hero.subtitle': 'Consultant et enseignant en énergie et géopolitique',
+		'hero.subtitle': 'Énergie et géopolitique | Expertise, enseignement, conseil',
 		'hero.pitch': "Qui décide vraiment de l'énergie, et avec quels moyens ? Je pose cette question au pétrole de l'OPEP+, au nucléaire français et aux réseaux électriques, d'Afrique centrale à Taïwan. Mes réponses s'appuient sur dix-huit ans dans l'électricité renouvelable et douze ans de mandat à la Ville puis à la Métropole de Lyon.",
 		'hero.cta': 'Me contacter',
 		'proof.media': 'Tribunes et analyses',
@@ -176,7 +176,7 @@ export const ui = {
 		'nav.menu': 'Menu',
 		'nav.main': 'Main navigation',
 		// Hero
-		'hero.subtitle': 'Consultant and lecturer in energy and geopolitics',
+		'hero.subtitle': 'Energy and geopolitics | Expertise, teaching, advisory',
 		'hero.pitch': "Who really decides on energy, and with what means? I put that question to OPEC+ oil, French nuclear power and electricity grids, from Central Africa to Taiwan. My answers draw on eighteen years in renewable electricity and twelve years in elected office in the City and then the Metropolitan area of Lyon.",
 		'hero.cta': 'Get in touch',
 		'proof.media': 'Op-eds and analysis',
@@ -336,7 +336,7 @@ export const ui = {
 		'nav.menu': '選單',
 		'nav.main': '主要導覽',
 		// Hero
-		'hero.subtitle': '能源與地緣政治顧問暨講師',
+		'hero.subtitle': '能源與地緣政治 | 專業、教學、顧問',
 		'hero.pitch': "能源究竟由誰做主，又握有什麼資源？我以這個問題檢視 OPEC+ 的石油、法國核電與電網，從中部非洲到台灣。我的回答，來自再生能源電力領域十八年的經驗，以及先後在里昂市與大里昂都會區擔任民選代表的十二年。",
 		'hero.cta': '與我聯絡',
 		'proof.media': '評論與分析',

@@ -602,15 +602,6 @@ p { text-wrap: pretty }
 	gap: .9rem;
 	align-items: flex-start;
 }
-.contact-reasons .reason-num {
-	font-family: var(--display);
-	font-size: .95rem;
-	line-height: 1.6;
-	color: var(--accent-warm);
-	font-variant-numeric: tabular-nums;
-	min-width: 1.6rem;
-	flex-shrink: 0;
-}
 .contact-reasons a { color: var(--ink); text-underline-offset: 2px }
 .contact-phone {
 	margin: -1.5rem 0 2.25rem;

@@ -78,8 +78,9 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 	font-weight: 600;
 	line-height: 1.35;
 	color: var(--accent-warm);
-	text-wrap: balance;
 }
+.hp-hero-role span { display: block }
+.hp-hero-role span + span { margin-top: .15rem; font-size: .84em; font-weight: 500; color: var(--ink) }
 .hp-hero-lede {
 	margin: 1.1rem 0 2.25rem;
 	max-width: 34em;
@@ -282,23 +283,6 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 	transition: transform .25s, box-shadow .25s, border-color .25s;
 }
 .hp-service:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--line-strong) }
-.hp-service-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: .6rem }
-.hp-service-icon {
-	display: grid;
-	place-items: center;
-	width: 48px;
-	height: 48px;
-	border-radius: 12px;
-	background: rgba(138, 31, 61, .07);
-	color: var(--accent-warm);
-}
-.hp-service-icon svg { width: 24px; height: 24px }
-.hp-service-num {
-	font-family: var(--display);
-	font-size: 1rem;
-	color: var(--faint);
-	font-variant-numeric: tabular-nums;
-}
 .hp-service h3 { font-size: 1.5rem; font-weight: 600; letter-spacing: -.01em }
 .hp-service p { flex: 1; font-size: .93rem; line-height: 1.65; color: var(--text) }
 .hp-service .link-arrow { align-self: flex-start; margin-top: .5rem }
@@ -508,8 +492,6 @@ html.reveal-ready .home .reveal:not(.is-in) { opacity: 0; transform: translateY(
 
 	/* Services: icon, number and title share one row. */
 	.hp-service { padding: 1.35rem 1.25rem; gap: .55rem }
-	.hp-service-top { margin-bottom: 0 }
-	.hp-service-icon { width: 42px; height: 42px }
 	.hp-service h3 { font-size: 1.35rem }
 
 	.hp-stats { flex-direction: column; gap: 0; padding: .5rem 1.5rem }
