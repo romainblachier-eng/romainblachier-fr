@@ -24,6 +24,7 @@ export const localizedRoutes = {
 	formation: { fr: '/formation', en: '/en/training' },
 	presse: { fr: '/presse', en: '/en/press' },
 	recherche: { fr: '/recherche', en: '/en/research' },
+	reprises: { fr: '/reprises', en: '/en/citations', zh: '/zh/citations' },
 	// Local preview: registering its language does not publish the page.
 	demoHero: { fr: '/demo-hero/' },
 } as const satisfies Record<string, Partial<Record<Lang, string>>>;

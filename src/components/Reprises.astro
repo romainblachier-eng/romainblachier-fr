@@ -1,0 +1,218 @@
+---
+// Corps de la page Reprises, partagé par /reprises, /en/citations et /zh/citations.
+// Les références viennent de src/data/reprises.ts ; seuls les libellés sont ici.
+import { reprises, type Attribution, type Section, type Usage } from '../data/reprises';
+import { getLocalePath } from '../i18n/utils';
+import type { Lang } from '../lib/sections';
+
+interface Props {
+	lang: Lang;
+}
+
+const { lang } = Astro.props;
+
+interface Copy {
+	methode: string;
+	perimetre: string;
+	usagesIntro: string;
+	usages: Record<Usage, { nom: string; def: string }>;
+	limites: string;
+	sections: Record<Section, string>;
+	cite: string;
+	citePluriel: string;
+	localisation: string;
+	usage: string;
+	attributionLabel: string;
+	attribution: Record<Attribution, string>;
+	deuxPoints: string;
+	signaler: string;
+	signalerLien: string;
+}
+
+const copies: Record<Lang, Copy> = {
+	fr: {
+		methode: 'Périmètre et méthode',
+		perimetre: "Ce relevé recense des textes écrits par des tiers qui renvoient explicitement à l'une de mes publications. Chaque référence a été contrôlée sur le document d'origine, accessible en ligne. Le relevé n'est pas exhaustif et s'arrête au 13 décembre 2026.",
+		usagesIntro: 'Quatre usages sont distingués :',
+		usages: {
+			bibliographie: { nom: 'Référence bibliographique', def: 'la publication figure dans la bibliographie.' },
+			source: { nom: 'Source', def: 'elle appuie un fait ou un passage précis.' },
+			discussion: { nom: 'Discussion', def: 'son raisonnement est repris dans le texte.' },
+			compteRendu: { nom: 'Compte rendu', def: "elle est le sujet principal de l'article." },
+		},
+		limites: "Les rediffusions, les agrégateurs automatiques et les mentions indirectes sont exclus. Une citation atteste qu'un texte a été utilisé ; elle ne vaut ni approbation ni recommandation de la part de l'institution. En dehors du mémoire universitaire, ces documents relèvent de la littérature grise et de la presse, sans évaluation par les pairs dont j'aie connaissance.",
+		sections: {
+			universitaire: 'Travaux universitaires',
+			institutionnel: 'Rapports et notes de recherche',
+			specialise: 'Analyses spécialisées',
+			presse: 'Presse',
+		},
+		cite: 'Publication citée',
+		citePluriel: 'Publications citées',
+		localisation: 'Localisation',
+		usage: 'Usage',
+		attributionLabel: 'Attribution',
+		attribution: { nominative: 'auteur nommé', titre: "titre et média, sans le nom de l'auteur" },
+		deuxPoints: ' : ',
+		signaler: 'Une référence manque ou comporte une erreur ?',
+		signalerLien: "Me l'indiquer",
+	},
+	en: {
+		methode: 'Scope and method',
+		perimetre: 'This record lists texts written by third parties that refer explicitly to one of my publications. Each reference was checked against the original document, available online. It is not exhaustive and runs to 13 December 2026.',
+		usagesIntro: 'Four uses are distinguished:',
+		usages: {
+			bibliographie: { nom: 'Bibliographic reference', def: 'the publication appears in the bibliography.' },
+			source: { nom: 'Source', def: 'it supports a specific fact or passage.' },
+			discussion: { nom: 'Discussion', def: 'its reasoning is taken up in the text.' },
+			compteRendu: { nom: 'Report', def: 'it is the main subject of the article.' },
+		},
+		limites: 'Republications, automated aggregators and indirect mentions are excluded. A citation shows that a text was used; it implies neither approval nor recommendation by the institution. Apart from the master\'s thesis, these documents are grey literature and press articles, with no peer review that I am aware of.',
+		sections: {
+			universitaire: 'Academic work',
+			institutionnel: 'Reports and research notes',
+			specialise: 'Specialist analysis',
+			presse: 'Press',
+		},
+		cite: 'Publication cited',
+		citePluriel: 'Publications cited',
+		localisation: 'Location',
+		usage: 'Use',
+		attributionLabel: 'Attribution',
+		attribution: { nominative: 'author named', titre: 'title and outlet, author not named' },
+		deuxPoints: ': ',
+		signaler: 'Is a reference missing or incorrect?',
+		signalerLien: 'Let me know',
+	},
+	zh: {
+		methode: '範圍與方法',
+		perimetre: '本頁收錄由第三方撰寫、並明確引用我的著作的文本。每一筆均已對照可於網路查閱的原始文件。本清單並非完整，收錄至 2026 年 12 月 13 日。',
+		usagesIntro: '引用方式分為四種：',
+		usages: {
+			bibliographie: { nom: '書目引用', def: '該著作列於參考文獻。' },
+			source: { nom: '資料來源', def: '用於支持特定事實或段落。' },
+			discussion: { nom: '論述引用', def: '其論證在內文中獲得採用。' },
+			compteRendu: { nom: '專文報導', def: '該著作為文章的主要內容。' },
+		},
+		limites: '轉載、自動彙整網站與間接提及不予收錄。引用僅表示文本曾被使用，並不代表該機構認同或推薦。除碩士論文外，其餘文件屬灰色文獻與媒體報導，據我所知未經同儕審查。',
+		sections: {
+			universitaire: '學術著作',
+			institutionnel: '報告與研究評析',
+			specialise: '專業分析',
+			presse: '媒體報導',
+		},
+		cite: '被引著作',
+		citePluriel: '被引著作',
+		localisation: '引用位置',
+		usage: '引用方式',
+		attributionLabel: '署名',
+		attribution: { nominative: '載明作者姓名', titre: '僅載篇名與媒體，未載作者姓名' },
+		deuxPoints: '：',
+		signaler: '有遺漏或錯誤？',
+		signalerLien: '請告訴我',
+	},
+};
+const c = copies[lang];
+
+// Espaces insécables de la typographie française.
+const typo = (s: string) =>
+	s
+		.replace(/ ([:;?!%»])/g, ' $1')
+		.replace(/« /g, '« ')
+		.replace(/\b(n°|p\.|note|référence) (\d)/g, '$1 $2')
+		.replace(/(\d) p\./g, '$1 p.');
+const maj = (s: string) => s.charAt(0).toLocaleUpperCase('fr') + s.slice(1);
+const t = (s: string) => (lang === 'fr' ? typo(s) : s);
+const titre = (s: string, langue: string) => (langue === 'fr' ? typo(s) : s);
+
+const fin = lang === 'zh' ? '。' : '.';
+const point = (s: string) => (s.endsWith(fin) ? s : s + fin);
+
+// Pas de point après un titre qui se termine déjà par une ponctuation forte.
+const separateur = (titreRef: string, traduit: boolean) =>
+	lang === 'zh' ? '。' : !traduit && /[?!]$/.test(titreRef) ? ' ' : '. ';
+
+const ordre: Section[] = ['universitaire', 'institutionnel', 'specialise', 'presse'];
+const numerotees = ordre.flatMap((section) => reprises.filter((r) => r.section === section)).map((r, i) => ({ ...r, n: i + 1 }));
+const groupes = ordre.map((section) => ({ section, entrees: numerotees.filter((r) => r.section === section) })).filter((g) => g.entrees.length > 0);
+const usagesCles = Object.keys(c.usages) as Usage[];
+---
+
+<div class="page-body ip-split">
+	<section class="ip-sec">
+		<h2>{c.methode}</h2>
+		<div class="ip-sec-body">
+			<p>{t(c.perimetre)}</p>
+			<p>{t(c.usagesIntro)}</p>
+			<ul>
+				{usagesCles.map((u) => <li><strong>{c.usages[u].nom}</strong>{t(c.deuxPoints)}{c.usages[u].def}</li>)}
+			</ul>
+			<p>{t(c.limites)}</p>
+		</div>
+	</section>
+
+	{groupes.map((g) => (
+		<section class="ip-sec">
+			<h2>{c.sections[g.section]}</h2>
+			<div class="ip-sec-body">
+				<ol class="rep-list" role="list" start={g.entrees[0].n}>
+					{g.entrees.map((r) => (
+						<li id={`ref-${r.n}`} class="rep">
+							<span class="rep-num">[{r.n}]</span>
+							<div class="rep-corps">
+								<p class="rep-ref">
+									{r.auteur} ({r.annee}). <a href={r.url} target="_blank" rel="noopener"><cite lang={r.langue}>{titre(r.titre, r.langue)}</cite></a>{lang !== 'zh' && r.traduction && ` [${t(r.traduction[lang])}]`}{separateur(r.titre, Boolean(r.traduction))}{t(maj(point(r.support[lang])))}
+								</p>
+								<p class="rep-precision">{t(r.precision[lang])}</p>
+								<dl class="rep-champs">
+									<div>
+										<dt>{r.cite.length > 1 ? c.citePluriel : c.cite}</dt>
+										<dd>
+											{r.cite.map((p) => (
+												<span class="rep-cite"><a href={getLocalePath(lang, `/publications/${p.fiche}/`)} lang={p.langue}>{titre(p.titre, p.langue)}</a>, <em>{p.media}</em></span>
+											))}
+										</dd>
+									</div>
+									<div><dt>{c.localisation}</dt><dd>{t(maj(r.localisation[lang]))}</dd></div>
+									<div><dt>{c.usage}</dt><dd>{c.usages[r.usage].nom}</dd></div>
+									<div><dt>{c.attributionLabel}</dt><dd>{maj(c.attribution[r.attribution])}</dd></div>
+								</dl>
+							</div>
+						</li>
+					))}
+				</ol>
+			</div>
+		</section>
+	))}
+
+	<p class="ip-note">{t(c.signaler)} <a href={getLocalePath(lang, '/contact/')}>{c.signalerLien}</a></p>
+</div>
+
+<style>
+	.rep-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line) }
+	.rep {
+		display: grid;
+		grid-template-columns: 2.6rem minmax(0, 1fr);
+		margin: 0;
+		padding: 1.5rem 0;
+		border-bottom: 1px solid var(--line);
+		scroll-margin-top: calc(var(--header-h) + 1.5rem);
+	}
+	.rep:target { background: linear-gradient(90deg, transparent, var(--line) 50%, transparent) }
+	.rep-num { color: var(--muted); font-variant-numeric: tabular-nums }
+	.rep-ref { margin: 0; line-height: 1.6; overflow-wrap: anywhere }
+	.rep-ref cite { font-style: italic }
+	.rep-ref cite:lang(zh) { font-style: normal }
+	.rep-precision { margin: .6rem 0 0; font-size: .96rem; line-height: 1.65 }
+	.rep-champs { margin: 1rem 0 0; font-size: .88rem; line-height: 1.55 }
+	.rep-champs > div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 0 1rem; padding: .2rem 0 }
+	.rep-champs dt { color: var(--muted) }
+	.rep-champs dd { margin: 0 }
+	.rep-cite { display: block }
+	.rep-cite + .rep-cite { margin-top: .2rem }
+	@media (max-width: 40rem) {
+		.rep { grid-template-columns: minmax(0, 1fr) }
+		.rep-num { margin-bottom: .25rem }
+		.rep-champs > div { grid-template-columns: minmax(0, 1fr); padding: .3rem 0 }
+	}
+</style>
