@@ -4,25 +4,25 @@
 
 /* -----------------------------------------------------------------------------
    Identité visuelle (refonte éditoriale, octobre 2026)
-   Papier clair, encre bleu nuit, un seul accent cuivré : celui de l'énergie.
+   Blanc froid, encre bleu nuit, un seul accent bordeaux.
    Titres et texte en IBM Plex Sans (décembre 2026), à la place de Schibsted Grotesk.
    ----------------------------------------------------------------------------- */
 :root {
-	--bg: #fbfaf7;
-	--bg-alt: #f3f0ea;
+	--bg: #f7f9fb;
+	--bg-alt: #ebeff4;
 	--surface: #ffffff;
 	--ink: #0e2235;
 	--ink-soft: #1d3a56;
 	--text: #2b3b4a;
 	--muted: #5e6c79;
 	--faint: #b9c0c7;
-	--line: #e4e0d8;
-	--line-strong: #cfc9bd;
+	--line: #dde3ea;
+	--line-strong: #c2cbd6;
 	--accent: #0e2235;
-	/* Cuivre : 5:1 sur blanc, utilisable pour du texte. --spark, plus vif, est
+	/* Bordeaux, utilisable pour du texte sur fond clair. --spark, plus vif, est
 	   réservé aux filets, puces et pastilles. */
-	--accent-warm: #b4501a;
-	--spark: #e8833a;
+	--accent-warm: #8a1f3d;
+	--spark: #a32c4c;
 	--night: #0b1b2b;
 	/* RGB triplets for legacy rgb(var(--x)) / rgba(var(--x), a) usages
 	   (Page.astro, PublicationPost.astro, PublicationLogo.astro, conseil/recherche
@@ -31,7 +31,7 @@
 	--black: 14, 34, 53;
 	--gray-dark: 43, 59, 74;
 	--gray: 94, 108, 121;
-	--gray-light: 228, 224, 216;
+	--gray-light: 221, 227, 234;
 	--sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
 	--display: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
 	--max: 1180px;
@@ -42,6 +42,9 @@
 	--shadow-md: 0 10px 30px -12px rgba(14, 34, 53, .18), 0 2px 6px rgba(14, 34, 53, .05);
 	--header-h: 72px;
 }
+
+/* Le bordeaux disparaît sur le bleu nuit : version éclaircie sur les blocs sombres. */
+.contact-section, .hp-stats, .page-cta { --spark: #e08a9f }
 
 /* Traditional Chinese: keep Latin elegant, render CJK glyphs with Noto Sans TC. */
 html[lang="zh-Hant"] {
@@ -65,7 +68,7 @@ body {
 a { color: inherit; transition: color .15s }
 img { max-width: 100%; height: auto; display: block }
 button { font: inherit; cursor: pointer }
-::selection { background: rgba(232, 131, 58, .25); color: var(--ink) }
+::selection { background: rgba(163, 44, 76, .18); color: var(--ink) }
 
 :focus-visible { outline: 2px solid var(--accent-warm); outline-offset: 3px; border-radius: 4px }
 
@@ -131,7 +134,7 @@ p { text-wrap: pretty }
 	position: sticky;
 	top: 0;
 	z-index: 100;
-	background: rgba(251, 250, 247, .86);
+	background: rgba(247, 249, 251, .88);
 	backdrop-filter: saturate(1.4) blur(14px);
 	-webkit-backdrop-filter: saturate(1.4) blur(14px);
 	border-bottom: 1px solid transparent;
@@ -401,7 +404,7 @@ p { text-wrap: pretty }
 .contact-section {
 	position: relative;
 	background:
-		radial-gradient(40rem 22rem at 100% 0%, rgba(232, 131, 58, .2), transparent 60%),
+		radial-gradient(40rem 22rem at 100% 0%, rgba(84, 130, 178, .22), transparent 60%),
 		radial-gradient(30rem 20rem at 0% 100%, rgba(29, 58, 86, .6), transparent 60%),
 		var(--night);
 	color: #fff;

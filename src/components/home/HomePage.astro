@@ -15,7 +15,6 @@ import MediaLogosBand from "../MediaLogosBand.astro";
 import ContactForm from "../ContactForm.astro";
 import TrainingLogosBand from "../TrainingLogosBand.astro";
 import FormattedDate from "../FormattedDate.astro";
-import PublicationLogo from "../PublicationLogo.astro";
 import VideoEmbed from "../VideoEmbed.astro";
 import { useTranslations, getLocalePath } from "../../i18n/utils";
 import { routePath } from "../../i18n/routes";
@@ -27,7 +26,6 @@ interface Props {
 }
 const { lang } = Astro.props;
 const t = useTranslations(lang);
-const recentPubs = (await getPublications(lang)).slice(0, 3);
 
 const LE_MONDE = "https://www.lemonde.fr/idees/article/2026/08/13/centrales-nucleaires-a-l-arret-le-scenario-combinant-canicule-durable-eau-trop-chaude-et-baisse-des-debits-met-a-mal-le-parc-francais_6745802_3232.html";
 const LES_ECHOS = "https://www.lesechos.fr/idees-debats/cercle/affaire-mbappe-les-ligues-et-les-clubs-devraient-appliquer-aux-recettes-chinoises-une-decote-pour-risque-politique-comme-le-fait-un-investisseur-dans-un-pays-instable-2260741";
@@ -47,10 +45,10 @@ const copy = {
 		video: { kind: 'Podcast vidéo · 18 décembre 2026', title: '« Cameroun : les défis d’un pays africain »', text: 'Invité de Jean-Baptiste Noé pour le podcast de la Revue Conflits. Le Cameroun veut devenir un grand producteur d’énergie en Afrique centrale et disposer d’assez d’électricité pour développer son industrie. L’émission aborde aussi la situation dans les régions anglophones et dans le nord.', link: 'Voir sur YouTube (43 min) →', alt: 'Extrait de l’émission « Cameroun : les défis d’un pays africain », Revue Conflits' },
 		podcast: { kind: 'Podcast · 9 décembre 2026', title: '« La Chine installe près de la moitié des centrales nucléaires dans le monde »', text: 'Invité de Fabienne Sintes dans « Un jour dans le monde » sur France Inter : pourquoi y a-t-il un retour du nucléaire ?', link: 'Écouter l’émission (16 min) →', alt: 'Visuel France Inter : Romain Blachier, invité d’« Un jour dans le monde » de Fabienne Sintes, à 18h20' },
 		featured: [
-			{ kind: t("alaune.kind.tribune"), source: "Les Echos", text: "Affaire Mbappé : « Les ligues et les clubs devraient appliquer aux recettes chinoises une décote pour risque politique, comme le fait un investisseur dans un pays instable »", href: LES_ECHOS, link: "Lire la tribune →" },
-			{ kind: t("alaune.kind.tribune"), source: "Le Monde", text: "« Centrales nucléaires à l'arrêt : le scénario combinant canicule durable, eau trop chaude et baisse des débits met à mal le parc français »", href: LE_MONDE, link: "Lire la tribune →" },
-			{ kind: t("alaune.kind.journal"), source: "La Revue de l'Énergie", text: "« La fenêtre de rente : la sortie émirienne de l'OPEP+ comme aboutissement », n° 685 (2026/4), p. 48-62", href: CAIRN, link: "Lire sur Cairn →" },
-			{ kind: t("alaune.kind.conference"), source: t("alaune.conference.title"), text: t("alaune.conference.topic"), href: AIEE, link: t("alaune.conference.link") },
+			{ kind: t("alaune.kind.tribune"), source: "Les Echos", text: "Affaire Mbappé : « Les ligues et les clubs devraient appliquer aux recettes chinoises une décote pour risque politique, comme le fait un investisseur dans un pays instable »", href: LES_ECHOS },
+			{ kind: t("alaune.kind.tribune"), source: "Le Monde", text: "« Centrales nucléaires à l'arrêt : le scénario combinant canicule durable, eau trop chaude et baisse des débits met à mal le parc français »", href: LE_MONDE },
+			{ kind: t("alaune.kind.journal"), source: "La Revue de l'Énergie", text: "« La fenêtre de rente : la sortie émirienne de l'OPEP+ comme aboutissement », n° 685 (2026/4), p. 48-62", href: CAIRN },
+			{ kind: t("alaune.kind.conference"), source: t("alaune.conference.title"), text: t("alaune.conference.topic"), href: AIEE, date: "2026-11-25" },
 		],
 		// Communications retenues pour 2027 (remplace la conférence NTU du 1er décembre 2026, qui
 		// reste dans la liste de la page Recherche). Sources : courriel du CTHS du 1er décembre 2026
@@ -85,10 +83,10 @@ const copy = {
 		video: { kind: 'Video podcast · 18 December 2026', title: '“Cameroon: the challenges facing an African country”', text: 'Guest of Jean-Baptiste Noé on the Revue Conflits podcast. Cameroon wants to become a major energy producer in Central Africa and to have enough electricity to develop its industry. The programme also covers the situation in the English-speaking regions and in the north.', link: 'Watch on YouTube (43 min, in French) →', alt: 'Still from the programme “Cameroun : les défis d’un pays africain”, Revue Conflits' },
 		podcast: { kind: 'Podcast · 9 December 2026', title: '“China is building nearly half of the world’s nuclear power plants”', text: 'Guest of Fabienne Sintes on “Un jour dans le monde”, France Inter: why is nuclear power making a comeback?', link: 'Listen to the programme (16 min, in French) →', alt: 'France Inter visual: Romain Blachier, guest on Fabienne Sintes’s “Un jour dans le monde” at 6:20 pm' },
 		featured: [
-			{ kind: t("alaune.kind.tribune"), source: "Les Echos", text: "The Mbappé affair: \"Leagues and clubs should apply a political-risk discount to Chinese revenue, as an investor does in an unstable country\"", href: LES_ECHOS, link: "Read the op-ed (in French) →" },
-			{ kind: t("alaune.kind.tribune"), source: "Le Monde", text: "\"Nuclear reactors shut down: the combination of a lasting heatwave, water that is too warm and falling river flows is straining the French fleet\"", href: LE_MONDE, link: "Read the op-ed (in French) →" },
-			{ kind: t("alaune.kind.journal"), source: "La Revue de l'Énergie", text: "\"La fenêtre de rente : la sortie émirienne de l'OPEP+ comme aboutissement\", peer-reviewed journal, no. 685 (2026/4), pp. 48-62", href: CAIRN, link: "Read on Cairn (in French) →" },
-			{ kind: t("alaune.kind.conference"), source: t("alaune.conference.title"), text: t("alaune.conference.topic"), href: AIEE, link: t("alaune.conference.link") },
+			{ kind: t("alaune.kind.tribune"), source: "Les Echos", text: "The Mbappé affair: \"Leagues and clubs should apply a political-risk discount to Chinese revenue, as an investor does in an unstable country\"", href: LES_ECHOS },
+			{ kind: t("alaune.kind.tribune"), source: "Le Monde", text: "\"Nuclear reactors shut down: the combination of a lasting heatwave, water that is too warm and falling river flows is straining the French fleet\"", href: LE_MONDE },
+			{ kind: t("alaune.kind.journal"), source: "La Revue de l'Énergie", text: "\"La fenêtre de rente : la sortie émirienne de l'OPEP+ comme aboutissement\", peer-reviewed journal, no. 685 (2026/4), pp. 48-62", href: CAIRN },
+			{ kind: t("alaune.kind.conference"), source: t("alaune.conference.title"), text: t("alaune.conference.topic"), href: AIEE, date: "2026-11-25" },
 		],
 		next: {
 			kind: "Upcoming · 2027",
@@ -120,10 +118,10 @@ const copy = {
 		video: { kind: '影音 Podcast · 2026 年 12 月 18 日', title: '〈喀麥隆：一個非洲國家的挑戰〉', text: '受邀上法國地緣政治期刊《Revue Conflits》由 Jean-Baptiste Noé 主持的 Podcast。喀麥隆希望成為中部非洲的能源生產大國，並擁有足夠電力以發展工業。節目也談到英語區與北部的情勢。', link: '在 YouTube 觀看（43 分鐘，法語）→', alt: '《Revue Conflits》節目〈Cameroun : les défis d’un pays africain〉畫面' },
 		podcast: { kind: 'Podcast · 2026 年 12 月 9 日', title: '〈全球近半數核電機組由中國興建〉', text: '受邀於法國國際廣播電台（France Inter）Fabienne Sintes 主持的節目《Un jour dans le monde》：核能為何回歸？', link: '收聽節目（16 分鐘，法語）→', alt: 'France Inter 節目宣傳圖：Romain Blachier 受邀上《Un jour dans le monde》' },
 		featured: [
-			{ kind: t("alaune.kind.tribune"), source: "《回聲報》Les Echos", text: "姆巴佩事件：〈聯賽與球會應對中國收入計入政治風險折價，一如投資人面對不穩定國家〉", href: LES_ECHOS, link: "閱讀全文（法文）→" },
-			{ kind: t("alaune.kind.tribune"), source: "《世界報》Le Monde", text: "〈核電機組停機：持續熱浪、水溫過高與河川流量下降的疊加情境，正衝擊法國核電機隊〉", href: LE_MONDE, link: "閱讀全文（法文）→" },
-			{ kind: t("alaune.kind.journal"), source: "《能源評論》La Revue de l'Énergie", text: "〈租金之窗：阿聯退出 OPEC+ 作為終局〉，同行評審學術期刊，第 685 期（2026/4），頁 48-62", href: CAIRN, link: "於 Cairn 閱讀（法文）→" },
-			{ kind: t("alaune.kind.conference"), source: t("alaune.conference.title"), text: t("alaune.conference.topic"), href: AIEE, link: t("alaune.conference.link") },
+			{ kind: t("alaune.kind.tribune"), source: "《回聲報》Les Echos", text: "姆巴佩事件：〈聯賽與球會應對中國收入計入政治風險折價，一如投資人面對不穩定國家〉", href: LES_ECHOS },
+			{ kind: t("alaune.kind.tribune"), source: "《世界報》Le Monde", text: "〈核電機組停機：持續熱浪、水溫過高與河川流量下降的疊加情境，正衝擊法國核電機隊〉", href: LE_MONDE },
+			{ kind: t("alaune.kind.journal"), source: "《能源評論》La Revue de l'Énergie", text: "〈租金之窗：阿聯退出 OPEC+ 作為終局〉，同行評審學術期刊，第 685 期（2026/4），頁 48-62", href: CAIRN },
+			{ kind: t("alaune.kind.conference"), source: t("alaune.conference.title"), text: t("alaune.conference.topic"), href: AIEE, date: "2026-11-25" },
 		],
 		next: {
 			kind: "近期活動 · 2027 年",
@@ -154,7 +152,7 @@ const copy = {
 }[lang] as {
 	video: { kind: string; title: string; text: string; link: string; alt: string };
 	podcast: { kind: string; title: string; text: string; link: string; alt: string };
-	featured: { kind: string; source: string; text: string; href: string; link: string }[];
+	featured: { kind: string; source: string; text: string; href: string; date?: string }[];
 	next: { kind: string; source: string; text: string; link: string };
 	proofLabel: string;
 	pressLabel: string;
@@ -182,6 +180,31 @@ const proof: { label: TagKey; value: TagKey; href?: string }[] = [
 
 // Bande « Dans la presse » : tous les logos de MediaLogosBand (médias, puis Cairn
 // et HAL), à la demande de Romain (12/11/2026).
+
+// Publications : les textes choisis (`copy.featured`) et les plus récents dans une seule
+// liste chronologique. Les dates viennent des fiches ; les deux émissions déjà
+// présentées en grand au-dessus ne sont pas répétées.
+const RECENT_COUNT = 3;
+const allPubs = await getPublications(lang);
+const shownAbove = new Set([FRANCE_INTER, CONFLITS_VIDEO, ...copy.featured.map((f) => f.href)]);
+const biblio = [
+	...copy.featured.map((f) => {
+		const date = f.date ? new Date(f.date) : allPubs.find((p) => p.data.lienCanonique === f.href)?.data.pubDate;
+		if (!date) throw new Error(`Accueil : aucune fiche ni date pour ${f.href}`);
+		return { date, source: f.source, kind: f.kind as string | undefined, title: f.text, href: f.href, external: true };
+	}),
+	...allPubs
+		.filter((p) => !shownAbove.has(p.data.lienCanonique ?? "") && p.data.youtubeId !== CONFLITS_VIDEO_ID)
+		.slice(0, RECENT_COUNT)
+		.map((p) => ({
+			date: p.data.pubDate,
+			source: p.data.media,
+			kind: undefined as string | undefined,
+			title: cardTitle(p.data.title, p.data.media),
+			href: p.data.lienCanonique ?? getLocalePath(lang, `/publications/${p.data.mediaSlug}/${p.id}/`),
+			external: Boolean(p.data.lienCanonique),
+		})),
+].sort((a, b) => b.date.valueOf() - a.date.valueOf());
 
 const publicationsHref = getLocalePath(lang, "/publications/");
 const conseilHref = routePath("conseil", lang);
@@ -251,10 +274,7 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 						fetchpriority="high"
 					/>
 				</div>
-				<figcaption class="hp-portrait-badge">
-					<span class="hp-badge-dot" aria-hidden="true"></span>
-					{t("footer.jaures")}
-				</figcaption>
+				<figcaption class="hp-portrait-caption">{t("footer.jaures")}</figcaption>
 			</figure>
 		</div>
 		<!-- Repères : cinq preuves lisibles avant tout défilement. -->
@@ -274,34 +294,6 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 	<section class="hp-press" aria-label={copy.pressLabel}>
 		<p class="hp-press-label">{copy.pressLabel}</p>
 		<MediaLogosBand />
-	</section>
-
-	<!-- Passages vidéo et radio mis en avant, le plus récent d'abord -->
-	<section class="hp-section hp-podcast" aria-labelledby="hp-video-title">
-		<div class="hp-wrap">
-			<article class="hp-podcast-card hp-podcast-card--video reveal">
-				<VideoEmbed id={CONFLITS_VIDEO_ID} title={copy.video.title} poster={conflitsVisual} alt={copy.video.alt} lang={lang} />
-				<div class="hp-podcast-body">
-					<Image class="hp-podcast-logo hp-podcast-logo--wide" src={conflitsLogo} alt="Revue Conflits" width={344} height={80} />
-					<p class="hp-feature-kind">{copy.video.kind}</p>
-					<h2 class="hp-podcast-title" id="hp-video-title">{copy.video.title}</h2>
-					<p>{copy.video.text}</p>
-					<a class="btn btn-primary" href={CONFLITS_VIDEO} target="_blank" rel="noopener noreferrer">{copy.video.link}</a>
-				</div>
-			</article>
-			<article class="hp-podcast-card reveal">
-				<a class="hp-podcast-visual" href={FRANCE_INTER} target="_blank" rel="noopener noreferrer">
-					<Image src={interVisual} alt={copy.podcast.alt} widths={[420, 640, 960]} sizes="(max-width: 859px) 90vw, 420px" />
-				</a>
-				<div class="hp-podcast-body">
-					<Image class="hp-podcast-logo" src={interLogo} alt="France Inter" width={64} height={64} />
-					<p class="hp-feature-kind">{copy.podcast.kind}</p>
-					<h2 class="hp-podcast-title" id="hp-podcast-title">{copy.podcast.title}</h2>
-					<p>{copy.podcast.text}</p>
-					<a class="btn btn-primary" href={FRANCE_INTER} target="_blank" rel="noopener noreferrer">{copy.podcast.link}</a>
-				</div>
-			</article>
-		</div>
 	</section>
 
 	<!-- Ce que je fais -->
@@ -333,68 +325,65 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 		</div>
 	</section>
 
-	<!-- À la une -->
-	<section class="hp-section hp-featured" aria-labelledby="hp-featured-title">
+	<!-- Passages vidéo et radio mis en avant, le plus récent d'abord -->
+	<section class="hp-section hp-podcast" aria-labelledby="hp-video-title">
 		<div class="hp-wrap">
-			<div class="hp-head hp-head--row">
-				<h2 class="hp-overline hp-overline--solo" id="hp-featured-title">{t("alaune.overline")}</h2>
-			</div>
-			<article class="hp-feature hp-feature--next reveal">
-				<p class="hp-feature-kind">{copy.next.kind}</p>
-				<h3 class="hp-feature-source">{copy.next.source}</h3>
-				<p class="hp-feature-text">{copy.next.text}</p>
-				<a class="link-arrow" href={nextHref}>{copy.next.link}</a>
+			<article class="hp-podcast-card hp-podcast-card--video reveal">
+				<VideoEmbed id={CONFLITS_VIDEO_ID} title={copy.video.title} poster={conflitsVisual} alt={copy.video.alt} lang={lang} />
+				<div class="hp-podcast-body">
+					<Image class="hp-podcast-logo hp-podcast-logo--wide" src={conflitsLogo} alt="Revue Conflits" width={344} height={80} />
+					<p class="hp-feature-kind">{copy.video.kind}</p>
+					<h2 class="hp-podcast-title" id="hp-video-title">{copy.video.title}</h2>
+					<p>{copy.video.text}</p>
+					<a class="btn btn-primary" href={CONFLITS_VIDEO} target="_blank" rel="noopener noreferrer">{copy.video.link}</a>
+				</div>
 			</article>
-			<div class="hp-featured-grid">
-				{copy.featured.map((item) => (
-					<article class="hp-feature reveal">
-						<p class="hp-feature-kind">{item.kind}</p>
-						<h3 class="hp-feature-source">{item.source}</h3>
-						<p class="hp-feature-text">{item.text}</p>
-						<a class="link-arrow" href={item.href} target="_blank" rel="noopener noreferrer">{item.link}</a>
-					</article>
-				))}
-			</div>
+			<article class="hp-podcast-card reveal">
+				<a class="hp-podcast-visual" href={FRANCE_INTER} target="_blank" rel="noopener noreferrer">
+					<Image src={interVisual} alt={copy.podcast.alt} widths={[420, 640, 960]} sizes="(max-width: 859px) 90vw, 420px" />
+				</a>
+				<div class="hp-podcast-body">
+					<Image class="hp-podcast-logo" src={interLogo} alt="France Inter" width={64} height={64} />
+					<p class="hp-feature-kind">{copy.podcast.kind}</p>
+					<h2 class="hp-podcast-title" id="hp-podcast-title">{copy.podcast.title}</h2>
+					<p>{copy.podcast.text}</p>
+					<a class="btn btn-primary" href={FRANCE_INTER} target="_blank" rel="noopener noreferrer">{copy.podcast.link}</a>
+				</div>
+			</article>
 		</div>
 	</section>
 
-	<!-- Publications récentes -->
-	{recentPubs.length > 0 && (
-		<section class="hp-section hp-latest" aria-labelledby="hp-latest-title">
-			<div class="hp-wrap">
-				<div class="hp-head hp-head--row reveal">
-					<div>
-						<p class="hp-overline">{t("latest.overline")}</p>
-						<h2 class="hp-title" id="hp-latest-title">{t("latest.title")}</h2>
-					</div>
-					<a class="link-arrow hp-head-link" href={publicationsHref}>{t("latest.all")}</a>
+	<!-- Publications : à venir, textes choisis et plus récents, en une seule liste -->
+	<section class="hp-section hp-latest" aria-labelledby="hp-latest-title">
+		<div class="hp-wrap">
+			<div class="hp-head hp-head--row reveal">
+				<div>
+					<p class="hp-overline">{t("alaune.overline")}</p>
+					<h2 class="hp-title" id="hp-latest-title">{t("latest.title")}</h2>
 				</div>
-				<div class="hp-latest-grid">
-					{recentPubs.map((pub) => {
-						const href = pub.data.lienCanonique ?? getLocalePath(lang, `/publications/${pub.data.mediaSlug}/${pub.id}/`);
-						const external = Boolean(pub.data.lienCanonique);
-						return (
-							<article class="hp-pub reveal">
-								<div class="hp-pub-logo">
-									<PublicationLogo mediaSlug={pub.data.mediaSlug} media={pub.data.media} />
-								</div>
-								<p class="hp-pub-meta">
-									<span class="hp-pub-media">{pub.data.media}</span>
-									<span aria-hidden="true">·</span>
-									<FormattedDate date={pub.data.pubDate} lang={lang} />
-								</p>
-								<h3 class="hp-pub-title">
-									<a href={href} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined}>{cardTitle(pub.data.title, pub.data.media)}</a>
-								</h3>
-								<p class="hp-pub-desc">{pub.data.description}</p>
-								<span class="hp-pub-cta" aria-hidden="true">{pub.data.youtubeId ? t("latest.watch") : external ? t("latest.read") : t("latest.read_summary")}</span>
-							</article>
-						);
-					})}
-				</div>
+				<a class="link-arrow hp-head-link" href={publicationsHref}>{t("latest.all")}</a>
 			</div>
-		</section>
-	)}
+			<ul class="hp-biblio reveal">
+				<li class="hp-biblio-row hp-biblio-row--next">
+					<p class="hp-biblio-date">{copy.next.kind}</p>
+					<p class="hp-biblio-source">{copy.next.source}</p>
+					<div class="hp-biblio-main">
+						<p class="hp-biblio-text">{copy.next.text}</p>
+						<a class="link-arrow" href={nextHref}>{copy.next.link}</a>
+					</div>
+				</li>
+				{biblio.map((item) => (
+					<li class="hp-biblio-row">
+						<p class="hp-biblio-date"><FormattedDate date={item.date} lang={lang} /></p>
+						<p class="hp-biblio-source">{item.source} {item.kind && <span class="hp-biblio-kind">{item.kind}</span>}</p>
+						<h3 class="hp-biblio-title hp-biblio-main">
+							<a href={item.href} target={item.external ? "_blank" : undefined} rel={item.external ? "noopener noreferrer" : undefined}>{item.title}</a>
+						</h3>
+					</li>
+				))}
+			</ul>
+		</div>
+	</section>
 
 	<!-- Formation & enseignement -->
 	<section class="hp-section hp-training" id="formateur" aria-labelledby="hp-training-title">

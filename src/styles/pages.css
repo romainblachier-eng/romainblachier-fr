@@ -20,7 +20,7 @@ main.ip {
 		max(var(--gutter), calc((100% - var(--max)) / 2 + var(--gutter)))
 		clamp(4rem, 8vw, 6.5rem);
 	background:
-		radial-gradient(56rem 24rem at 90% -4rem, rgba(232, 131, 58, .12), transparent 62%),
+		radial-gradient(56rem 24rem at 90% -4rem, rgba(29, 58, 86, .08), transparent 62%),
 		var(--bg);
 }
 /* Faint dot grid behind the title, as in the home hero. */
@@ -48,7 +48,7 @@ main.ip::before {
 	letter-spacing: -.03em;
 	line-height: 1;
 }
-/* Copper rule above every title, as on the home overlines. */
+/* Accent rule above every title, as on the home overlines. */
 .page-title::before {
 	content: "";
 	display: block;
@@ -239,13 +239,13 @@ html[lang="zh-Hant"] .page-title { letter-spacing: 0; line-height: 1.15 }
 }
 .ip-stats .hp-stat:first-child { border-left: 0 }
 
-/* Closing call to action: a night panel with a copper glow. */
+/* Closing call to action: a night panel with a blue glow. */
 .page-cta {
 	margin-top: clamp(2.5rem, 5vw, 3.5rem);
 	padding: clamp(1.75rem, 4vw, 2.5rem);
 	border-radius: var(--radius);
 	background:
-		radial-gradient(24rem 14rem at 100% 0%, rgba(232, 131, 58, .28), transparent 60%),
+		radial-gradient(24rem 14rem at 100% 0%, rgba(84, 130, 178, .28), transparent 60%),
 		var(--night);
 	font-family: var(--display);
 	font-size: clamp(1.3rem, 2.4vw, 1.75rem);
