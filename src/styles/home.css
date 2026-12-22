@@ -528,6 +528,9 @@ html.reveal-ready .home .reveal:not(.is-in) { opacity: 0; transform: translateY(
 	.hp-services-grid, .hp-formats { grid-template-columns: 1fr }
 	.hp-hero-ctas .btn { flex: 1 1 100% }
 	.hp-hero-portrait { width: min(74%, 300px) }
+	/* Écrans étroits (360 px et moins) : le surtitre passe à la ligne au lieu d'élargir la page. */
+	.hp-hero-grid { grid-template-columns: minmax(0, 1fr) }
+	.hp-eyebrow span { white-space: normal }
 	/* Two fixed lines on phones: the second group aligns under the first. */
 	.hp-eyebrow span + span { flex-basis: 100%; padding-left: calc(32px + .65rem) }
 	.hp-eyebrow span + span::before { display: none }
