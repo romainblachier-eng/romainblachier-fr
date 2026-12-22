@@ -53,7 +53,7 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 .hp-overline--solo { margin: 0 }
 .hp-title {
 	font-size: clamp(2rem, 3.6vw, 2.9rem);
-	font-weight: 500;
+	font-weight: 600;
 	letter-spacing: -.02em;
 	line-height: 1.08;
 }
@@ -116,15 +116,13 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 }
 .hp-hero-title {
 	font-size: clamp(3.1rem, 7.8vw, 6.2rem);
-	font-weight: 500;
-	letter-spacing: -.035em;
+	font-weight: 600;
+	letter-spacing: -.03em;
 	line-height: .95;
 	color: var(--ink);
 }
 .hp-hero-title span {
 	display: block;
-	font-style: italic;
-	font-weight: 400;
 	color: var(--accent-warm);
 }
 .hp-hero-lede {

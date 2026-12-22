@@ -213,7 +213,7 @@ html[lang="zh-Hant"] .page-title { letter-spacing: 0; line-height: 1.15 }
 .page-body .ip-contact a[href^="mailto:"] {
 	font-family: var(--display);
 	font-size: clamp(1.3rem, 2.2vw, 1.6rem);
-	font-weight: 500;
+	font-weight: 600;
 	text-decoration: none;
 	border-bottom: 1.5px solid var(--spark);
 	padding-bottom: 2px;
@@ -281,7 +281,7 @@ html[lang="zh-Hant"] .page-title { letter-spacing: 0; line-height: 1.15 }
 .contact-email {
 	font-family: var(--display);
 	font-size: clamp(1.3rem, 2.2vw, 1.55rem);
-	font-weight: 500;
+	font-weight: 600;
 	border-bottom-width: 1.5px;
 	border-bottom-color: var(--spark);
 	overflow-wrap: anywhere;
