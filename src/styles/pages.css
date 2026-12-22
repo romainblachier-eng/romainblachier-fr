@@ -44,7 +44,7 @@ main.ip::before {
 	max-width: 20ch;
 	margin-bottom: .4em;
 	font-size: clamp(2.6rem, 6.2vw, 4.6rem);
-	font-weight: 500;
+	font-weight: 600;
 	letter-spacing: -.03em;
 	line-height: 1;
 }
@@ -82,7 +82,7 @@ html[lang="zh-Hant"] .page-title { letter-spacing: 0; line-height: 1.15 }
 :where(.page-body) h2 {
 	margin: 3rem 0 1rem;
 	font-size: clamp(1.55rem, 2.4vw, 2rem);
-	font-weight: 500;
+	font-weight: 600;
 	letter-spacing: -.015em;
 }
 :where(.page-body) > h2:first-child { margin-top: 0 }
@@ -294,7 +294,7 @@ html[lang="zh-Hant"] .page-title { letter-spacing: 0; line-height: 1.15 }
 	border-radius: var(--radius);
 	box-shadow: var(--shadow-md);
 }
-.ip-form-card h2 { margin-bottom: 1.25rem; font-size: clamp(1.45rem, 2.2vw, 1.75rem); font-weight: 500 }
+.ip-form-card h2 { margin-bottom: 1.25rem; font-size: clamp(1.45rem, 2.2vw, 1.75rem); font-weight: 600 }
 
 /* Publications index */
 .pubs-hint { margin-top: -.15rem; font-size: .92rem; color: var(--muted) }
