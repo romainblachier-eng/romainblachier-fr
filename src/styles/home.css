@@ -31,26 +31,7 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 	align-items: end;
 	max-width: none;
 }
-.hp-overline {
-	display: flex;
-	align-items: center;
-	gap: .6rem;
-	margin-bottom: .8rem;
-	font-family: var(--sans);
-	font-size: .74rem;
-	font-weight: 600;
-	letter-spacing: .14em;
-	text-transform: uppercase;
-	color: var(--accent-warm);
-}
-.hp-overline::before {
-	content: "";
-	width: 24px;
-	height: 2px;
-	border-radius: 2px;
-	background: var(--spark);
-}
-.hp-overline--solo { margin: 0 }
+.hp-overline { margin-bottom: .8rem; font-size: 1.1rem; font-weight: 600; color: var(--ink) }
 .hp-title {
 	font-size: clamp(2rem, 3.6vw, 2.9rem);
 	font-weight: 600;
@@ -81,28 +62,6 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 	gap: clamp(2rem, 5vw, 5rem);
 	align-items: center;
 }
-.hp-eyebrow {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-	gap: .35rem .65rem;
-	font-size: .78rem;
-	font-weight: 600;
-	letter-spacing: .12em;
-	text-transform: uppercase;
-	color: var(--accent-warm);
-	margin-bottom: 1.5rem;
-}
-.hp-eyebrow span { white-space: nowrap }
-.hp-eyebrow span + span::before { content: "|"; margin-right: .65rem; color: var(--faint) }
-.hp-eyebrow::before {
-	content: "";
-	width: 32px;
-	height: 2px;
-	border-radius: 2px;
-	background: var(--spark);
-	flex-shrink: 0;
-}
 .hp-hero-title {
 	font-size: clamp(3.1rem, 7.8vw, 6.2rem);
 	font-weight: 600;
@@ -113,8 +72,16 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 .hp-hero-title span {
 	display: block;
 }
+.hp-hero-role {
+	margin-top: 1.4rem;
+	font-size: clamp(1.2rem, 1.9vw, 1.5rem);
+	font-weight: 600;
+	line-height: 1.35;
+	color: var(--accent-warm);
+	text-wrap: balance;
+}
 .hp-hero-lede {
-	margin: 1.75rem 0 2.25rem;
+	margin: 1.1rem 0 2.25rem;
 	max-width: 34em;
 	font-size: clamp(1.08rem, 1.5vw, 1.28rem);
 	line-height: 1.6;
@@ -162,10 +129,9 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 }
 .hp-proof dt {
 	margin-bottom: .35rem;
-	font-size: .7rem;
+	font-size: .9rem;
 	font-weight: 600;
-	letter-spacing: .12em;
-	text-transform: uppercase;
+	line-height: 1.35;
 	color: var(--accent-warm);
 }
 .hp-proof dd {
@@ -218,10 +184,8 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 }
 .hp-feature:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--line-strong) }
 .hp-feature-kind {
-	font-size: .72rem;
+	font-size: .88rem;
 	font-weight: 600;
-	letter-spacing: .12em;
-	text-transform: uppercase;
 	color: var(--accent-warm);
 }
 .hp-feature-source { font-size: 1.4rem; font-weight: 600; letter-spacing: -.01em }
@@ -235,6 +199,19 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 	margin-bottom: .6rem;
 }
 .hp-feature .link-arrow { align-self: flex-start }
+
+/* Ce que montrent mes travaux : trois thèses, sans cartes */
+.hp-findings { background: var(--surface); border-block: 1px solid var(--line) }
+.hp-findings-grid {
+	list-style: none;
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 2rem clamp(1.5rem, 3.5vw, 3rem);
+}
+.hp-finding { display: flex; flex-direction: column; padding-top: 1.1rem; border-top: 2px solid var(--ink) }
+.hp-finding h3 { font-size: .93rem; font-weight: 600; color: var(--accent-warm) }
+.hp-finding-text { flex: 1; margin: .7rem 0 1.2rem; font-size: 1.16rem; font-weight: 500; line-height: 1.5; color: var(--ink); text-wrap: pretty }
+.hp-finding-source { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .9rem; font-size: .86rem; color: var(--muted) }
 
 /* Publications : une seule liste chronologique, façon bibliographie */
 .hp-latest { background: var(--surface); border-top: 1px solid var(--line) }
@@ -273,10 +250,8 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 }
 .hp-press-label {
 	text-align: center;
-	font-size: .74rem;
+	font-size: .95rem;
 	font-weight: 600;
-	letter-spacing: .14em;
-	text-transform: uppercase;
 	color: var(--muted);
 }
 .home .hp-press .media-logos-band {
@@ -336,11 +311,7 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 	color: var(--muted);
 }
 .hp-service-for span {
-	margin-right: .25rem;
 	font-weight: 600;
-	letter-spacing: .06em;
-	text-transform: uppercase;
-	font-size: .72rem;
 	color: var(--accent-warm);
 }
 .hp-training-more { margin-top: 2rem }
@@ -403,15 +374,6 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 	line-height: 1.25;
 	color: var(--ink);
 	margin-bottom: .55rem;
-}
-.hp-format dt::before {
-	content: "";
-	display: block;
-	width: 28px;
-	height: 3px;
-	border-radius: 2px;
-	background: var(--spark);
-	margin-bottom: 1rem;
 }
 .hp-format dd { font-size: .9rem; line-height: 1.65; color: var(--text) }
 .home .hp-training-logos .training-band { margin: 2.75rem 0 0 }
@@ -514,7 +476,7 @@ html.reveal-ready .home .reveal:not(.is-in) { opacity: 0; transform: translateY(
 	.hp-hero-grid { grid-template-columns: 1fr; gap: 3rem }
 	.hp-hero-portrait { justify-self: center; width: min(82%, 380px) }
 	.hp-head--split { grid-template-columns: 1fr }
-	.hp-refs-grid { grid-template-columns: 1fr }
+	.hp-refs-grid, .hp-findings-grid { grid-template-columns: 1fr }
 	.hp-biblio-row { grid-template-columns: 7rem minmax(0, 1fr) }
 	.hp-biblio-main { grid-column: 2 }
 	.hp-training-grid { grid-template-columns: 1fr }
@@ -528,13 +490,7 @@ html.reveal-ready .home .reveal:not(.is-in) { opacity: 0; transform: translateY(
 	.hp-services-grid, .hp-formats { grid-template-columns: 1fr }
 	.hp-hero-ctas .btn { flex: 1 1 100% }
 	.hp-hero-portrait { width: min(74%, 300px) }
-	/* Écrans étroits (360 px et moins) : le surtitre passe à la ligne au lieu d'élargir la page. */
 	.hp-hero-grid { grid-template-columns: minmax(0, 1fr) }
-	.hp-eyebrow span { white-space: normal }
-	/* Two fixed lines on phones: the second group aligns under the first. */
-	.hp-eyebrow span + span { flex-basis: 100%; padding-left: calc(32px + .65rem) }
-	.hp-eyebrow span + span::before { display: none }
-
 	.hp-service:hover { transform: none }
 	/* Date et média sur une ligne, titre dessous. */
 	.hp-biblio-row { grid-template-columns: auto minmax(0, 1fr); gap: .2rem .75rem; padding: .8rem 0 }
@@ -543,7 +499,7 @@ html.reveal-ready .home .reveal:not(.is-in) { opacity: 0; transform: translateY(
 	.hp-biblio-source { font-size: .85rem }
 	.hp-biblio-title { font-size: 1rem; line-height: 1.4 }
 	.hp-biblio-kind { display: inline }
-	.hp-biblio-kind::before { content: "· " }
+	.hp-biblio-kind { margin-left: .35rem }
 
 	.home .hp-press .media-logos-inner { gap: 1rem 1.4rem }
 	.home .hp-press .media-logo-item { height: 30px }
@@ -560,6 +516,5 @@ html.reveal-ready .home .reveal:not(.is-in) { opacity: 0; transform: translateY(
 	.hp-stat { padding: 1rem 0; border-bottom: 1px solid rgba(255, 255, 255, .12) }
 	.hp-formats { gap: 0; border-top: 1px solid var(--line) }
 	.hp-format { padding: 1.25rem 0; background: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0 }
-	.hp-format dt::before { margin-bottom: .75rem }
 	.hp-ref { padding: 1.4rem 1.25rem }
 }

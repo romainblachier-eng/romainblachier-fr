@@ -82,7 +82,7 @@ const elsewhere: { href: string; label: string; logo?: { src: string }; logoHeig
 	</div>
 
 	<div class="footer-bottom">
-		<p>&copy; {today.getFullYear()} Romain Blachier · {t('footer.rights')}</p>
+		<p>&copy; {today.getFullYear()} Romain Blachier. {t('footer.rights')}</p>
 	</div>
 </footer>
 
@@ -139,14 +139,11 @@ const elsewhere: { href: string; label: string; logo?: { src: string }; logoHeig
 	.footer-affil:hover,
 	.footer-mail:hover { border-color: var(--ink) }
 
-	/* Colophon headings: serif italic rather than tracked-out capitals. */
 	.footer-heading {
 		font-family: var(--sans);
-		font-size: .74rem;
+		font-size: .95rem;
 		font-weight: 600;
 		color: var(--accent-warm);
-		letter-spacing: .14em;
-		text-transform: uppercase;
 		margin-bottom: 1rem;
 	}
 	.footer-col ul {

@@ -42,8 +42,16 @@ const CONFLITS_VIDEO = `https://www.youtube.com/watch?v=${CONFLITS_VIDEO_ID}`;
 type TagKey = Parameters<typeof t>[0];
 const copy = {
 	fr: {
-		video: { kind: 'Podcast vidéo · 18 décembre 2026', title: '« Cameroun : les défis d’un pays africain »', text: 'Invité de Jean-Baptiste Noé pour le podcast de la Revue Conflits. Le Cameroun veut devenir un grand producteur d’énergie en Afrique centrale et disposer d’assez d’électricité pour développer son industrie. L’émission aborde aussi la situation dans les régions anglophones et dans le nord.', link: 'Voir sur YouTube (43 min) →', alt: 'Extrait de l’émission « Cameroun : les défis d’un pays africain », Revue Conflits' },
-		podcast: { kind: 'Podcast · 9 décembre 2026', title: '« La Chine installe près de la moitié des centrales nucléaires dans le monde »', text: 'Invité de Fabienne Sintes dans « Un jour dans le monde » sur France Inter : pourquoi y a-t-il un retour du nucléaire ?', link: 'Écouter l’émission (16 min) →', alt: 'Visuel France Inter : Romain Blachier, invité d’« Un jour dans le monde » de Fabienne Sintes, à 18h20' },
+		findings: {
+			title: "Ce que montrent mes travaux",
+			items: {
+				nuclear: { topic: "Nucléaire et canicules", text: "La moyenne annuelle des pertes masque l'essentiel : les réacteurs s'arrêtent quand la demande de froid augmente et que les pays voisins manquent d'eau eux aussi." },
+				africa: { topic: "Afrique centrale", text: "Kinshasa, Douala et Brazzaville concentrent la demande d'électricité, sans pouvoir de décision sur les systèmes qui les alimentent." },
+				taiwan: { topic: "Taïwan", text: "Le vent, la géothermie et le capital sont là. Ce qui manque, c'est la capacité des institutions à exécuter." },
+			},
+		},
+		video: { kind: 'Podcast vidéo, 18 décembre 2026', title: '« Cameroun : les défis d’un pays africain »', text: 'Invité de Jean-Baptiste Noé pour le podcast de la Revue Conflits. Le Cameroun veut devenir un grand producteur d’énergie en Afrique centrale et disposer d’assez d’électricité pour développer son industrie. L’émission aborde aussi la situation dans les régions anglophones et dans le nord.', link: 'Voir sur YouTube (43 min) →', alt: 'Extrait de l’émission « Cameroun : les défis d’un pays africain », Revue Conflits' },
+		podcast: { kind: 'Podcast, 9 décembre 2026', title: '« La Chine installe près de la moitié des centrales nucléaires dans le monde »', text: 'Invité de Fabienne Sintes dans « Un jour dans le monde » sur France Inter : pourquoi y a-t-il un retour du nucléaire ?', link: 'Écouter l’émission (16 min) →', alt: 'Visuel France Inter : Romain Blachier, invité d’« Un jour dans le monde » de Fabienne Sintes, à 18h20' },
 		featured: [
 			{ kind: t("alaune.kind.tribune"), source: "Les Echos", text: "Affaire Mbappé : « Les ligues et les clubs devraient appliquer aux recettes chinoises une décote pour risque politique, comme le fait un investisseur dans un pays instable »", href: LES_ECHOS },
 			{ kind: t("alaune.kind.tribune"), source: "Le Monde", text: "« Centrales nucléaires à l'arrêt : le scénario combinant canicule durable, eau trop chaude et baisse des débits met à mal le parc français »", href: LE_MONDE },
@@ -54,16 +62,14 @@ const copy = {
 		// reste dans la liste de la page Recherche). Sources : courriel du CTHS du 1er décembre 2026
 		// et courriel des World Sustainable Energy Days du 2 décembre 2026. À revoir après mai 2027.
 		next: {
-			kind: "À venir · 2027",
+			kind: "À venir en 2027",
 			source: "Deux communications retenues",
 			text: "Aux World Sustainable Energy Days (Wels, Autriche, 2-5 mars 2027), un poster qui compare la France et Taïwan face aux nouvelles demandes de raccordement sur des réseaux électriques saturés. Au 151e Congrès national des sociétés historiques et scientifiques (CTHS, Lyon, 12-14 mai 2027), une communication sur le « bouclier de silicium » à l'épreuve de la vulnérabilité électrique taïwanaise.",
 			link: "Les conférences →",
 		},
 		proofLabel: "Repères",
 		pressLabel: "Dans la presse",
-		servicesOverline: "Services",
 		topicsMore: "Voir toutes les thématiques",
-		referencesOverline: "Parcours",
 		institutional: [
 			"Expert associé, Fondation Jean-Jaurès",
 			"Membre du collège société civile, Plateforme RSE (France Stratégie)",
@@ -80,8 +86,16 @@ const copy = {
 		topics: ["tag.energy_markets", "tag.geopolitics", "tag.oil", "tag.africa", "tag.taiwan", "tag.nuclear", "tag.transition", "tag.renewables", "tag.sovereignty"],
 	},
 	en: {
-		video: { kind: 'Video podcast · 18 December 2026', title: '“Cameroon: the challenges facing an African country”', text: 'Guest of Jean-Baptiste Noé on the Revue Conflits podcast. Cameroon wants to become a major energy producer in Central Africa and to have enough electricity to develop its industry. The programme also covers the situation in the English-speaking regions and in the north.', link: 'Watch on YouTube (43 min, in French) →', alt: 'Still from the programme “Cameroun : les défis d’un pays africain”, Revue Conflits' },
-		podcast: { kind: 'Podcast · 9 December 2026', title: '“China is building nearly half of the world’s nuclear power plants”', text: 'Guest of Fabienne Sintes on “Un jour dans le monde”, France Inter: why is nuclear power making a comeback?', link: 'Listen to the programme (16 min, in French) →', alt: 'France Inter visual: Romain Blachier, guest on Fabienne Sintes’s “Un jour dans le monde” at 6:20 pm' },
+		findings: {
+			title: "What my work shows",
+			items: {
+				nuclear: { topic: "Nuclear power and heatwaves", text: "The annual average of lost output hides what matters most: reactors shut down just as cooling demand rises and neighbouring countries run short of water too." },
+				africa: { topic: "Central Africa", text: "Kinshasa, Douala and Brazzaville concentrate electricity demand, yet have no decision-making power over the systems that supply them." },
+				taiwan: { topic: "Taiwan", text: "The wind, the geothermal potential and the capital are there. What is missing is the institutions' capacity to execute." },
+			},
+		},
+		video: { kind: 'Video podcast, 18 December 2026', title: '“Cameroon: the challenges facing an African country”', text: 'Guest of Jean-Baptiste Noé on the Revue Conflits podcast. Cameroon wants to become a major energy producer in Central Africa and to have enough electricity to develop its industry. The programme also covers the situation in the English-speaking regions and in the north.', link: 'Watch on YouTube (43 min, in French) →', alt: 'Still from the programme “Cameroun : les défis d’un pays africain”, Revue Conflits' },
+		podcast: { kind: 'Podcast, 9 December 2026', title: '“China is building nearly half of the world’s nuclear power plants”', text: 'Guest of Fabienne Sintes on “Un jour dans le monde”, France Inter: why is nuclear power making a comeback?', link: 'Listen to the programme (16 min, in French) →', alt: 'France Inter visual: Romain Blachier, guest on Fabienne Sintes’s “Un jour dans le monde” at 6:20 pm' },
 		featured: [
 			{ kind: t("alaune.kind.tribune"), source: "Les Echos", text: "The Mbappé affair: \"Leagues and clubs should apply a political-risk discount to Chinese revenue, as an investor does in an unstable country\"", href: LES_ECHOS },
 			{ kind: t("alaune.kind.tribune"), source: "Le Monde", text: "\"Nuclear reactors shut down: the combination of a lasting heatwave, water that is too warm and falling river flows is straining the French fleet\"", href: LE_MONDE },
@@ -89,16 +103,14 @@ const copy = {
 			{ kind: t("alaune.kind.conference"), source: t("alaune.conference.title"), text: t("alaune.conference.topic"), href: AIEE, date: "2026-11-25" },
 		],
 		next: {
-			kind: "Upcoming · 2027",
+			kind: "Upcoming in 2027",
 			source: "Two papers accepted",
 			text: "At the World Sustainable Energy Days (Wels, Austria, 2–5 March 2027), a poster comparing how France and Taiwan handle new grid connection requests on saturated power grids. At the 151st National Congress of Historical and Scientific Societies (CTHS, Lyon, 12–14 May 2027), a paper on Taiwan's “silicon shield” and its electricity vulnerability.",
 			link: "Talks and conferences →",
 		},
 		proofLabel: "Key facts",
 		pressLabel: "In the press",
-		servicesOverline: "Services",
 		topicsMore: "See all topics",
-		referencesOverline: "Background",
 		institutional: [
 			"Associate fellow, Fondation Jean-Jaurès",
 			"Civil-society college member, CSR Platform (France Stratégie)",
@@ -115,8 +127,16 @@ const copy = {
 		topics: ["tag.energy_markets", "tag.geopolitics", "tag.oil", "tag.africa", "tag.taiwan", "tag.nuclear", "tag.transition", "tag.renewables", "tag.sovereignty"],
 	},
 	zh: {
-		video: { kind: '影音 Podcast · 2026 年 12 月 18 日', title: '〈喀麥隆：一個非洲國家的挑戰〉', text: '受邀上法國地緣政治期刊《Revue Conflits》由 Jean-Baptiste Noé 主持的 Podcast。喀麥隆希望成為中部非洲的能源生產大國，並擁有足夠電力以發展工業。節目也談到英語區與北部的情勢。', link: '在 YouTube 觀看（43 分鐘，法語）→', alt: '《Revue Conflits》節目〈Cameroun : les défis d’un pays africain〉畫面' },
-		podcast: { kind: 'Podcast · 2026 年 12 月 9 日', title: '〈全球近半數核電機組由中國興建〉', text: '受邀於法國國際廣播電台（France Inter）Fabienne Sintes 主持的節目《Un jour dans le monde》：核能為何回歸？', link: '收聽節目（16 分鐘，法語）→', alt: 'France Inter 節目宣傳圖：Romain Blachier 受邀上《Un jour dans le monde》' },
+		findings: {
+			title: "我的研究指出什麼",
+			items: {
+				nuclear: { topic: "核電與熱浪", text: "年平均損失掩蓋了關鍵：反應爐停機之時，正是冷氣需求上升、鄰國同樣缺水之際。" },
+				africa: { topic: "中部非洲", text: "金夏沙、杜阿拉與布拉乍維爾集中了用電需求，對供電給它們的電力系統卻沒有決策權。" },
+				taiwan: { topic: "台灣", text: "風能、地熱與資本都在，缺的是制度的執行能力。" },
+			},
+		},
+		video: { kind: '影音 Podcast，2026 年 12 月 18 日', title: '〈喀麥隆：一個非洲國家的挑戰〉', text: '受邀上法國地緣政治期刊《Revue Conflits》由 Jean-Baptiste Noé 主持的 Podcast。喀麥隆希望成為中部非洲的能源生產大國，並擁有足夠電力以發展工業。節目也談到英語區與北部的情勢。', link: '在 YouTube 觀看（43 分鐘，法語）→', alt: '《Revue Conflits》節目〈Cameroun : les défis d’un pays africain〉畫面' },
+		podcast: { kind: 'Podcast，2026 年 12 月 9 日', title: '〈全球近半數核電機組由中國興建〉', text: '受邀於法國國際廣播電台（France Inter）Fabienne Sintes 主持的節目《Un jour dans le monde》：核能為何回歸？', link: '收聽節目（16 分鐘，法語）→', alt: 'France Inter 節目宣傳圖：Romain Blachier 受邀上《Un jour dans le monde》' },
 		featured: [
 			{ kind: t("alaune.kind.tribune"), source: "《回聲報》Les Echos", text: "姆巴佩事件：〈聯賽與球會應對中國收入計入政治風險折價，一如投資人面對不穩定國家〉", href: LES_ECHOS },
 			{ kind: t("alaune.kind.tribune"), source: "《世界報》Le Monde", text: "〈核電機組停機：持續熱浪、水溫過高與河川流量下降的疊加情境，正衝擊法國核電機隊〉", href: LE_MONDE },
@@ -124,16 +144,14 @@ const copy = {
 			{ kind: t("alaune.kind.conference"), source: t("alaune.conference.title"), text: t("alaune.conference.topic"), href: AIEE, date: "2026-11-25" },
 		],
 		next: {
-			kind: "近期活動 · 2027 年",
+			kind: "2027 年活動",
 			source: "兩篇論文獲接受",
 			text: "世界永續能源日（World Sustainable Energy Days，奧地利韋爾斯，2027 年 3 月 2–5 日）：海報論文，比較法國與臺灣如何因應飽和電網上的新增併網需求。第 151 屆法國全國歷史與科學學會大會（CTHS，里昂，2027 年 5 月 12–14 日）：論文探討臺灣的「矽盾」及其電力脆弱性。",
 			link: "了解更多 →",
 		},
 		proofLabel: "重點",
 		pressLabel: "媒體",
-		servicesOverline: "服務",
 		topicsMore: "查看所有主題",
-		referencesOverline: "經歷",
 		institutional: [
 			"讓·饒勒斯基金會副研究員",
 			"法國戰略署企業社會責任平台公民社會委員",
@@ -150,15 +168,14 @@ const copy = {
 		topics: ["tag.energy_markets", "tag.geopolitics", "tag.oil", "tag.africa", "tag.taiwan", "tag.nuclear", "tag.transition", "tag.sovereignty"],
 	},
 }[lang] as {
+	findings: { title: string; items: Record<"nuclear" | "africa" | "taiwan", { topic: string; text: string }> };
 	video: { kind: string; title: string; text: string; link: string; alt: string };
 	podcast: { kind: string; title: string; text: string; link: string; alt: string };
 	featured: { kind: string; source: string; text: string; href: string; date?: string }[];
 	next: { kind: string; source: string; text: string; link: string };
 	proofLabel: string;
 	pressLabel: string;
-	servicesOverline: string;
 	topicsMore: string;
-	referencesOverline: string;
 	institutional: (string | { text: string; href: string })[];
 	culture: { text: string; em?: string }[];
 	upcoming: (list: string[]) => string;
@@ -206,6 +223,17 @@ const biblio = [
 		})),
 ].sort((a, b) => b.date.valueOf() - a.date.valueOf());
 
+// « Ce que montrent mes travaux » : trois thèses reprises des fiches, chacune liée à la sienne.
+const findings = ([
+	["nuclear", "le-monde-centrales-nucleaires-canicule-debits"],
+	["africa", "jean-jaures-electricite-afrique-centrale"],
+	["taiwan", "taipei-times-transition-energetique-taiwan"],
+] as const).map(([key, id]) => {
+	const pub = allPubs.find((p) => p.id === id);
+	if (!pub) throw new Error(`Accueil : fiche introuvable (${id})`);
+	return { ...copy.findings.items[key], media: pub.data.media, date: pub.data.pubDate, href: getLocalePath(lang, `/publications/${pub.data.mediaSlug}/${pub.id}/`) };
+});
+
 const publicationsHref = getLocalePath(lang, "/publications/");
 const conseilHref = routePath("conseil", lang);
 const rechercheHref = routePath("recherche", lang);
@@ -250,10 +278,8 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 	<section class="hp-hero">
 		<div class="hp-wrap hp-hero-grid">
 			<div class="hp-hero-copy">
-				<p class="hp-eyebrow">
-					{t("hero.subtitle").split("|").map((part) => <span>{part.trim()}</span>)}
-				</p>
 				<h1 class="hp-hero-title">Romain <span>Blachier</span></h1>
+				<p class="hp-hero-role">{t("hero.subtitle")}</p>
 				<p class="hp-hero-lede">{t("hero.pitch")}</p>
 				<div class="hp-hero-ctas">
 					<a class="btn btn-primary" href="#contact">
@@ -301,7 +327,6 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 		<div class="hp-wrap">
 			<div class="hp-head hp-head--split reveal">
 				<div>
-					<p class="hp-overline">{copy.servicesOverline}</p>
 					<h2 class="hp-title" id="hp-services-title">{t("services.title")}</h2>
 				</div>
 				<p class="hp-intro">{t("services.intro")}</p>
@@ -322,6 +347,24 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 					</li>
 				))}
 			</ol>
+		</div>
+	</section>
+
+	<!-- Ce que montrent mes travaux -->
+	<section class="hp-section hp-findings" aria-labelledby="hp-findings-title">
+		<div class="hp-wrap">
+			<div class="hp-head reveal">
+				<h2 class="hp-title" id="hp-findings-title">{copy.findings.title}</h2>
+			</div>
+			<ul class="hp-findings-grid">
+				{findings.map((f) => (
+					<li class="hp-finding reveal">
+						<h3>{f.topic}</h3>
+						<p class="hp-finding-text">{f.text}</p>
+						<p class="hp-finding-source"><a class="link-arrow" href={f.href}>{f.media} →</a> <FormattedDate date={f.date} lang={lang} /></p>
+					</li>
+				))}
+			</ul>
 		</div>
 	</section>
 
@@ -358,7 +401,6 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 		<div class="hp-wrap">
 			<div class="hp-head hp-head--row reveal">
 				<div>
-					<p class="hp-overline">{t("alaune.overline")}</p>
 					<h2 class="hp-title" id="hp-latest-title">{t("latest.title")}</h2>
 				</div>
 				<a class="link-arrow hp-head-link" href={publicationsHref}>{t("latest.all")}</a>
@@ -390,7 +432,6 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 		<div class="hp-wrap">
 			<div class="hp-head hp-head--split reveal">
 				<div>
-					<p class="hp-overline">{t("formateur.overline")}</p>
 					<h2 class="hp-title" id="hp-training-title">{t("formateur.title")}</h2>
 				</div>
 				<p class="hp-intro">{t("formateur.intro")}</p>
@@ -461,7 +502,6 @@ const arrow = '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>';
 	<section class="hp-section hp-refs" aria-labelledby="hp-refs-title">
 		<div class="hp-wrap">
 			<div class="hp-head reveal">
-				<p class="hp-overline">{copy.referencesOverline}</p>
 				<h2 class="hp-title" id="hp-refs-title">{t("references.title")}</h2>
 			</div>
 			<div class="hp-refs-grid">

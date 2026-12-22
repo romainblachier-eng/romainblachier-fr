@@ -48,16 +48,6 @@ main.ip::before {
 	letter-spacing: -.03em;
 	line-height: 1;
 }
-/* Accent rule above every title, as on the home overlines. */
-.page-title::before {
-	content: "";
-	display: block;
-	width: 40px;
-	height: 3px;
-	border-radius: 2px;
-	background: var(--spark);
-	margin-bottom: 1.5rem;
-}
 .page-lede {
 	/* The text wraps at about 42rem; the rule underneath spans the column. */
 	padding: 0 max(0px, calc(100% - 42rem)) clamp(2rem, 4vw, 2.75rem) 0;
@@ -124,15 +114,6 @@ html[lang="zh-Hant"] .page-title { letter-spacing: 0; line-height: 1.15 }
 	font-size: clamp(1.45rem, 2.1vw, 1.85rem);
 	line-height: 1.15;
 }
-.ip-sec > h2::before {
-	content: "";
-	display: block;
-	width: 28px;
-	height: 3px;
-	border-radius: 2px;
-	background: var(--spark);
-	margin-bottom: 1rem;
-}
 .ip-sec-body {
 	grid-column: 2;
 	min-width: 0;
@@ -156,15 +137,6 @@ html[lang="zh-Hant"] .page-title { letter-spacing: 0; line-height: 1.15 }
 	font-weight: 600;
 	line-height: 1.25;
 	letter-spacing: -.01em;
-}
-.ip-card h3:not(.hp-feature-kind)::before {
-	content: "";
-	display: block;
-	width: 28px;
-	height: 3px;
-	border-radius: 2px;
-	background: var(--spark);
-	margin-bottom: 1rem;
 }
 .ip-card p, .ip-card ul { margin: 0; font-size: .95rem; line-height: 1.65 }
 .ip-card li:last-child { margin-bottom: 0 }
