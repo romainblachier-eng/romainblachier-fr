@@ -3,24 +3,16 @@ media: "Telos"
 mediaSlug: telos
 lienCanonique: "https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html"
 kind: tribune
-title: "Mon article sur Telos : la sortie des Émirats de l'OPEP n'est pas celle qu'on croit"
-description: "Publié sur Telos, cet article analyse le retrait des Émirats arabes unis de l'OPEP en avril 2026 — non pas comme une rupture soudaine, mais comme l'aboutissement logique d'une stratégie de quinze ans de maximisation de la rente pétrolière."
-pubDate: 2026-05-12T10:00:00.000Z
+title: "Énergie: la sortie des Émirats Arabes Unis de l'OPEP n'est pas celle qu'on croit — Telos"
+description: "Article dans Telos, 12 mai 2026 : la sortie des Émirats de l'OPEP n'est pas un coup de tête lié à la guerre, mais l'aboutissement d'une stratégie de rente."
+pubDate: 2026-05-12T05:31:15.000Z
 heroImage: '../../assets/telos-eu-logo-hero.jpg'
 ---
 
-Je viens de publier un article sur **Telos**, la revue en ligne fondée par Zaki Laïdi, sur la sortie des Émirats arabes unis de l'OPEP et ce qu'elle révèle de la stratégie énergétique émirienne.
+Je publie dans **[Telos](https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html)**, la revue en ligne fondée par Zaki Laïdi, un article paru le 12 mai 2026 : « Énergie: la sortie des Émirats Arabes Unis de l'OPEP n'est pas celle qu'on croit ».
 
-## Telos
+Le 28 avril 2026, les Émirats ont annoncé qu'ils quittaient l'OPEP et l'OPEP+. La presse a cru à une rupture soudaine, provoquée par la guerre et à la fermeture d'Ormuz. J'y lis plutôt l'aboutissement d'une stratégie ancienne : depuis le bras de fer de 2021 sur les quotas, Abou Dhabi augmente sa capacité de production et veut tirer le plus possible de sa rente pétrolière tant qu'elle dure, sans subir la discipline du cartel. Le ministre émirien de l'Énergie a lui-même expliqué que le moment choisi atténuait l'effet de la sortie sur le marché.
 
-**Telos** est une revue en ligne d'analyse et de débat fondée par le politiste Zaki Laïdi. Elle publie des contributions d'universitaires, de chercheurs et de spécialistes sur les grandes questions économiques, géopolitiques et sociales contemporaines. C'est un espace de réflexion exigeant, à la croisée du monde académique et du débat public.
+L'article relativise aussi le discours émirien sur la transition : le plan d'investissement d'ADNOC pour 2023-2027 consacre environ sept fois plus au fossile qu'aux renouvelables. J'en conclus que l'Europe doit coopérer avec les Émirats là où les intérêts se rejoignent vraiment, plutôt que de supposer un horizon de transition partagé : nucléaire civil, sécurité maritime, minéraux critiques, hydrogène et ammoniac bas carbone.
 
-## Le sujet : la sortie des Émirats de l'OPEP, aboutissement d'une trajectoire de quinze ans
-
-Le 28 avril 2026, les Émirats ont annoncé leur retrait de l'OPEP et de l'OPEP+. La presse y a vu une rupture liée à la guerre Iran-Ormuz. Dans cet article, je montre que **cette lecture est trompeuse** : la sortie est l'aboutissement d'une trajectoire engagée depuis 2021, quand Abou Dhabi a contesté publiquement les quotas du cartel pour la première fois.
-
-La stratégie émirienne repose sur un arbitrage clair : **tirer le maximum de la rente pétrolière tant qu'elle existe**, sans plus se plier aux règles communes qui brident la production. ADNOC a investi 150 milliards de dollars pour porter sa capacité à 5 millions de barils par jour. Le timing de la sortie — en pleine fermeture d'Ormuz — n'est pas opportuniste : c'est le moment où elle perturbe le moins les autres producteurs.
-
-L'article interroge aussi le récit émirien sur la transition énergétique. Malgré la présidence de la COP28 et les investissements dans Masdar, le ratio capex fossile/renouvelables d'ADNOC reste de 7 pour 1 — bien supérieur à celui des majors occidentales. L'article décrit les producteurs du Golfe comme des **partenaires pendant la transition**, non de la transition. Il faut donc coopérer là où les intérêts convergent vraiment : nucléaire civil, sécurité maritime, minéraux critiques, hydrogène bas-carbone.
-
-[Lire l'article complet sur Telos](https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html)
+→ [Lire l'article sur Telos](https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html)
