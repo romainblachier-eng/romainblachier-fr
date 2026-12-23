@@ -6,7 +6,7 @@
 type Trad = { fr: string; en: string; zh: string };
 
 export type Section = 'universitaire' | 'institutionnel' | 'specialise' | 'presse';
-export type Usage = 'bibliographie' | 'source' | 'discussion' | 'compteRendu';
+export type Usage = 'bibliographie' | 'source' | 'extrait' | 'discussion' | 'compteRendu';
 export type Attribution = 'nominative' | 'titre';
 
 export type Langue = 'fr' | 'en' | 'zh-Hant';
@@ -164,6 +164,28 @@ export const reprises: Reprise[] = [
 			fr: 'Reprend la distinction entre trois canaux de la paradiplomatie taïwanaise (bureaux de représentation, organismes non gouvernementaux, coopération décentralisée) et l\'argument selon lequel la dispersion des liens locaux les rend difficiles à rompre.',
 			en: 'Takes up the distinction between three channels of Taiwanese paradiplomacy (representative offices, non-governmental bodies, decentralised cooperation) and the argument that the dispersion of local ties makes them hard to sever.',
 			zh: '採用台灣準外交三種管道的區分（代表處、非政府組織、分權合作），以及地方連結因分散而難以切斷的論點。',
+		},
+		attribution: 'nominative',
+	},
+	{
+		section: 'specialise',
+		auteur: 'Stegeman, T.',
+		annee: 2026,
+		titre: 'Newsletter #30 December 12-18',
+		langue: 'en',
+		support: {
+			fr: 'The Taiwan Desk, lettre d\'information hebdomadaire sur Taïwan, 18 décembre 2026',
+			en: 'The Taiwan Desk, weekly newsletter on Taiwan, 18 December 2026',
+			zh: 'The Taiwan Desk，台灣主題每週電子報，2026 年 12 月 18 日',
+		},
+		url: 'https://thetaiwandesk.substack.com/p/newsletter-30-december-12-18',
+		cite: [{ titre: "Beijing's 'Four Small Links' Has New Champion in Kinmen", langue: 'en', media: 'China Brief', fiche: 'jamestown-foundation/jamestown-kinmen-quatre-petites-liaisons' }],
+		localisation: { fr: 'rubrique « Research Desk »', en: 'section “Research Desk”', zh: '「Research Desk」欄目' },
+		usage: 'extrait',
+		precision: {
+			fr: 'Reproduit le passage qui présente les quatre liaisons voulues par Pékin entre le Fujian et les îles de Kinmen et Matsu, dont seule celle de l\'eau est en service.',
+			en: 'Reproduces the passage presenting the four links Beijing wants between Fujian and the islands of Kinmen and Matsu, of which only the water link is operational.',
+			zh: '轉載介紹北京推動福建與金門、馬祖之間四項連結的段落，其中僅通水已啟用。',
 		},
 		attribution: 'nominative',
 	},
