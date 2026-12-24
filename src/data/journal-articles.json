@@ -1,5 +1,42 @@
 [
 	{
+		"slug": "cahiers-igrac-28-fiabilite-electrique-brazzaville",
+		"title": "Du corridor énergétique au service urbain : gouverner la fiabilité électrique à Brazzaville",
+		"lang": "fr",
+		"journal": "Les Cahiers de l'IGRAC",
+		"publisher": "Interdisciplinaire Groupe de Recherche sur l'Afrique Contemporaine (IGRAC), Université Marien Ngouabi",
+		"number": "28",
+		"volume": null,
+		"year": 2026,
+		"issue_period": "Décembre",
+		"issn": "1818-6998",
+		"eissn": "3137-1558",
+		"revueFondeeEn": 2005,
+		"section": "Histoire et Science politique",
+		"comiteDeLecture": true,
+		"noteEditoriale": "« Comité scientifique et de lecture » nommé dans l'ours du n° 28.",
+		"keywords": [
+			"Brazzaville",
+			"fiabilité électrique",
+			"corridor énergétique",
+			"distribution d'électricité",
+			"régulation",
+			"décentralisation",
+			"redevabilité"
+		],
+		"pages": "33-59",
+		"doi": null,
+		"url": "https://flashumng.com/index.php/igrac/fr/index",
+		"relatedSitePublication": "igrac-fiabilite-electrique-brazzaville",
+		"aConfirmer": [
+			"url — page de la revue ; le n° 28 n'y est pas encore en ligne (constaté le 2026-12-24). À remplacer par l'URL de l'article, ou par HAL (hal-05921644) une fois le dépôt validé."
+		],
+		"sources": [
+			"Tiré à part du n° 28 transmis par la rédaction le 2026-12-24 : titre, rubrique, pagination, ISSN, e-ISSN, comité de lecture",
+			"Site de la revue, consulté le 2026-12-24 : n° 1 daté de 2005, dernier numéro en ligne n° 27"
+		]
+	},
+	{
 		"slug": "revue-energie-685-fenetre-de-rente",
 		"title": "La fenêtre de rente : la sortie émirienne de l'OPEP+ comme aboutissement",
 		"lang": "fr",

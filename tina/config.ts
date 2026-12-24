@@ -46,6 +46,7 @@ const MEDIA_OPTIONS = [
   { value: "gabonreview", label: "Gabonreview" },
   { value: "gabon-media-time", label: "Gabon Media Time" },
   { value: "gabonactu", label: "Gabonactu" },
+  { value: "cahiers-igrac", label: "Les Cahiers de l'IGRAC" },
 ];
 
 // Champs communs aux trois collections de publications (FR / EN / ZH).
