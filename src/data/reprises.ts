@@ -168,6 +168,28 @@ export const reprises: Reprise[] = [
 		attribution: 'titre',
 	},
 	{
+		section: 'institutionnel',
+		auteur: 'Blablová, V., Němečková, K., Kalivoda, A. et Šimalčík, M.',
+		annee: 2026,
+		titre: "How the EU cooperates its way into the global AI race: An overview of the EU's AI partnerships with 12 countries",
+		langue: 'en',
+		support: {
+			fr: 'rapport (CEIAS Papers), Central European Institute of Asian Studies, Bratislava, 18 novembre 2026, 143 p.',
+			en: 'report (CEIAS Papers), Central European Institute of Asian Studies, Bratislava, 18 November 2026, 143 pp.',
+			zh: '報告（CEIAS Papers），中歐亞洲研究所（CEIAS），布拉提斯拉瓦，2026 年 11 月 18 日，143 頁',
+		},
+		url: 'https://ceias.eu/wp-content/uploads/2026/11/How-the-EU-cooperates-its-way-into-the-global-AI-race-An-overview-of-the-EUs-AI-partnerships-with-12-countries_final.pdf',
+		cite: [{ titre: "Europe's chip de-risking has no energy chapter", langue: 'en', media: 'CEIAS', fiche: 'ceias/ceias-europe-chip-de-risking-energie' }],
+		localisation: { fr: 'p. 65, note 750', en: 'p. 65, note 750', zh: '第 65 頁註 750' },
+		usage: 'source',
+		precision: {
+			fr: "Appui de la recommandation d'intégrer les marges de réserve, les stocks de GNL et les contraintes de raccordement de Taïwan au suivi européen des risques d'approvisionnement en semi-conducteurs, et d'étendre la coopération entre l'UE et Taïwan sur la résilience énergétique.",
+			en: "Supports the recommendation to include Taiwan's reserve margins, LNG stocks and grid connection constraints in European monitoring of semiconductor supply risks, and to expand EU-Taiwan cooperation on energy resilience.",
+			zh: '用於支持以下建議：將台灣的備轉容量率、液化天然氣存量與併網限制納入歐洲半導體供應風險監測，並擴大歐盟與台灣在能源韌性方面的合作。',
+		},
+		attribution: 'nominative',
+	},
+	{
 		section: 'specialise',
 		auteur: 'Garner, D.',
 		annee: 2026,
