@@ -121,6 +121,32 @@ export const reprises: Reprise[] = [
 	},
 	{
 		section: 'institutionnel',
+		auteur: 'Blablová, V., Němečková, K., Kalivoda, A., Šimalčík, M.',
+		annee: 2026,
+		titre: 'How the EU cooperates its way into the global AI race: An overview of the EU\'s AI partnerships with 12 countries',
+		langue: 'en',
+		support: {
+			fr: 'rapport, Central European Institute of Asian Studies (CEIAS), Bratislava, 18 novembre 2026, 143 p.',
+			en: 'report, Central European Institute of Asian Studies (CEIAS), Bratislava, 18 November 2026, 143 pp.',
+			zh: '研究報告，Central European Institute of Asian Studies（CEIAS），布拉提斯拉瓦，2026 年 11 月 18 日，143 頁',
+		},
+		url: 'https://ceias.eu/wp-content/uploads/2026/11/How-the-EU-cooperates-its-way-into-the-global-AI-race-An-overview-of-the-EUs-AI-partnerships-with-12-countries_final.pdf#page=68',
+		cite: [{ titre: "Europe's chip de-risking has no energy chapter", langue: 'en', media: 'CEIAS Insights', fiche: 'ceias/ceias-europe-chip-de-risking-energie' }],
+		localisation: {
+			fr: 'p. 65, section sur Taïwan ; p. 126, note 750',
+			en: 'p. 65, section on Taiwan; p. 126, note 750',
+			zh: '第 65 頁台灣一節；第 126 頁註 750',
+		},
+		usage: 'source',
+		precision: {
+			fr: 'Appui d\'une recommandation : intégrer les marges de réserve, les stocks de gaz naturel liquéfié et les contraintes de raccordement de Taïwan au suivi européen des risques d\'approvisionnement en semi-conducteurs, et élargir la coopération entre l\'Union européenne et Taïwan sur la résilience énergétique.',
+			en: 'Supports a recommendation: bring Taiwan\'s reserve margins, liquefied natural gas stocks and grid connection constraints into European monitoring of semiconductor supply risks, and widen cooperation between the European Union and Taiwan on energy resilience.',
+			zh: '用於支持一項建議：將台灣的備用容量、液化天然氣存量與併網限制納入歐洲對半導體供應風險的監測，並擴大歐盟與台灣在能源韌性方面的合作。',
+		},
+		attribution: 'nominative',
+	},
+	{
+		section: 'institutionnel',
 		auteur: 'Fleener, C. L.',
 		annee: 2026,
 		titre: 'ADAK 2.0: Revitalizing America\'s Western Sentinel',
