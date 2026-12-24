@@ -32,7 +32,7 @@ interface Copy {
 const copies: Record<Lang, Copy> = {
 	fr: {
 		methode: 'Périmètre et méthode',
-		perimetre: "Ce relevé recense des textes écrits par des tiers qui renvoient explicitement à l'une de mes publications. Chaque référence a été contrôlée sur le document d'origine, accessible en ligne. Le relevé n'est pas exhaustif et s'arrête au 22 décembre 2026.",
+		perimetre: "Ce relevé recense des textes écrits par des tiers qui renvoient explicitement à l'une de mes publications. Chaque référence a été contrôlée sur le document d'origine, accessible en ligne. Le relevé n'est pas exhaustif et s'arrête au 24 décembre 2026.",
 		usagesIntro: 'Cinq usages sont distingués :',
 		usages: {
 			bibliographie: { nom: 'Référence bibliographique', def: 'la publication figure dans la bibliographie.' },
@@ -60,7 +60,7 @@ const copies: Record<Lang, Copy> = {
 	},
 	en: {
 		methode: 'Scope and method',
-		perimetre: 'This record lists texts written by third parties that refer explicitly to one of my publications. Each reference was checked against the original document, available online. It is not exhaustive and runs to 22 December 2026.',
+		perimetre: 'This record lists texts written by third parties that refer explicitly to one of my publications. Each reference was checked against the original document, available online. It is not exhaustive and runs to 24 December 2026.',
 		usagesIntro: 'Five uses are distinguished:',
 		usages: {
 			bibliographie: { nom: 'Bibliographic reference', def: 'the publication appears in the bibliography.' },
@@ -88,7 +88,7 @@ const copies: Record<Lang, Copy> = {
 	},
 	zh: {
 		methode: '範圍與方法',
-		perimetre: '本頁收錄由第三方撰寫、並明確引用我的著作的文本。每一筆均已對照可於網路查閱的原始文件。本清單並非完整，收錄至 2026 年 12 月 22 日。',
+		perimetre: '本頁收錄由第三方撰寫、並明確引用我的著作的文本。每一筆均已對照可於網路查閱的原始文件。本清單並非完整，收錄至 2026 年 12 月 24 日。',
 		usagesIntro: '引用方式分為五種：',
 		usages: {
 			bibliographie: { nom: '書目引用', def: '該著作列於參考文獻。' },
@@ -122,7 +122,7 @@ const typo = (s: string) =>
 	s
 		.replace(/ ([:;?!%»])/g, ' $1')
 		.replace(/« /g, '« ')
-		.replace(/\b(n°|p\.|note|référence) (\d)/g, '$1 $2')
+		.replace(/\b(n°|p\.|notes?|référence) (\d)/g, '$1 $2')
 		.replace(/(\d) p\./g, '$1 p.');
 const maj = (s: string) => s.charAt(0).toLocaleUpperCase('fr') + s.slice(1);
 const t = (s: string) => (lang === 'fr' ? typo(s) : s);

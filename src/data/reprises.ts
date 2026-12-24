@@ -95,6 +95,32 @@ export const reprises: Reprise[] = [
 	},
 	{
 		section: 'institutionnel',
+		auteur: 'Schneider, M. et al.',
+		annee: 2026,
+		titre: 'World Nuclear Industry Status Report 2026',
+		langue: 'en',
+		support: {
+			fr: 'rapport annuel, Mycle Schneider Consulting, Paris, 29 septembre 2026, 596 p.',
+			en: 'annual report, Mycle Schneider Consulting, Paris, 29 September 2026, 596 pp.',
+			zh: '年度報告，Mycle Schneider Consulting，巴黎，2026 年 9 月 29 日，596 頁',
+		},
+		url: 'https://www.worldnuclearreport.org/World-Nuclear-Industry-Status-Report-2026-HTML-version#footnote-740',
+		cite: [{ titre: "Taiwan's geothermal problem is above ground", langue: 'en', media: 'Taipei Times', fiche: 'taipei-times/taipei-times-geothermie-institutions-taiwan' }],
+		localisation: {
+			fr: 'chapitre « Taiwan Focus », notes 740 et 744',
+			en: 'chapter “Taiwan Focus”, notes 740 and 744',
+			zh: '「Taiwan Focus」一章，註 740 與註 744',
+		},
+		usage: 'source',
+		precision: {
+			fr: 'Source de deux passages : la demande d\'électricité que Taipower attend des semi-conducteurs et de l\'intelligence artificielle, plus de 5 GW d\'ici à 2030 (note 740), et le potentiel géothermique de l\'île, estimé à 40 GW, dont environ 10 GW jugés réellement exploitables (note 744).',
+			en: 'Source for two passages: the electricity demand Taipower expects from semiconductors and artificial intelligence, more than 5 GW by 2030 (note 740), and the island\'s geothermal potential, estimated at 40 GW, of which about 10 GW is considered realistically developable (note 744).',
+			zh: '兩處段落的資料來源：台電預期半導體與人工智慧產業的用電需求在 2030 年前將超過 5 GW（註 740）；台灣地熱潛能估計為 40 GW，其中約 10 GW 被認為實際可開發（註 744）。',
+		},
+		attribution: 'nominative',
+	},
+	{
+		section: 'institutionnel',
 		auteur: 'Fleener, C. L.',
 		annee: 2026,
 		titre: 'ADAK 2.0: Revitalizing America\'s Western Sentinel',
