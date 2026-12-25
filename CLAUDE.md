@@ -96,6 +96,10 @@ Notes :
 - Lapin Bleu SASU (Lyon) : structure indépendante de conseil et de formation, organisme de formation déclaré NDA 84692485869. Facturation France et international.
 - Expert référencé auprès de la Banque africaine de développement (BAD) depuis 2025.
 - Consultant inscrit au registre des consultants (CMS) de la Banque asiatique de développement (BAsD) depuis le 4 octobre 2026. Formulation sur le site : « consultant référencé / inscrit au registre », pas « expert énergie » (la spécialité n'est pas précisée par la BAsD).
+- Inscrit sur la liste d'experts de l'Agence européenne pour l'environnement (AEE, appel EEA/CEI/2024/5) depuis le 21 octobre 2026, après évaluation du dossier. L'AEE précise que l'inscription ne vaut ni contrat, ni qualité de représentant.
+- Inscrit dans la base d'experts de la Commission européenne (portail Funding & Tenders) depuis le 1er août 2026 : simple inscription, sans mission attribuée.
+- Retenu le 15 décembre 2026 dans le groupe des évaluateurs externes de l'Agence Erasmus+ France / Éducation Formation.
+- Ne jamais écrire « expert de l'Union européenne » ni « expert de la Commission européenne » : écrire « inscrit sur la liste / dans la base d'experts ».
 
 ## Conventions éditoriales
 
