@@ -47,6 +47,7 @@ const MEDIA_OPTIONS = [
   { value: "gabon-media-time", label: "Gabon Media Time" },
   { value: "gabonactu", label: "Gabonactu" },
   { value: "cahiers-igrac", label: "Les Cahiers de l'IGRAC" },
+  { value: "unicongo", label: "UNICONGO" },
 ];
 
 // Champs communs aux trois collections de publications (FR / EN / ZH).
