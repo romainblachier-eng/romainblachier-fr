@@ -34,4 +34,4 @@ Les terminaux méthaniers de l'île sont tous situés sur la côte ouest, face �
 
 Le message tient dans le titre : c'est avant le blocus qu'il faut préparer ce volet.
 
-→ [Lire l'analyse sur le Global Taiwan Institute](https://globaltaiwan.org/2026/10/before-the-blockade/)
+[Lire l'analyse sur le Global Taiwan Institute](https://globaltaiwan.org/2026/10/before-the-blockade/)

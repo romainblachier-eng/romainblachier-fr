@@ -16,4 +16,4 @@ On 28 April 2026, the UAE announced that it was leaving OPEC and OPEC+. The pres
 
 The article also puts the Emirati discourse on the transition into perspective: ADNOC's 2023-2027 investment plan devotes roughly seven times more to fossil fuels than to renewables. I conclude that Europe should cooperate with the UAE where interests genuinely overlap, rather than assume a shared transition horizon: civil nuclear power, maritime security, critical minerals, low-carbon hydrogen and ammonia.
 
-→ [Read the article on Telos](https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html)
+[Read the article on Telos](https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html)

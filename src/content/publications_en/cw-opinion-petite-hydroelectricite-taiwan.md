@@ -18,4 +18,4 @@ The piece is about small hydropower, preferably on structures that already exist
 
 My position is cautious: no site should be equipped before showing that drinking water, irrigation and river life will not suffer. I propose publishing a readable file for each candidate site (monthly flows, water to be kept as a priority, maintenance outages, grid connection terms), grouping tenders, surveys and maintenance across neighbouring sites, and settling at the outset how maintenance, local benefits and end-of-life dismantling will be handled. It is a supplement: the point is to make use, where the cost allows, of energy that the water dissipates anyway.
 
-→ [Read the op-ed on 獨立評論@天下 (in Chinese)](https://opinion.cw.com.tw/blog/profile/52/article/17788)
+[Read the op-ed on 獨立評論@天下 (in Chinese)](https://opinion.cw.com.tw/blog/profile/52/article/17788)

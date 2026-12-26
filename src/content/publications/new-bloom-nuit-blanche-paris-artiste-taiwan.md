@@ -20,4 +20,4 @@ Je soutiens cet échange. Jusqu'ici, les œuvres voyageaient de la France vers T
 
 Sur un sujet voisin : [mon article sur vingt ans de présence taïwanaise au Off d'Avignon](/publications/taiwan-insight/taiwan-insight-avignon-soft-power/) (14 août 2026).
 
-→ [Lire l'article sur No Man Is An Island (en anglais)](https://nomanisanis.land/no-name-no-call/)
+[Lire l'article sur No Man Is An Island (en anglais)](https://nomanisanis.land/no-name-no-call/)

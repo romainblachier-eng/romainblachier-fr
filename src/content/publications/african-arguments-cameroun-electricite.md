@@ -18,7 +18,7 @@ Le Cameroun possède certaines des ressources hydroélectriques les plus importa
 
 L'analyse porte sur les transformations récentes du secteur (renationalisation d'Eneo en Socadel, restructuration des tarifs, tensions entre opérateurs et pouvoirs publics) et sur les failles systémiques qui freinent la distribution : vieillissement des réseaux, sous-investissement chronique, gouvernance éclatée entre acteurs centraux et locaux.
 
-→ [Lire l'article sur African Arguments](https://africanarguments.org/2026/08/cameroon-has-the-power-it-cannot-deliver-it/)
+[Lire l'article sur African Arguments](https://africanarguments.org/2026/08/cameroon-has-the-power-it-cannot-deliver-it/)
 
 ---
 

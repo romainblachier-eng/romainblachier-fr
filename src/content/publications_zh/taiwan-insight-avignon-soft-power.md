@@ -16,4 +16,4 @@ heroImage: '../../assets/university-of-nottingham-logo.svg'
 
 我的論點是：真正的限制並非北京對台灣名稱的抗議，而是法國策展方的選件標準。語言從未出現在任何公開標準中，卻實際發揮篩選作用：偏好「能在異國脈絡中演出」的作品，等於偏向非語言形式，並排除需要翻譯的戲劇。最後的結果看起來像一連串藝術判斷，而非一道篩網。我主張台灣的文化外交應追求可信度，而不只是正當性，並指出如「福爾摩沙別墅」（Villa Formose，2023）這類共製機制，能讓雙方共同創作，而非單向展示。
 
-→ [在 Taiwan Insight 閱讀全文](https://taiwaninsight.org/2026/08/14/twenty-years-of-taiwan-in-avignon-soft-power-on-someone-elses-terms/)
+[在 Taiwan Insight 閱讀全文](https://taiwaninsight.org/2026/08/14/twenty-years-of-taiwan-in-avignon-soft-power-on-someone-elses-terms/)

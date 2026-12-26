@@ -192,16 +192,17 @@ const usagesCles = Object.keys(c.usages) as Usage[];
 </div>
 
 <style>
-	.rep-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line) }
+	.rep-list { max-width: none; list-style: none; margin: 0; padding: 0 }
 	.rep {
 		display: grid;
 		grid-template-columns: 2.6rem minmax(0, 1fr);
 		margin: 0;
-		padding: 1.5rem 0;
-		border-bottom: 1px solid var(--line);
-		scroll-margin-top: calc(var(--header-h) + 1.5rem);
+		padding: 1.1rem max(0px, 100% - 44.6rem) 1.3rem 0;
+		border-top: 1px solid var(--line);
+		scroll-margin-top: calc(var(--bar-h) + 1.5rem);
 	}
-	.rep:target { background: linear-gradient(90deg, transparent, var(--line) 50%, transparent) }
+	.rep:first-child { padding-top: 0; border-top: 0 }
+	.rep:target { background: var(--bg-alt) }
 	.rep-num { color: var(--muted); font-variant-numeric: tabular-nums }
 	.rep-ref { margin: 0; line-height: 1.6; overflow-wrap: anywhere }
 	.rep-ref cite { font-style: italic }

@@ -32,4 +32,4 @@ ARSEL would draw up two standard contracts with common rules. The first particip
 
 These measures cannot replace new lines or the promised connections. They would allow action while construction proceeds: **give factories greater certainty and free capacity on the existing grid**.
 
-→ [Read the op-ed on EcoMatin (in French)](https://ecomatin.net/opinions/a-douala-les-usines-devraient-connaitre-la-veille-lheure-de-la-coupure)
+[Read the op-ed on EcoMatin (in French)](https://ecomatin.net/opinions/a-douala-les-usines-devraient-connaitre-la-veille-lheure-de-la-coupure)

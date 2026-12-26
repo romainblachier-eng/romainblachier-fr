@@ -16,4 +16,4 @@ The Kinguélé Aval plant (35 MW), whose first megawatts are expected in Decembe
 
 I identify two weak points: whether the State will pay the producer on time, just as SEEG is about to give way to two new companies, and the dependence of a run-of-river plant on rainfall. I argue that the contracts should include a mechanism guaranteeing payment to the producer, and that monitoring should be open to the regulator, local authorities and users, based on public data.
 
-→ [Read the op-ed on Gabon Media Time](https://gabonmediatime.com/kinguele-aval-a-quelles-conditions-le-premier-barrage-prive-du-gabon-fera-ecole/)
+[Read the op-ed on Gabon Media Time](https://gabonmediatime.com/kinguele-aval-a-quelles-conditions-le-premier-barrage-prive-du-gabon-fera-ecole/)

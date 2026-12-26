@@ -32,7 +32,7 @@ heroImage: ../../assets/udn-taiwan-energy-newspaper.jpg
 
 這也是我在文中的呼籲：不要讓天然氣成為輕鬆規避義務的出口，應要求自發電切實服務台灣的能源韌性。
 
-→ [在《聯合報》閱讀全文](https://udn.com/news/story/7339/9578535)
+[在《聯合報》閱讀全文](https://udn.com/news/story/7339/9578535)
 
 ---
 

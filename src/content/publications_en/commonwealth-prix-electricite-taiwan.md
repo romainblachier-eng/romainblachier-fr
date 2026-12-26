@@ -20,7 +20,7 @@ Taiwan's energy debate revolves around nuclear power and renewables; the op-ed l
 
 The freeze also holds back the transition. Up against a regulated tariff that ignores the true cost of fossil generation, offshore wind, solar and geothermal struggle to find buyers for power purchase agreements, while AI will push demand up and the grid needs heavy investment.
 
-→ [Read the op-ed on CommonWealth Magazine](https://english.cw.com.tw/article/article.action?id=4772)
+[Read the op-ed on CommonWealth Magazine](https://english.cw.com.tw/article/article.action?id=4772)
 
 ---
 

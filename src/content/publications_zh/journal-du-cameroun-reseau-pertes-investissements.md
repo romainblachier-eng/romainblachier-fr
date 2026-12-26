@@ -24,4 +24,4 @@ heroImage: '../../assets/journal-du-cameroun-logo.png'
 
 先選擇幾個條件不同的地區與約十條中壓饋線即可啟動。六至十二個月後，結果將顯示哪些措施有效、能追回多少收入，以及哪些做法值得擴大。
 
-→ [於《Journal du Cameroun》閱讀法文全文](https://fr.journalducameroun.com/electricite-au-cameroun-deux-solutions-concretes-pour-ameliorer-le-reseau-et-reduire-les-pertes/)
+[於《Journal du Cameroun》閱讀法文全文](https://fr.journalducameroun.com/electricite-au-cameroun-deux-solutions-concretes-pour-ameliorer-le-reseau-et-reduire-les-pertes/)

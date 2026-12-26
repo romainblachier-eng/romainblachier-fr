@@ -38,7 +38,7 @@ La loi est votée. Mais l'essentiel se jouera dans la rédaction des **textes r�
 
 C'est ce que j'appelle à faire : ne pas laisser la porte ouverte au gaz comme échappatoire facile, mais exiger que l'autoproduction serve vraiment la résilience de l'île.
 
-→ [Lire la tribune sur le 聯合報 (United Daily News)](https://udn.com/news/story/7339/9578535)
+[Lire la tribune sur le 聯合報 (United Daily News)](https://udn.com/news/story/7339/9578535)
 
 ---
 

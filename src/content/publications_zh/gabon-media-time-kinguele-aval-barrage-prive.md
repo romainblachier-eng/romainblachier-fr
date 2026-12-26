@@ -16,4 +16,4 @@ heroImage: '../../assets/gabon-media-time-logo.png'
 
 我指出兩個弱點：一是國家能否準時付款給發電業者，尤其 SEEG 即將由兩家新公司取代；二是川流式電廠的發電量取決於降雨。我主張在合約中加入保障發電業者收款的機制，並讓監管機構、地方政府與用戶共同參與監督，且以公開資料為基礎。
 
-→ [在《Gabon Media Time》閱讀全文](https://gabonmediatime.com/kinguele-aval-a-quelles-conditions-le-premier-barrage-prive-du-gabon-fera-ecole/)
+[在《Gabon Media Time》閱讀全文](https://gabonmediatime.com/kinguele-aval-a-quelles-conditions-le-premier-barrage-prive-du-gabon-fera-ecole/)

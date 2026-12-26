@@ -28,4 +28,4 @@ Hence three safeguards to write into the rules **before** any interconnection:
 
 My conclusion: a low price can be a bargaining condition, but it cannot become the reason there is no way back. Public money should fund Taiwan's own backup capacity rather than let it fade as imported electricity becomes the convenient option.
 
-→ [Read the op-ed in the 自由時報 (Liberty Times)](https://talk.ltn.com.tw/article/breakingnews/5540278)
+[Read the op-ed in the 自由時報 (Liberty Times)](https://talk.ltn.com.tw/article/breakingnews/5540278)

@@ -18,4 +18,4 @@ L'enquête identifie les blocages structurels qui freinent le déploiement de ce
 
 Le papier s'appuie sur des entretiens avec des acteurs clés du secteur : **Baseload Capital / Baseload Power**, **FengYeu Green Energy** (Lin Po-keng), ainsi que **Bernard Sanjuan**, spécialiste du Bureau de recherches géologiques et minières (BRGM) français, et conclut sur la nécessité pour l'État de partager le risque des phases d'exploration précoces afin d'attirer le capital privé.
 
-→ [Lire l'article sur Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/04/17/2003855742)
+[Lire l'article sur Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/04/17/2003855742)

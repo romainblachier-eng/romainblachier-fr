@@ -16,4 +16,4 @@ I wrote an article in **[African Energy](https://www.africa-energy.com/news-cent
 
 The article is available to African Energy subscribers.
 
-→ [Read the article on African Energy (subscribers only)](https://www.africa-energy.com/news-centre/article/cameroonchad-major-international-interconnector-development-eyes)
+[Read the article on African Energy (subscribers only)](https://www.africa-energy.com/news-centre/article/cameroonchad-major-international-interconnector-development-eyes)

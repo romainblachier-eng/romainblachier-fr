@@ -19,4 +19,4 @@ Taiwan is building new gas-fired plants to keep pace with the rise of artificial
 
 My proposal: Taipower should release an anonymized queue of grid-connection requests, broken down by municipality and substation, that sets preliminary requests apart from firm commitments, and the Energy Administration should update its range for AI-related demand and spell out its assumptions. Relying more on imported gas would remain a political choice, but lawmakers, municipalities and the residents concerned could check the calculations behind it.
 
-→ [Read the feature on the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/08/29/2003863315)
+[Read the feature on the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/08/29/2003863315)

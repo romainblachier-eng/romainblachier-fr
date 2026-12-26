@@ -16,4 +16,4 @@ This summer, crude from the Republic of the Congo sold on average at a discount 
 
 I propose that the Ministry of Hydrocarbons publish, each quarter alongside the set prices, a public page showing, crude by crude, how many cargoes were sold, at what prices, and how each compares with crudes of similar quality, using the Bacon and Tordo method (World Bank, 2004), so as to separate the effect of quality from that of sales terms. The state already has the authority to set prices; these data would give it the means to check the sales the companies declare. I followed the same reasoning for Socadel in Cameroon.
 
-→ [Read the op-ed in Tribune Eco](https://www.tribune-eco.cg/romain-blachier-publier-les-prix-du-petrole-pour-mieux-vendre-le-brut-congolais/)
+[Read the op-ed in Tribune Eco](https://www.tribune-eco.cg/romain-blachier-publier-les-prix-du-petrole-pour-mieux-vendre-le-brut-congolais/)

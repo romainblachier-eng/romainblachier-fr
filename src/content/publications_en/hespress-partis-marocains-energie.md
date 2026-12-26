@@ -20,4 +20,4 @@ And yet energy is absent from the campaign opening on 10 September. I offer thre
 
 The stakes are concrete: the tariff overhaul due on 1 March 2027 is meant to bring prices closer to real costs, the desalination programme will eventually absorb some 15% of national electricity consumption, and the price per kilowatt-hour weighs on industrial investment decisions. I set out three footholds for parliament: debate the tariff methodology before it applies rather than after, impose a deadline for publishing implementing decrees, and scrutinise interconnection agreements before they are signed.
 
-→ [Read the piece on Hespress (in French)](https://fr.hespress.com/484689-pourquoi-les-partis-marocains-ne-parlent-ils-pas-denergie.html)
+[Read the piece on Hespress (in French)](https://fr.hespress.com/484689-pourquoi-les-partis-marocains-ne-parlent-ils-pas-denergie.html)

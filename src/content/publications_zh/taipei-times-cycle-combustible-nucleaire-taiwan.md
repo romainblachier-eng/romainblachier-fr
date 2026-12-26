@@ -16,4 +16,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 我的結論：台灣人可以選擇讓反應爐重新運轉，但燃料供應、維護保養與廢料去向，將取決於投票箱以外的決定：外國供應商、華府，甚至新北市一個遲遲未核發證明的單位。
 
-→ [在台北時報閱讀專題全文](https://www.taipeitimes.com/News/feat/archives/2026/08/04/2003861891)
+[在台北時報閱讀專題全文](https://www.taipeitimes.com/News/feat/archives/2026/08/04/2003861891)

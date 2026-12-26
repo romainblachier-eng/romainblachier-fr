@@ -18,4 +18,4 @@ heroImage: '../../assets/domino-theory-logo.svg'
 
 同一事件的其他文章：[我在《Taipei Times》的社論](/zh/publications/taipei-times/taipei-times-football-europeen-excuses-chine/)（2026 年 11 月 1 日），以及[我在《回聲報》的評論](/zh/publications/les-echos/les-echos-mbappe-risque-chinois-football/)（2026 年 11 月 3 日）。
 
-→ [閱讀 Domino Theory 上的英文評論](https://dominotheory.com/mbappe-affair-augurs-poorly-for-free-speech-in-europe/)
+[閱讀 Domino Theory 上的英文評論](https://dominotheory.com/mbappe-affair-augurs-poorly-for-free-speech-in-europe/)

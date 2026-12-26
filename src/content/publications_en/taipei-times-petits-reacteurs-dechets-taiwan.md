@@ -18,4 +18,4 @@ Taiwan is weighing small modular reactors and microreactors while it still has n
 
 The feature draws on academics at Tsing Hua and National Taiwan University, an analyst at the Institute for National Defense and Security Research, and the Green Citizens’ Action Alliance, which rejects these reactors.
 
-→ [Read the feature in the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/11/18/2003867929)
+[Read the feature in the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/11/18/2003867929)

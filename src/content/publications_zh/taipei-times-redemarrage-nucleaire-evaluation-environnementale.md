@@ -16,4 +16,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 我的建議：在法官介入之前先把問題釐清。環境部可以釐清該標準第 29 條的適用範圍；核安會也可以依自身的審查規定，要求提出環境評估報告。剩下的檢查期間足以完成這些步驟，反對重啟的一方也能因此有一套表達意見的程序。
 
-→ [閱讀 Taipei Times 上的分析](https://www.taipeitimes.com/News/feat/archives/2026/10/13/2003865856)
+[閱讀 Taipei Times 上的分析](https://www.taipeitimes.com/News/feat/archives/2026/10/13/2003865856)

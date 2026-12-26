@@ -18,4 +18,4 @@ Cameroon holds some of Central Africa's most significant hydroelectric resources
 
 The analysis covers recent shifts in the sector (the renationalisation of Eneo into Socadel, tariff restructuring, tensions between operators and public authorities) and the systemic weaknesses holding back distribution: ageing networks, chronic underinvestment, and governance fragmented between central and local actors.
 
-→ [Read the article on African Arguments](https://africanarguments.org/2026/08/cameroon-has-the-power-it-cannot-deliver-it/)
+[Read the article on African Arguments](https://africanarguments.org/2026/08/cameroon-has-the-power-it-cannot-deliver-it/)

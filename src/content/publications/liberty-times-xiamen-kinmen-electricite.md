@@ -28,4 +28,4 @@ D'où trois garde-fous à inscrire dans les règles **avant** toute interconnexi
 
 Ma conclusion : le coût bas peut être une condition de négociation, il ne peut pas devenir la raison pour laquelle il n'y a plus de retour en arrière. L'argent public doit financer la capacité de secours de Taïwan, pas la laisser s'éteindre à mesure que l'électricité importée devient plus commode.
 
-→ [Lire la tribune sur le 自由時報 (Liberty Times)](https://talk.ltn.com.tw/article/breakingnews/5540278)
+[Lire la tribune sur le 自由時報 (Liberty Times)](https://talk.ltn.com.tw/article/breakingnews/5540278)

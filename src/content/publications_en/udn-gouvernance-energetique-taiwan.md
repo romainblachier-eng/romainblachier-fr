@@ -45,7 +45,7 @@ But none of these steps will hold without the essential ingredient: **energy pol
 
 It is a Taiwanese debate. It is also a universal question.
 
-→ [Read the op-ed in the 聯合報 (United Daily News)](https://udn.com/news/story/7339/9549010)
+[Read the op-ed in the 聯合報 (United Daily News)](https://udn.com/news/story/7339/9549010)
 
 ---
 

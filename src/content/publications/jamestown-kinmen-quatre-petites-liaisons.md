@@ -20,4 +20,4 @@ Chen Yu-jen (陳玉珍), députée du Kuomintang, a déposé le 8 mai une propos
 
 Sur le même sujet : [ma tribune dans le Taipei Times](/publications/taipei-times/taipei-times-kinmen-electricite-chine/) (26 juillet 2026) et [ma tribune dans le Liberty Times](/publications/liberty-times/liberty-times-xiamen-kinmen-electricite/) (17 août 2026).
 
-→ [Lire l'analyse sur le site de la Jamestown Foundation (en anglais)](https://jamestown.org/beijings-four-small-links-has-new-champion-in-kinmen/)
+[Lire l'analyse sur le site de la Jamestown Foundation (en anglais)](https://jamestown.org/beijings-four-small-links-has-new-champion-in-kinmen/)

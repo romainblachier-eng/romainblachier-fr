@@ -15,4 +15,4 @@ pubDate: 'Aug 27 2026 17:12:00'
 
 Asked by AFP to place the price rise in its regional context, I explained that it stems from the oil shock tied to the Middle East conflict (the closure and then restriction of the Strait of Hormuz since late February 2026 pushed Brent from $70 to over $130 before it settled around $95) and from the gradual exhaustion of public subsidies: Mali as early as March, Côte d'Ivoire and Benin in May, Burkina Faso on 10 August, then Senegal on 15 August, after more than 245 billion CFA francs in subsidies committed since January. None of this has anything to do with a dispute with Moscow.
 
-→ [Read the fact-check on AFP Factuel (in French)](https://factuel.afp.com/doc.afp.com.C6JX6ZQ)
+[Read the fact-check on AFP Factuel (in French)](https://factuel.afp.com/doc.afp.com.C6JX6ZQ)

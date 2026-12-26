@@ -16,4 +16,4 @@ heroImage: '../../assets/revue-conflits-logo.jpg'
 
 不過，國民黨在能源議題上勝出：恢復核能的公投以明顯多數通過，而台灣仰賴經由海運進口的天然氣。文章最後談到 2028 年 1 月的總統大選：這次選舉後，國民黨唯一有望勝選的人物、連任台北市長的蔣萬安，表示自己不會參選。
 
-→ [在 Revue Conflits 閱讀全文（法文）](https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/)
+[在 Revue Conflits 閱讀全文（法文）](https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/)

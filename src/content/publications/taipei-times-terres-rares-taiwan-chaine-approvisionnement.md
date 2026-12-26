@@ -35,4 +35,4 @@ Kristy Hsu (徐遵慈), de la Chung-Hua Institution for Economic Research, propo
 
 La réussite ne se mesurera pas seulement en tonnes annoncées ou en pureté de laboratoire. Elle dépendra de **contrats, de matières disponibles, d'acheteurs identifiés et de livraisons répétées au bon prix**. C'est cette continuité industrielle que la future ligne pilote devra permettre de construire.
 
-→ [Lire l'enquête sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/09/19/2003864519)
+[Lire l'enquête sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/09/19/2003864519)

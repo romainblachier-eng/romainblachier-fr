@@ -24,8 +24,7 @@ const external = /^https?:/.test(href) ? { target: '_blank', rel: 'noopener' } :
 
 <li class="pubs-row" data-media={mediaSlug}>
 	<PublicationLogo mediaSlug={mediaSlug} media={media} acronym={acronym} />
-	<p class="pubs-meta">{meta}</p>
-	<p class="pubs-date">{typeof date === 'string' ? date : <FormattedDate date={date} lang={lang} />}</p>
 	<h3 class="pubs-title"><a href={href} {...external}>{title}</a></h3>
+	<p class="pubs-meta"><strong>{meta}</strong> <span>{typeof date === 'string' ? date : <FormattedDate date={date} lang={lang} />}</span></p>
 	<p class="pubs-desc">{desc}</p>
 </li>

@@ -15,4 +15,4 @@ pubDate: 'Aug 27 2026 17:12:00'
 
 Sollicité par l'AFP pour resituer cette hausse dans son contexte régional, j'explique qu'elle tient au choc pétrolier lié au conflit au Moyen-Orient (fermeture puis restriction du détroit d'Ormuz depuis fin février 2026, Brent passé de 70 à plus de 130 dollars avant de se stabiliser autour de 95 dollars) et à l'épuisement progressif des subventions publiques : le Mali dès mars, la Côte d'Ivoire et le Bénin en mai, le Burkina Faso le 10 août, puis le Sénégal le 15 août, après plus de 245 milliards de F CFA de subventions engagées depuis janvier. Rien, dans ces mécanismes, ne relève d'un différend avec Moscou.
 
-→ [Lire la vérification sur AFP Factuel](https://factuel.afp.com/doc.afp.com.C6JX6ZQ)
+[Lire la vérification sur AFP Factuel](https://factuel.afp.com/doc.afp.com.C6JX6ZQ)

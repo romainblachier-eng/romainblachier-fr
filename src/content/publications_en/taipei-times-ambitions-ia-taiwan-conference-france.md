@@ -18,4 +18,4 @@ It follows on from the Taiwan-France Economic Cooperation Conference, organised 
 
 The op-ed asks Taiwan and France to go beyond statements of principle: set their AI- and chip-driven demand forecasts side by side, swap know-how on network planning, and pick a handful of projects whose results can be checked. Cooperation would run both ways, since Taiwanese manufacturers such as Fortune Electric are able to supply equipment to European grids as well.
 
-→ [Read the op-ed in the Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/09/18/2003864452)
+[Read the op-ed in the Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/09/18/2003864452)

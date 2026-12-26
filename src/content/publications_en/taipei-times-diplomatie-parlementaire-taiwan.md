@@ -22,4 +22,4 @@ The piece highlights a paradox: legislators who freely visit Taiwan lose that ab
 
 I argue that Taiwan should deepen this parliamentary channel by reversing information flows, co-authoring legislation with international parliamentarians, and creating permanent bilateral legislative committees rather than depending on individual political champions.
 
-→ [Read the full op-ed on Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/05/03/2003856651)
+[Read the full op-ed on Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/05/03/2003856651)

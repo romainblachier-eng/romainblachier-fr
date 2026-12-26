@@ -16,4 +16,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 我的建議：台灣沒有能力替球會買下勇氣，但可以減輕勇氣的代價。駐歐洲各代表處可以把十年來整理的案例提供給 FIFPRO 等球員工會；而台灣品牌若願意請一位曾對毛澤東迷因發笑的球員代言，在歐洲贏得的好感會勝過任何觀光宣傳。
 
-→ [閱讀 Taipei Times 上的社論](https://www.taipeitimes.com/News/editorials/archives/2026/11/01/2003866936)
+[閱讀 Taipei Times 上的社論](https://www.taipeitimes.com/News/editorials/archives/2026/11/01/2003866936)

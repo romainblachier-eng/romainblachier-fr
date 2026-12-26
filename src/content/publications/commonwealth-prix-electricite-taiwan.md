@@ -21,7 +21,7 @@ Le débat énergétique taïwanais tourne autour du nucléaire et des renouvelab
 
 Le gel pèse aussi sur la transition. Face à un tarif régulé qui ignore le vrai coût du thermique, l'éolien en mer, le solaire et la géothermie trouvent difficilement preneurs pour des contrats d'achat d'électricité, alors que l'IA fera monter la demande et que le réseau doit investir lourdement.
 
-→ [Lire la tribune sur CommonWealth Magazine](https://english.cw.com.tw/article/article.action?id=4772)
+[Lire la tribune sur CommonWealth Magazine](https://english.cw.com.tw/article/article.action?id=4772)
 
 ---
 

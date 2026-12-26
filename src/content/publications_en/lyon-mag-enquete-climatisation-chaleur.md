@@ -19,4 +19,4 @@ Starting point: according to Santé publique France, the heatwave from 17 June t
 
 I then show that public rules widen the gap. MaPrimeRénov' supports an air-to-water heat pump, not its air-to-air twin outside a major renovation; the reduced VAT rate applies only to fixed units installed by a company, whereas the portable air conditioner, a tenant's only option without works and the most energy-hungry appliance, stays at 20%. Lastly, no one is in charge: six Metropolis vice-presidencies touch on heat without any of them owning it, and the City, whose planning and housing powers have sat with the Metropolis since 2015, has few levers over existing private homes.
 
-→ [Read the investigation in Lyon Mag](https://www.lyonmag.com/article/153513/la-clim-est-une-machine-son-acces-est-une-politique)
+[Read the investigation in Lyon Mag](https://www.lyonmag.com/article/153513/la-clim-est-une-machine-son-acces-est-une-politique)

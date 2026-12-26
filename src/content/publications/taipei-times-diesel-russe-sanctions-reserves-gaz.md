@@ -16,4 +16,4 @@ Le 9 octobre, Washington a levé ses sanctions sur le diesel russe, trois semain
 
 Je propose de considérer le minimum légal de 14 jours de GNL comme un plancher, de financer une réserve stratégique de gaz sur le budget de l'État et d'accélérer le plan de résilience du réseau de Taipower. Taipei gagnerait aussi à se rapprocher des gestionnaires de réseaux et des stockeurs de gaz européens, puisque l'Europe a fortement réduit sa dépendance au gaz russe. En août, j'expliquais pour le [CEIAS](/publications/ceias/ceias-europe-chip-de-risking-energie/) que les puces européennes dépendent du réseau électrique taïwanais.
 
-→ [Lire la tribune sur le Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/10/21/2003866326)
+[Lire la tribune sur le Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/10/21/2003866326)

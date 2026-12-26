@@ -16,4 +16,4 @@ Taiwan is debating a return to nuclear power in every venue available to it: the
 
 My conclusion: Taiwanese can choose to restart their reactors, but their fuel supply, their upkeep and what happens to their waste will hinge on decisions made outside the ballot box: by foreign suppliers, in Washington, and even in a New Taipei City office that has not issued an expected certificate.
 
-→ [Read the feature on the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/08/04/2003861891)
+[Read the feature on the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/08/04/2003861891)

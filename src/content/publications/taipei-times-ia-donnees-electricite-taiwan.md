@@ -18,4 +18,4 @@ Taïwan construit de nouvelles centrales au gaz pour accompagner l'essor de l'in
 
 Ma proposition : que Taipower publie une file d'attente de raccordement anonymisée, par municipalité et par poste source, qui sépare les demandes préliminaires des engagements fermes, et que l'administration de l'Énergie actualise sa fourchette de demande liée à l'IA en explicitant ses hypothèses. Accepter davantage de gaz importé resterait un choix politique, mais élus, municipalités et habitants concernés pourraient vérifier les calculs sur lesquels il repose.
 
-→ [Lire l'enquête sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/08/29/2003863315)
+[Lire l'enquête sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/08/29/2003863315)

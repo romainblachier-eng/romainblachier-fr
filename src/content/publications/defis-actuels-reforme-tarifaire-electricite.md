@@ -22,4 +22,4 @@ Les résultats seraient publiés chaque trimestre, selon une méthode définie p
 
 ---
 
-→ [Lire la tribune sur Défis Actuels](https://www.newsducamer.com/reforme-tarifaire-electricite-cameroun/)
+[Lire la tribune sur Défis Actuels](https://www.newsducamer.com/reforme-tarifaire-electricite-cameroun/)

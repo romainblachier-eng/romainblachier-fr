@@ -16,4 +16,4 @@ With Marc Howard, I co-wrote an analysis in **[African Energy](https://www.afric
 
 The article is available to African Energy subscribers.
 
-→ [Read the article on African Energy (subscribers only)](https://www.africa-energy.com/news-centre/article/cameroon-arrears-flagship-hydroelectric-plant-almost-exhausted)
+[Read the article on African Energy (subscribers only)](https://www.africa-energy.com/news-centre/article/cameroon-arrears-flagship-hydroelectric-plant-almost-exhausted)

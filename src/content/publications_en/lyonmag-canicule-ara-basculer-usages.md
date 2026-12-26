@@ -27,4 +27,4 @@ There is also the question of timing: the environmental quality of electricity v
 
 Finally, grids remain the weak link: RTE plans more than €1.5bn of investment in the region by 2030 to support the transition.
 
-→ [Read the article in Lyon Mag](https://www.lyonmag.com/article/152699/canicule-en-auvergne-rhone-alpes-le-vrai-defi-n-est-plus-de-produire-propre-mais-de-basculer-les-usages)
+[Read the article in Lyon Mag](https://www.lyonmag.com/article/152699/canicule-en-auvergne-rhone-alpes-le-vrai-defi-n-est-plus-de-produire-propre-mais-de-basculer-les-usages)

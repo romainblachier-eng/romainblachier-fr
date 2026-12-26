@@ -16,4 +16,4 @@ Le 28 avril 2026, les Émirats ont annoncé qu'ils quittaient l'OPEP et l'OPEP+.
 
 L'article relativise aussi le discours émirien sur la transition : le plan d'investissement d'ADNOC pour 2023-2027 consacre environ sept fois plus au fossile qu'aux renouvelables. J'en conclus que l'Europe doit coopérer avec les Émirats là où les intérêts se rejoignent vraiment, plutôt que de supposer un horizon de transition partagé : nucléaire civil, sécurité maritime, minéraux critiques, hydrogène et ammoniac bas carbone.
 
-→ [Lire l'article sur Telos](https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html)
+[Lire l'article sur Telos](https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html)

@@ -18,4 +18,4 @@ Europe knows it relies on Taiwan for most leading-edge chips. Its semiconductor 
 
 The danger lies less in a blockade than in a gradual squeeze: refused grid connections, postponed expansions, higher industrial tariffs, enough to slow the output Europe needs and push up the price of every imported chip. I suggest four measures: add Taiwanese power indicators to the monitoring planned under the Chips Act 2.0, see energy cooperation with Taiwan as a hedge for Europe's chip supply, test European industrial plans against a Taiwan held back by its electricity, and put energy on the agenda of the EU–Taiwan economic dialogue.
 
-→ [Read the analysis on the CEIAS site](https://ceias.eu/europes-chip-de-risking-has-no-energy-chapter/)
+[Read the analysis on the CEIAS site](https://ceias.eu/europes-chip-de-risking-has-no-energy-chapter/)

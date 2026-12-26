@@ -14,4 +14,4 @@ I was Fabienne Sintes's guest on **“Un jour dans le monde”** on France Inter
 
 The question: forty years after Chernobyl, which countries are betting on nuclear power again?
 
-→ [Listen to the programme on France Inter](https://www.radiofrance.fr/franceinter/podcasts/l-invite-d-un-jour-dans-le-monde/l-invite-d-un-jour-dans-le-monde-du-mercredi-09-decembre-2026-1323373) (16 min, in French)
+[Listen to the programme on France Inter](https://www.radiofrance.fr/franceinter/podcasts/l-invite-d-un-jour-dans-le-monde/l-invite-d-un-jour-dans-le-monde-du-mercredi-09-decembre-2026-1323373) (16 min, in French)

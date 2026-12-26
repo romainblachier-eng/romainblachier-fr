@@ -18,4 +18,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 報導引用了業界關鍵參與者的訪談：**Baseload Capital／Baseload Power**、**豐業綠能**（林伯耕），以及法國地質調查局（BRGM）的地熱專家 **Bernard Sanjuan**，並總結指出，政府必須分攤早期探勘階段的風險，才能吸引民間資本。
 
-→ [在台北時報閱讀全文](https://www.taipeitimes.com/News/feat/archives/2026/04/17/2003855742)
+[在台北時報閱讀全文](https://www.taipeitimes.com/News/feat/archives/2026/04/17/2003855742)

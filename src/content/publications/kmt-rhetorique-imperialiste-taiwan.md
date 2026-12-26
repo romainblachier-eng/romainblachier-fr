@@ -16,4 +16,4 @@ Lors de sa visite en Chine cette semaine, la présidente du KMT Cheng Li-wun a q
 
 Dans cet article, j'analyse pourquoi ce mot, "impérialiste", marque une rupture avec les présidents du KMT précédents, comment il s'inscrit dans un effacement progressif des garde-fous rhétoriques du parti, et ce que cela signifie pour l'alternance démocratique à Taïwan.
 
-→ [Lire l'article sur Asia Times](https://asiatimes.com/2026/04/kmts-imperialist-rhetoric-shifts-taiwans-democratic-fault-line/)
+[Lire l'article sur Asia Times](https://asiatimes.com/2026/04/kmts-imperialist-rhetoric-shifts-taiwans-democratic-fault-line/)

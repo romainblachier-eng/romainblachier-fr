@@ -26,4 +26,4 @@ La piste défendue dans l'article : un **organe inter-agences doté de pouvoirs 
 
 Le Japon, avec son agence **JOGMEC**, sait absorber le risque amont. Et pourtant la géothermie n'y fournit que **0,3 % de l'électricité**, freinée par les oppositions locales. La leçon est nette : la capacité institutionnelle est nécessaire, mais elle ne suffit pas. Sans volonté politique soutenue et sans coordination tenue dans le temps (par-delà les alternances), le cadre le plus solide reste lettre morte.
 
-→ [Lire l'article sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/06/16/2003859166)
+[Lire l'article sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/06/16/2003859166)

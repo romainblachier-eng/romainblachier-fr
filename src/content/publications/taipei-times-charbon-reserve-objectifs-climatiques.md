@@ -16,4 +16,4 @@ Taïwan prévoit de sortir du charbon en gardant des centrales à charbon en ré
 
 Je propose de s'inspirer de la réserve allemande, dont les centrales ne vendent pas sur le marché et ne tournent que sur ordre des gestionnaires de réseau. Chaque unité taïwanaise aurait son stock de combustible sur place et démarrerait une fois par an, avec un résultat publié. L'autorité qui décide et le seuil de déclenchement seraient fixés à l'avance, et une hausse du prix du gaz ne suffirait pas. Le budget de sécurité paierait la disponibilité des centrales, et leurs émissions seraient soumises à la redevance carbone au plein tarif. La réserve aurait enfin une date de fin.
 
-→ [Lire la tribune sur le Taipei Times (en anglais)](https://www.taipeitimes.com/News/editorials/archives/2026/12/16/2003869536)
+[Lire la tribune sur le Taipei Times (en anglais)](https://www.taipeitimes.com/News/editorials/archives/2026/12/16/2003869536)

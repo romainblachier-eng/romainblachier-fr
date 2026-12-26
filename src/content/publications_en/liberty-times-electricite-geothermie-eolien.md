@@ -31,7 +31,7 @@ Yet the island has resources beneath its own feet and off its own shores:
 
 My argument is straightforward: Taiwan's energy security depends on power generated locally, underground and at sea, rather than on fuels it will always have to import.
 
-→ [Read the op-ed in the 自由時報 (Liberty Times)](https://talk.ltn.com.tw/article/breakingnews/5479391)
+[Read the op-ed in the 自由時報 (Liberty Times)](https://talk.ltn.com.tw/article/breakingnews/5479391)
 
 ---
 

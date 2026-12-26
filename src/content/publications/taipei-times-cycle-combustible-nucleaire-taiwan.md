@@ -16,4 +16,4 @@ Taïwan débat du retour du nucléaire dans toutes les enceintes dont elle dispo
 
 Ma conclusion : les Taïwanais peuvent choisir de relancer leurs réacteurs, mais leur approvisionnement en combustible, leur entretien et le sort de leurs déchets dépendront de décisions prises ailleurs que dans les urnes : chez des fournisseurs étrangers, à Washington, et jusque dans une administration de New Taipei City qui n'a pas délivré un certificat attendu.
 
-→ [Lire l'enquête sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/08/04/2003861891)
+[Lire l'enquête sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/08/04/2003861891)

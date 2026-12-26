@@ -16,4 +16,4 @@ Cet été, le brut de la République du Congo s'est vendu en moyenne avec une d�
 
 Je propose que le ministère des Hydrocarbures joigne aux prix fixés, chaque trimestre, une page publique indiquant, brut par brut, combien de cargaisons ont été vendues, entre quels prix, et comment chacun se situe face à des bruts de qualité voisine, d'après la méthode de Bacon et Tordo (Banque mondiale, 2004), afin de distinguer l'effet de la qualité de celui des conditions de vente. L'État a déjà l'autorité de fixer les prix ; ces données lui donneraient les moyens de contrôler les ventes déclarées. J'avais suivi la même logique pour Socadel au Cameroun.
 
-→ [Lire la tribune dans Tribune Eco](https://www.tribune-eco.cg/romain-blachier-publier-les-prix-du-petrole-pour-mieux-vendre-le-brut-congolais/)
+[Lire la tribune dans Tribune Eco](https://www.tribune-eco.cg/romain-blachier-publier-les-prix-du-petrole-pour-mieux-vendre-le-brut-congolais/)

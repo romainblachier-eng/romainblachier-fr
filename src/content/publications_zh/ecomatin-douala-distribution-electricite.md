@@ -15,4 +15,4 @@ pubDate: 2026-08-21T15:46:00.000Z
 
 我提出三個方向：大用戶申請直接併入輸電網，應適用一套共同規則，並以費率讓他們分擔固定成本，而不是逐案裁量；把目前在雅溫得做出的部分決定權交還地方；讓工業自發電從柴油轉向廠房屋頂光電，以及使用 Logbaba 天然氣的汽電共生。ENEO 改組為 SOCADEL，著眼的是部門的財務健全，並不會為線路增加任何容量。
 
-→ [在《EcoMatin》閱讀全文](https://ecomatin.net/opinions/a-douala-lelectricite-ne-manque-pas-elle-narrive-pas-assez)
+[在《EcoMatin》閱讀全文](https://ecomatin.net/opinions/a-douala-lelectricite-ne-manque-pas-elle-narrive-pas-assez)

@@ -22,4 +22,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 我主張台灣應深化這條議會管道：反轉資訊流向、與各國國會議員共同起草法案，並設立常設的雙邊立法委員會。
 
-→ [在台北時報閱讀全文](https://www.taipeitimes.com/News/editorials/archives/2026/05/03/2003856651)
+[在台北時報閱讀全文](https://www.taipeitimes.com/News/editorials/archives/2026/05/03/2003856651)

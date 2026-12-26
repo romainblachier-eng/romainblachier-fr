@@ -18,4 +18,4 @@ heroImage: '../../assets/telos-eu-logo-hero.jpg'
 
 ![本文推廣輪播圖的封面，附 Romain Blachier 照片（攝影：Mark Holdefehr）](../../assets/telos-tarif-electricite-carrousel.jpg)
 
-→ [在《Telos》閱讀全文](https://www.telos-eu.com/fr/economie/electricite-garder-le-tarif-bas-et-le-financer-par-limpot.html)
+[在《Telos》閱讀全文](https://www.telos-eu.com/fr/economie/electricite-garder-le-tarif-bas-et-le-financer-par-limpot.html)

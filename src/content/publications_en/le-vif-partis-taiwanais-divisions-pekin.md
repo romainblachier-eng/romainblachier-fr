@@ -24,4 +24,4 @@ The article also shines a light on the legislative deadlock over defence spendin
 
 My own analysis is also featured, commenting on the rhetoric adopted by Cheng Li-wun during her Beijing visit and on the three-variable balance that has conditioned Taiwan's status quo since 1979: Taiwan's own capacity for self-defence, the credibility of the American commitment, and Beijing's strategic patience.
 
-→ [Read the article on Le Vif](https://www.levif.be/international/chine-vs-etats-unis-pourquoi-les-divisions-des-partis-taiwanais-sont-une-aubaine-pour-pekin/)
+[Read the article on Le Vif](https://www.levif.be/international/chine-vs-etats-unis-pourquoi-les-divisions-des-partis-taiwanais-sont-une-aubaine-pour-pekin/)

@@ -21,4 +21,4 @@ D'où deux propositions : faire du solde primaire non pétrolier, que le minist�
 
 **EcoMatin**, média économique camerounais, couvre les entreprises, la banque, la finance, les politiques publiques, les mines et l'énergie au Cameroun et dans la zone CEMAC, en ligne, par une lettre matinale et en kiosque ; sa rubrique Opinions accueille des tribunes d'experts. J'y avais déjà publié deux textes sur l'électricité à Douala, en [août](/publications/ecomatin/ecomatin-douala-distribution-electricite/) et en [octobre 2026](/publications/ecomatin/ecomatin-douala-prevoir-coupures-usines/).
 
-→ [Lire la tribune sur EcoMatin](https://ecomatin.net/opinions/le-cameroun-est-il-encore-un-pays-de-petroliers)
+[Lire la tribune sur EcoMatin](https://ecomatin.net/opinions/le-cameroun-est-il-encore-un-pays-de-petroliers)

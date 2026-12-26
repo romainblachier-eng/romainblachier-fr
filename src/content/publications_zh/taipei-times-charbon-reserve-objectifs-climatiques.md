@@ -16,4 +16,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 我建議參考德國的備用電廠制度：這些電廠不在市場上售電，只有在電網業者下令時才運轉。台灣的每一部備用機組都應在廠內備妥燃料，每年啟動一次，並公布結果。由誰決定啟動、達到什麼門檻才啟動，都應事先訂明，天然氣漲價不足以構成理由。機組待命的費用由安全預算支付，排放則依全額費率繳納碳費。最後，這套備援應有明確的終止日期。
 
-→ [閱讀 Taipei Times 上的評論（英文）](https://www.taipeitimes.com/News/editorials/archives/2026/12/16/2003869536)
+[閱讀 Taipei Times 上的評論（英文）](https://www.taipeitimes.com/News/editorials/archives/2026/12/16/2003869536)

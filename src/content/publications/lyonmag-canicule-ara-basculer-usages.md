@@ -27,4 +27,4 @@ S'y ajoute la question temporelle : la qualité environnementale de l'électrici
 
 Enfin, les réseaux restent le maillon faible : RTE prévoit plus de 1,5 Md€ d'investissements en région d'ici 2030 pour accompagner la transition.
 
-→ [Lire l'article sur Lyon Mag](https://www.lyonmag.com/article/152699/canicule-en-auvergne-rhone-alpes-le-vrai-defi-n-est-plus-de-produire-propre-mais-de-basculer-les-usages)
+[Lire l'article sur Lyon Mag](https://www.lyonmag.com/article/152699/canicule-en-auvergne-rhone-alpes-le-vrai-defi-n-est-plus-de-produire-propre-mais-de-basculer-les-usages)

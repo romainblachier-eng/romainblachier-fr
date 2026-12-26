@@ -18,4 +18,4 @@ heroImage: '../../assets/new-bloom-logo-hero.png'
 
 文章最後提出法國與台灣在這些議題上雙邊合作的方向，著眼於兩個能源挑戰結構上不同、但政治上可相互參照的民主國家彼此交流經驗。
 
-→ [在 New Bloom Magazine 閱讀全文](https://newbloommag.net/2026/05/24/decarbonizing-france-tw/)
+[在 New Bloom Magazine 閱讀全文](https://newbloommag.net/2026/05/24/decarbonizing-france-tw/)

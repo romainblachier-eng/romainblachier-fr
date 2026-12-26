@@ -16,4 +16,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 文章呼籲台法雙方跳脫原則性的宣示：並列比較與 AI 和半導體相關的用電需求情境，交流電網規劃經驗，並挑選少數成果可以檢驗的計畫。合作應是雙向的，因為像華城電機（Fortune Electric）這樣的台灣製造商，也能為歐洲電網提供設備。
 
-→ [在 Taipei Times 閱讀全文](https://www.taipeitimes.com/News/editorials/archives/2026/09/18/2003864452)
+[在 Taipei Times 閱讀全文](https://www.taipeitimes.com/News/editorials/archives/2026/09/18/2003864452)

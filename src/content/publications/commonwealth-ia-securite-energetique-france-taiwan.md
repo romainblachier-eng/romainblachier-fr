@@ -21,4 +21,4 @@ La tribune se demande comment l'essor de l'intelligence artificielle à Taïwan 
 
 Je propose d'échanger le terrain, les aides et le raccordement contre des engagements du porteur de projet : financer une part des postes et des lignes qu'il rend nécessaires, tenir un calendrier de consommation ferme, installer du stockage ou de la flexibilité sur le site. Je suggère enfin un projet franco-taïwanais sur une zone industrielle, pour mesurer ce que stockage et consommation flexible préservent pendant une coupure et en publier les résultats.
 
-→ [Lire la tribune sur CommonWealth Magazine](https://english.cw.com.tw/article/article.action?id=5005)
+[Lire la tribune sur CommonWealth Magazine](https://english.cw.com.tw/article/article.action?id=5005)

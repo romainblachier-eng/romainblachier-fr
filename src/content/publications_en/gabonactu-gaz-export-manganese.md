@@ -16,4 +16,4 @@ On 15 December, President Brice Clotaire Oligui Nguema asked the government for 
 
 I propose an order of priority: the public grid first, processing plants next, and exports last, within a volume set each year by regulation, which Article 117 of the Hydrocarbons Code already allows. I also suggest that the Directorate General of Hydrocarbons publish a one-page monthly table of gas volumes ordered and delivered, so that people can tell whether a power cut comes from a gas shortage or a breakdown. Nigeria and Trinidad and Tobago serve as examples.
 
-→ [Read the op-ed on Gabonactu](https://gabonactu.com/blog/2026/12/21/gaz-faut-il-miser-sur-lexport-ou-les-fours-de-transformation-locale-du-manganese-tribune-libre-par-romain-blachier/)
+[Read the op-ed on Gabonactu](https://gabonactu.com/blog/2026/12/21/gaz-faut-il-miser-sur-lexport-ou-les-fours-de-transformation-locale-du-manganese-tribune-libre-par-romain-blachier/)

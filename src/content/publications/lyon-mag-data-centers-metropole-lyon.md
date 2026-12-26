@@ -33,4 +33,4 @@ Passer des annonces à des engagements vérifiables : une **fiche publique par p
 
 Accueillir ces investissements se justifie pour le Grand Lyon, à condition d'en fixer les termes : c'est à ce prix que les mégawatts derrière le nuage deviennent un projet de territoire.
 
-→ [Lire la contribution sur Lyon Mag](https://www.lyonmag.com/article/153957/data-centers-dans-la-metropole-de-lyon-les-enjeux-derriere-le-nuage)
+[Lire la contribution sur Lyon Mag](https://www.lyonmag.com/article/153957/data-centers-dans-la-metropole-de-lyon-les-enjeux-derriere-le-nuage)

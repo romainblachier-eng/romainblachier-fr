@@ -18,4 +18,4 @@ heroImage: '../../assets/ecomatin-logo.svg'
 
 《**EcoMatin**》是喀麥隆的經濟媒體，報導喀麥隆及中部非洲經濟與貨幣共同體（CEMAC）的企業、銀行、金融、公共政策、礦業與能源，透過網站、每天早晨的電子報及書報攤販售的雜誌發行；其評論版刊登專家投書。我先前已在該刊發表兩篇關於杜阿拉電力的投書，分別刊於 2026 年 [8 月](/zh/publications/ecomatin/ecomatin-douala-distribution-electricite/)與 [10 月](/zh/publications/ecomatin/ecomatin-douala-prevoir-coupures-usines/)。
 
-→ [在《EcoMatin》閱讀法文全文](https://ecomatin.net/opinions/le-cameroun-est-il-encore-un-pays-de-petroliers)
+[在《EcoMatin》閱讀法文全文](https://ecomatin.net/opinions/le-cameroun-est-il-encore-un-pays-de-petroliers)

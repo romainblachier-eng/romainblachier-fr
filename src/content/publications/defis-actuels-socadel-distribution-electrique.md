@@ -17,7 +17,7 @@ Reste la demande des grands industriels de se brancher directement sur le résea
 
 ---
 
-→ [Lire la tribune sur Défis Actuels](https://www.newsducamer.com/socadel-defi-distribution-electrique-cameroun/)
+[Lire la tribune sur Défis Actuels](https://www.newsducamer.com/socadel-defi-distribution-electrique-cameroun/)
 
 ---
 

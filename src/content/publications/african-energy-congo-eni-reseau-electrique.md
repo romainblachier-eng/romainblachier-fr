@@ -16,4 +16,4 @@ Je cosigne avec Jon Marks, dans **[African Energy](https://www.africa-energy.com
 
 L'article est réservé aux abonnés d'African Energy.
 
-→ [Lire l'article sur African Energy (en anglais, réservé aux abonnés)](https://www.africa-energy.com/news-centre/article/eni-fronts-republic-congo-grid-repair-bill-distribution-lease)
+[Lire l'article sur African Energy (en anglais, réservé aux abonnés)](https://www.africa-energy.com/news-centre/article/eni-fronts-republic-congo-grid-repair-bill-distribution-lease)

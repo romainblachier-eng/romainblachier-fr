@@ -20,4 +20,4 @@ heroImage: '../../assets/new-bloom-logo-hero.png'
 
 相關文章：[我談台灣參與外亞維儂藝術節二十年的文章](/zh/publications/taiwan-insight/taiwan-insight-avignon-soft-power/)（2026 年 8 月 14 日）。
 
-→ [在 No Man Is An Island 閱讀英文全文](https://nomanisanis.land/no-name-no-call/)
+[在 No Man Is An Island 閱讀英文全文](https://nomanisanis.land/no-name-no-call/)

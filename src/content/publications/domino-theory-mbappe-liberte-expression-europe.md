@@ -21,4 +21,4 @@ Pour avoir ri d'un mème le montrant en Mao, Kylian Mbappé a perdu trois parten
 
 Sur la même affaire : [mon éditorial dans le Taipei Times](/publications/taipei-times/taipei-times-football-europeen-excuses-chine/) (1er novembre 2026) et [ma tribune dans Les Echos](/publications/les-echos/les-echos-mbappe-risque-chinois-football/) (3 novembre 2026).
 
-→ [Lire la tribune sur Domino Theory (en anglais)](https://dominotheory.com/mbappe-affair-augurs-poorly-for-free-speech-in-europe/)
+[Lire la tribune sur Domino Theory (en anglais)](https://dominotheory.com/mbappe-affair-augurs-poorly-for-free-speech-in-europe/)

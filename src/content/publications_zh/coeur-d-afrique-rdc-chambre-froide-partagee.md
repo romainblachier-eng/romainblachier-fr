@@ -16,4 +16,4 @@ heroImage: '../../assets/coeur-d-afrique-logo.png'
 
 我的提議是：設一座市場冷藏室，由男女攤商組成的合作社經營，攤商按日租用空間，停電時靠太陽能板維持運轉。對 SNEL 來說，它只是一個容易接電的用戶。奈及利亞的 ColdHubs 與哥馬（Goma）的太陽能微電網都是先例。剛果法律也允許這麼做：憲法把非核能源的開發交給各省，金夏沙也包括在內，這一點我在[為讓·饒勒斯基金會撰寫的研究報告](/zh/publications/jean-jaures/jean-jaures-electricite-afrique-centrale/)中已經指出。最後，這個構想也呼應剛果民主共和國與聯合國糧農組織（FAO）於 2026 年 10 月 7 日簽署的國家計畫架構，其目標是降低該國對進口糧食的依賴。
 
-→ [在《Cœur d'Afrique》閱讀全文](https://coeurdafrique.net/article/une-chambre-froide-peut-changer-l-economie-d-un-territoire)
+[在《Cœur d'Afrique》閱讀全文](https://coeurdafrique.net/article/une-chambre-froide-peut-changer-l-economie-d-un-territoire)

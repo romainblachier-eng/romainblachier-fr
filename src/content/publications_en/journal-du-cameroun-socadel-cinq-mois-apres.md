@@ -18,4 +18,4 @@ I published an op-ed in **[Journal du Cameroun](https://fr.journalducameroun.com
 - **A financial balance that is still fragile.** Producing a kilowatt-hour costs **118 CFA francs**, against an average of 85 francs paid by customers; household tariffs have not moved since 2012, and the State must compensate 79 billion CFA francs of tariff subsidies for 2025.
 - **My proposal.** Publish the average length of outages by region every month, so progress can be tracked transparently before the dry season of late 2026 and early 2027.
 
-→ [Read the op-ed in Journal du Cameroun](https://fr.journalducameroun.com/socadel-cinq-mois-apres-de-bons-chiffres-et-une-proposition-avant-la-saison-seche/)
+[Read the op-ed in Journal du Cameroun](https://fr.journalducameroun.com/socadel-cinq-mois-apres-de-bons-chiffres-et-une-proposition-avant-la-saison-seche/)

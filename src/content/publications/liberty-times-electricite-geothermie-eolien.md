@@ -31,7 +31,7 @@ Or l'île dispose de ressources sous ses propres pieds et au large de ses côtes
 
 Mon argument est simple : la sécurité énergétique de Taïwan passe par une électricité produite localement, sous terre et en mer, plutôt que par des combustibles qu'il faudra toujours importer.
 
-→ [Lire la tribune sur le 自由時報 (Liberty Times)](https://talk.ltn.com.tw/article/breakingnews/5479391)
+[Lire la tribune sur le 自由時報 (Liberty Times)](https://talk.ltn.com.tw/article/breakingnews/5479391)
 
 ---
 

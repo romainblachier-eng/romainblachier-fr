@@ -16,4 +16,4 @@ Je cosigne avec Marc Howard, dans **[African Energy](https://www.africa-energy.c
 
 L'article est réservé aux abonnés d'African Energy.
 
-→ [Lire l'article sur African Energy (en anglais, réservé aux abonnés)](https://www.africa-energy.com/news-centre/article/cameroon-arrears-flagship-hydroelectric-plant-almost-exhausted)
+[Lire l'article sur African Energy (en anglais, réservé aux abonnés)](https://www.africa-energy.com/news-centre/article/cameroon-arrears-flagship-hydroelectric-plant-almost-exhausted)

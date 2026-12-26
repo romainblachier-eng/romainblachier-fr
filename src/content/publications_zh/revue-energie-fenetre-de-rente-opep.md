@@ -29,6 +29,6 @@ pubDate: 2026-08-14T10:00:00.000Z
 
 Romain Blachier, « La fenêtre de rente : la sortie émirienne de l'OPEP+ comme aboutissement », *La Revue de l'Énergie*, n° 685 (2026/4), p. 48-62.
 
-→ [在 Cairn 閱讀全文](https://stm.cairn.info/revue-revue-de-l-energie-2026-4-page-48?lang=fr)
+[在 Cairn 閱讀全文](https://stm.cairn.info/revue-revue-de-l-energie-2026-4-page-48?lang=fr)
 
 同一主題較短的評論，2026 年 5 月刊於 [Telos](/zh/publications/telos/telos-emirats-opep-sortie/)。

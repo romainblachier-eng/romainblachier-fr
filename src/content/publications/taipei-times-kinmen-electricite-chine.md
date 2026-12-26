@@ -24,4 +24,4 @@ Kinmen n'est pas Taïwan. L'archipel a échappé à la colonisation japonaise, v
 
 Le cadre juridique taïwanais interdit explicitement ce type de partage d'infrastructure avec la Chine ; modifier la loi nécessiterait un vote au Yuan législatif. Mais le refus va au-delà du droit : un réseau électrique interconnecté est une infrastructure critique contrôlable à distance, impossible à stocker ni à diversifier comme une cargaison. Refuser coûte environ NT$3 milliards par an, un prix que Taïwan devrait assumer visiblement, en accélérant les renouvelables sur l'île. Kinmen a subi des décennies de bombardements pour que les autres n'aient pas à le faire ; la moindre des choses est que la nation finance sa transition énergétique.
 
-→ [Lire la tribune sur le Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/07/26/2003861379)
+[Lire la tribune sur le Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/07/26/2003861379)

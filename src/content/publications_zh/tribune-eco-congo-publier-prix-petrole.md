@@ -16,4 +16,4 @@ heroImage: '../../assets/tribune-eco-logo.png'
 
 我建議碳氫化合物部每季公布訂價時，同時公開一頁資料，逐一列出每種原油賣出多少船貨、成交價格落在哪個區間，並依照 Bacon 與 Tordo 的方法（世界銀行，2004 年）說明它與品質相近的原油相比如何，以區分價差中來自品質與來自銷售條件的部分。國家已經有權訂定價格；這些資料則讓它有能力查核石油公司申報的銷售。我先前針對喀麥隆的 Socadel 也採取了同樣的思路。
 
-→ [在《Tribune Eco》閱讀全文](https://www.tribune-eco.cg/romain-blachier-publier-les-prix-du-petrole-pour-mieux-vendre-le-brut-congolais/)
+[在《Tribune Eco》閱讀全文](https://www.tribune-eco.cg/romain-blachier-publier-les-prix-du-petrole-pour-mieux-vendre-le-brut-congolais/)

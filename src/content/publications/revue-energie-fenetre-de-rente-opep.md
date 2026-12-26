@@ -29,6 +29,6 @@ L'article en tire **cinq recommandations opérationnelles** pour la diplomatie �
 
 Romain Blachier, « La fenêtre de rente : la sortie émirienne de l'OPEP+ comme aboutissement », *La Revue de l'Énergie*, n° 685 (2026/4), p. 48-62.
 
-→ [Lire l'article sur Cairn](https://stm.cairn.info/revue-revue-de-l-energie-2026-4-page-48?lang=fr)
+[Lire l'article sur Cairn](https://stm.cairn.info/revue-revue-de-l-energie-2026-4-page-48?lang=fr)
 
 Une analyse plus courte du même dossier a été publiée sur [Telos](/publications/telos/telos-emirats-opep-sortie/) en mai 2026.

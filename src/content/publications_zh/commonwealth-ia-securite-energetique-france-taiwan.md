@@ -18,4 +18,4 @@ heroImage: ../../assets/energy-infrastructure.jpg
 
 我建議以土地、獎勵與併網，換取開發商的承諾：分擔專案所需變電所與線路的部分費用、遵守確定的用電時程、在場內設置儲能或彈性負載。我也建議在一處工業區推動法台共同計畫，衡量儲能與彈性用電在停電期間能保住多少供電，並公開結果。
 
-→ [在天下雜誌閱讀全文](https://english.cw.com.tw/article/article.action?id=5005)
+[在天下雜誌閱讀全文](https://english.cw.com.tw/article/article.action?id=5005)

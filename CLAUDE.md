@@ -118,6 +118,16 @@ Notes :
 - Ne pas réécrire les pages qui fonctionnent (Presse, Conseil, Méthodologie, Corrections) sans demande explicite.
 - Ne pas supprimer le numéro de téléphone de la page Presse sans demander (choix délibéré pour les journalistes).
 
+## Design (décembre 2026)
+
+Romain a trouvé l'ancien habillage « trop IA ». Le site se lit maintenant comme la page d'un journal.
+
+- Une seule grille de quatre colonnes pour toutes les pages (`.cols`, `global.css`), des filets entre les blocs, du blanc.
+- Noir sur blanc ; le bordeaux (`--accent-warm`) est réservé aux liens. Titres en IBM Plex Sans Condensed, texte en IBM Plex Sans.
+- À ne pas remettre : dégradés, trames de points, ombres, coins arrondis, cartes, boutons et filtres en pilule, pastille « RB » dans l'en-tête, petites capitales espacées, surtitres, points médians, apparitions au défilement, flèches au bout ou au début des liens (y compris « → » dans le texte des fiches).
+- Garder toutes les photos et tous les logos. Le portrait reste entier : il porte le crédit du photographe.
+- Fiches de publication : le logo du média s'affiche à gauche, à sa taille. `heroImage` ne s'affiche en grand que si le nom du fichier ne contient pas `logo`.
+
 ## Conventions techniques
 
 - Nav et footer : composants uniques (`src/components/Header.astro`, `Footer.astro`) partagés par toutes les pages et toutes les langues. Ne pas dupliquer.

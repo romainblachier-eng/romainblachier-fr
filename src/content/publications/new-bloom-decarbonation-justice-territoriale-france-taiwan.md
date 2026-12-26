@@ -18,4 +18,4 @@ Je compare les mécanismes de compensation et d'association des communautés loc
 
 L'article propose enfin des pistes de coopération bilatérale entre la France et Taïwan sur ces sujets, dans une logique de partage d'expériences entre deux démocraties confrontées à des défis énergétiques structurellement différents mais politiquement comparables.
 
-→ [Lire l'article sur New Bloom Magazine](https://newbloommag.net/2026/05/24/decarbonizing-france-tw/)
+[Lire l'article sur New Bloom Magazine](https://newbloommag.net/2026/05/24/decarbonizing-france-tw/)

@@ -24,4 +24,4 @@ Kinmen is not Taiwan. The archipelago escaped Japanese colonization, lived under
 
 Taiwan's legal framework explicitly prohibits this type of infrastructure-sharing with China; changing the law would require a vote in the Legislative Yuan. But the refusal goes beyond law: an interconnected electricity grid is critical infrastructure controllable remotely, impossible to stockpile or diversify like a cargo shipment. Refusing costs roughly NT$3 billion a year, a price Taiwan should bear visibly, by accelerating renewables on the island. Kinmen endured decades of bombardment so others would not have to; the least the nation can do is fund its energy transition.
 
-→ [Read the op-ed in the Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/07/26/2003861379)
+[Read the op-ed in the Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/07/26/2003861379)

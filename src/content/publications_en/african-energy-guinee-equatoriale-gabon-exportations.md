@@ -16,4 +16,4 @@ I wrote an article in **[African Energy](https://www.africa-energy.com/news-cent
 
 The article is available to African Energy subscribers.
 
-→ [Read the article on African Energy (subscribers only)](https://www.africa-energy.com/news-centre/article/equatorial-guineas-exports-gabon-await-utility-changes)
+[Read the article on African Energy (subscribers only)](https://www.africa-energy.com/news-centre/article/equatorial-guineas-exports-gabon-await-utility-changes)

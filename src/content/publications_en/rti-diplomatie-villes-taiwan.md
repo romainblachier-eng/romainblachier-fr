@@ -19,4 +19,4 @@ When state-level diplomacy runs into the constraints Beijing imposes on Taiwan's
 
 Drawing on the Lyon experience, I discuss the work still to be done to keep these relations alive: building partnerships between comparable territories, sharing expertise (energy transition, transport, cultural policy), and embedding these exchanges over the long term rather than as one-off gestures. City diplomacy is not meant to replace state diplomacy, but to support it, quietly, methodically, and close to the people.
 
-→ [Listen to the show on Radio Taiwan International](https://www.rti.org.tw/en/programnews?uid=4&pid=106416)
+[Listen to the show on Radio Taiwan International](https://www.rti.org.tw/en/programnews?uid=4&pid=106416)

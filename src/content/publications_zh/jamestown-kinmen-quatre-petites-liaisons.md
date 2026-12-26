@@ -20,4 +20,4 @@ heroImage: '../../assets/jamestown-logo-hero.svg'
 
 同一主題的其他文章：[我在《Taipei Times》的專欄](/zh/publications/taipei-times/taipei-times-kinmen-electricite-chine/)（2026 年 7 月 26 日），以及[我在《自由時報》的投書](/zh/publications/liberty-times/liberty-times-xiamen-kinmen-electricite/)（2026 年 8 月 17 日）。
 
-→ [在詹姆斯敦基金會網站閱讀英文全文](https://jamestown.org/beijings-four-small-links-has-new-champion-in-kinmen/)
+[在詹姆斯敦基金會網站閱讀英文全文](https://jamestown.org/beijings-four-small-links-has-new-champion-in-kinmen/)

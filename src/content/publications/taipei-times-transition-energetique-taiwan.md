@@ -24,4 +24,4 @@ C'est la première partie d'un diptyque. La seconde paraîtra le **19 juin**, su
 
 L'article est nourri par les analyses de terrain de chercheurs publiés dans **Taiwan Insight** et par les éclairages d'acteurs taïwanais de la filière géothermique. Merci au desk Features du Taipei Times.
 
-→ [Lire l'article sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/05/27/2003858036)
+[Lire l'article sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/05/27/2003858036)

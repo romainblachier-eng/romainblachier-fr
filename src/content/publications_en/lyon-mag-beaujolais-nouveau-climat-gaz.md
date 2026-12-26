@@ -18,4 +18,4 @@ The 2026 vintage bears the mark of the climate. The official harvest start date 
 
 Then there is energy. Glassmakers' furnaces run mainly on gas, whose wholesale price in mid-October reached a level not seen since 2022: the bottle itself is getting dearer. Beaujolais thus becomes as much an energy question as an environmental one.
 
-→ [Read the contribution on Lyon Mag](https://www.lyonmag.com/article/155087/beaujolais-nouveau-entre-rechauffement-climatique-prix-du-gaz-et-changements-d-habitudes)
+[Read the contribution on Lyon Mag](https://www.lyonmag.com/article/155087/beaujolais-nouveau-entre-rechauffement-climatique-prix-du-gaz-et-changements-d-habitudes)

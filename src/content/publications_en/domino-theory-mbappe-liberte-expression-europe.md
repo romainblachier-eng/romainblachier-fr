@@ -20,4 +20,4 @@ For laughing at a meme that showed him as Mao, Kylian Mbappé lost three Chinese
 
 On the same affair: [my editorial in the Taipei Times](/en/publications/taipei-times/taipei-times-football-europeen-excuses-chine/) (1 November 2026) and [my op-ed in Les Echos](/en/publications/les-echos/les-echos-mbappe-risque-chinois-football/) (3 November 2026).
 
-→ [Read the op-ed on Domino Theory](https://dominotheory.com/mbappe-affair-augurs-poorly-for-free-speech-in-europe/)
+[Read the op-ed on Domino Theory](https://dominotheory.com/mbappe-affair-augurs-poorly-for-free-speech-in-europe/)

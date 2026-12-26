@@ -17,7 +17,7 @@ That leaves large industrial users' requests to connect directly to the transmis
 
 ---
 
-→ [Read the op-ed on Défis Actuels](https://www.newsducamer.com/socadel-defi-distribution-electrique-cameroun/)
+[Read the op-ed on Défis Actuels](https://www.newsducamer.com/socadel-defi-distribution-electrique-cameroun/)
 
 ---
 

@@ -15,4 +15,4 @@ Je publie sur le site d'**[UNICONGO](https://www.unicongo.cg/mole-est-le-port-to
 
 Le terminal peut passer par le réseau public ou acheter son courant directement à la Centrale électrique du Congo, comme un arrêté d'octobre 2023 le permet aux clients éligibles. Une alimentation directe protégerait le quai, mais les transporteurs et les entrepôts voisins resteraient exposés aux coupures. Je propose d'inscrire la zone portuaire dans le contrat de performance d'E2C, avec un indicateur de continuité calculé pour chaque ligne de moyenne tension et présenté chaque année aux entreprises. Si un poste ou une ligne doit être renforcé pour le terminal, l'ouvrage peut être dimensionné pour toute la zone.
 
-→ [Lire l'analyse sur le site d'UNICONGO](https://www.unicongo.cg/mole-est-le-port-tout-electrique-se-prepare-aussi-sur-le-reseau/)
+[Lire l'analyse sur le site d'UNICONGO](https://www.unicongo.cg/mole-est-le-port-tout-electrique-se-prepare-aussi-sur-le-reseau/)

@@ -16,4 +16,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 我的論點是：讓台灣繼續仰賴油輪、仰賴一個態度可能轉變的單一盟友，這樣的援助稱不上戰略。真正能保護台灣的，是它自己發出、封鎖也碰不到的電力，努力應該放在這裡。
 
-→ [在台北時報閱讀專欄全文](https://www.taipeitimes.com/News/editorials/archives/2026/06/25/2003859684)
+[在台北時報閱讀專欄全文](https://www.taipeitimes.com/News/editorials/archives/2026/06/25/2003859684)

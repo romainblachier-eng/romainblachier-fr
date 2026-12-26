@@ -32,4 +32,4 @@ heroImage: '../../assets/global-taiwan-institute-logo.png'
 
 訊息就在標題裡：這件事要在封鎖之前準備。
 
-→ [閱讀全球台灣研究所的這篇分析](https://globaltaiwan.org/2026/10/before-the-blockade/)
+[閱讀全球台灣研究所的這篇分析](https://globaltaiwan.org/2026/10/before-the-blockade/)

@@ -16,4 +16,4 @@ L'article revient sur la trajectoire de cette présence (huit compagnies invité
 
 Ma thèse est que la contrainte principale ne vient pas des protestations de Pékin sur les intitulés, mais des critères des programmateurs français. La langue n'apparaît dans aucun critère affiché, et pourtant elle filtre : privilégier les œuvres « capables de fonctionner dans un contexte étranger » revient à favoriser le non-verbal et à écarter le théâtre, qui aurait besoin d'être traduit. Le résultat se lit comme une suite de jugements artistiques plutôt que comme un filtre. J'y défends l'idée que la diplomatie culturelle taïwanaise gagnerait à viser la crédibilité plutôt que la seule légitimité, et je pointe des dispositifs de coproduction comme la Villa Formose (2023) qui permettent la co-écriture plutôt que la simple présentation.
 
-→ [Lire l'article sur Taiwan Insight](https://taiwaninsight.org/2026/08/14/twenty-years-of-taiwan-in-avignon-soft-power-on-someone-elses-terms/)
+[Lire l'article sur Taiwan Insight](https://taiwaninsight.org/2026/08/14/twenty-years-of-taiwan-in-avignon-soft-power-on-someone-elses-terms/)

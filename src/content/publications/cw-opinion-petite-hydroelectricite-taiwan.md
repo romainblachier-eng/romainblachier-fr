@@ -18,4 +18,4 @@ Le texte porte sur la petite hydroélectricité, en priorité sur des ouvrages q
 
 Ma position est prudente : aucun site ne devrait être équipé avant d'avoir montré que l'eau potable, l'irrigation et la vie du cours d'eau n'en pâtiront pas. Je propose de publier pour chaque site candidat un dossier lisible (débits mensuels, eau à garder en priorité, arrêts d'entretien, conditions de raccordement), de regrouper appels d'offres, études et maintenance entre sites voisins, et de régler dès le départ l'entretien, les retombées locales et le démontage en fin de vie. Il s'agit d'un appoint : l'intérêt est de tirer parti, là où le coût s'y prête, d'une énergie que l'eau dissipe de toute façon.
 
-→ [Lire la tribune sur 獨立評論@天下 (en chinois)](https://opinion.cw.com.tw/blog/profile/52/article/17788)
+[Lire la tribune sur 獨立評論@天下 (en chinois)](https://opinion.cw.com.tw/blog/profile/52/article/17788)

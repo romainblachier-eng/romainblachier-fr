@@ -16,4 +16,4 @@ In the 28 November local elections, the Kuomintang, the party Beijing is willing
 
 The KMT did win on energy: the referendum on returning to nuclear power passed comfortably, on an island that depends on gas shipped in by sea. The article ends with the January 2028 presidential election, in which the only KMT figure this vote leaves in a position to win, Chiang Wan-an, re-elected mayor of Taipei, says he will not run.
 
-→ [Read the article in Revue Conflits (in French)](https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/)
+[Read the article in Revue Conflits (in French)](https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/)

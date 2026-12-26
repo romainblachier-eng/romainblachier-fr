@@ -18,4 +18,4 @@ Je publie dans **[Journal du Cameroun](https://fr.journalducameroun.com/socadel-
 - **Un équilibre financier encore fragile.** Produire un kilowattheure coûte **118 francs CFA**, contre 85 francs payés en moyenne par les clients ; les tarifs domestiques n'ont pas bougé depuis 2012, et l'État doit compenser 79 milliards de francs CFA de subventions tarifaires pour 2025.
 - **Ma proposition.** Publier chaque mois la durée moyenne des coupures par région, pour suivre les progrès en toute transparence avant la saison sèche de fin 2026 et début 2027.
 
-→ [Lire la tribune dans Journal du Cameroun](https://fr.journalducameroun.com/socadel-cinq-mois-apres-de-bons-chiffres-et-une-proposition-avant-la-saison-seche/)
+[Lire la tribune dans Journal du Cameroun](https://fr.journalducameroun.com/socadel-cinq-mois-apres-de-bons-chiffres-et-une-proposition-avant-la-saison-seche/)

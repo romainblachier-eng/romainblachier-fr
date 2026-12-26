@@ -18,4 +18,4 @@ In it I establish that since 2023 Auvergne-Rhône-Alpes has been the European re
 
 I set out two limits myself: with no official European ranking, I reason by elimination, and German figures leave out the electricity that industry generates for its own needs, which narrows the gap without closing it. Finally, I note that the Region does not claim this rank in the paper it submitted to the public debate on the grid, and that the Rhône, on which this output rests, remains vulnerable to climate change.
 
-→ [Read the contribution on Lyon Mag (in French)](https://www.lyonmag.com/article/154070/le-jour-ou-notre-region-est-devenue-la-medaille-d-or-electrique-de-l-europe)
+[Read the contribution on Lyon Mag (in French)](https://www.lyonmag.com/article/154070/le-jour-ou-notre-region-est-devenue-la-medaille-d-or-electrique-de-l-europe)

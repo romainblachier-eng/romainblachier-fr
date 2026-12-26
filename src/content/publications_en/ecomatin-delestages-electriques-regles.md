@@ -21,4 +21,4 @@ Other countries have done it. South Africa regulates load-shedding through a per
 
 This op-ed follows on from those I published in EcoMatin in [October](/en/publications/ecomatin/ecomatin-douala-prevoir-coupures-usines/) and [November 2026](/en/publications/ecomatin/ecomatin-cameroun-pays-de-petroliers/).
 
-→ [Read the op-ed on EcoMatin (in French)](https://ecomatin.net/opinions/les-delestages-electriques-vont-durer-il-leur-faut-des-regles)
+[Read the op-ed on EcoMatin (in French)](https://ecomatin.net/opinions/les-delestages-electriques-vont-durer-il-leur-faut-des-regles)

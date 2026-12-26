@@ -16,4 +16,4 @@ On 9 October, Washington lifted the penalties on Russian diesel that a law signe
 
 I propose treating the 14-day legal minimum for LNG as a floor, paying for a strategic gas reserve out of the state budget and speeding up Taipower's grid resilience plan. Taipei would also do well to build ties with gas storage operators and grid companies in Europe, since Europe has sharply reduced its reliance on Russian gas. In August, I explained for the [CEIAS](/en/publications/ceias/ceias-europe-chip-de-risking-energie/) that European chips rely on Taiwan's power grid.
 
-→ [Read the op-ed in the Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/10/21/2003866326)
+[Read the op-ed in the Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/10/21/2003866326)

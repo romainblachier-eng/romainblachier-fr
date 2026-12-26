@@ -18,4 +18,4 @@ Je propose de commencer par le raccordement de l'éolien en mer, soit environ 37
 
 ![Couverture du carrousel présentant l’article, avec une photo de Romain Blachier (photo : Mark Holdefehr)](../../assets/telos-tarif-electricite-carrousel.jpg)
 
-→ [Lire l'article sur Telos](https://www.telos-eu.com/fr/economie/electricite-garder-le-tarif-bas-et-le-financer-par-limpot.html)
+[Lire l'article sur Telos](https://www.telos-eu.com/fr/economie/electricite-garder-le-tarif-bas-et-le-financer-par-limpot.html)

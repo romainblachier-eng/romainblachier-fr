@@ -18,4 +18,4 @@ heroImage: '../../assets/journal-du-cameroun-logo.png'
 - **財務平衡仍然脆弱。** 每度電的生產成本為 **118 西非法郎**，用戶平均僅支付 85 法郎；家庭電價自 2012 年以來未曾調整，國家須補貼 2025 年的電價差額 790 億西非法郎。
 - **我的建議。** 每月公布各地區的平均停電時數，讓大家在 2026 年底至 2027 年初的旱季之前，能透明地追蹤進展。
 
-→ [在《Journal du Cameroun》閱讀全文](https://fr.journalducameroun.com/socadel-cinq-mois-apres-de-bons-chiffres-et-une-proposition-avant-la-saison-seche/)
+[在《Journal du Cameroun》閱讀全文](https://fr.journalducameroun.com/socadel-cinq-mois-apres-de-bons-chiffres-et-une-proposition-avant-la-saison-seche/)

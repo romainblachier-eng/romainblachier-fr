@@ -25,4 +25,4 @@ pubDate: 2026-08-17T07:00:00.000Z
 
 我的結論是：低成本可以是談判條件，但不能成為沒有退路的理由。公共資源應該投入台灣自己的備援能力，而不是任由更便宜的電把它慢慢耗掉。
 
-→ [在《自由時報》閱讀全文](https://talk.ltn.com.tw/article/breakingnews/5540278)
+[在《自由時報》閱讀全文](https://talk.ltn.com.tw/article/breakingnews/5540278)

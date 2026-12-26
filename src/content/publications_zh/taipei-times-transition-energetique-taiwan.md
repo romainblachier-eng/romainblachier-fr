@@ -24,4 +24,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 本文取材自發表於 **Taiwan Insight** 的研究者實地分析，以及台灣地熱業界人士的見解。感謝《台北時報》Features 編輯台。
 
-→ [在台北時報閱讀全文](https://www.taipeitimes.com/News/feat/archives/2026/05/27/2003858036)
+[在台北時報閱讀全文](https://www.taipeitimes.com/News/feat/archives/2026/05/27/2003858036)

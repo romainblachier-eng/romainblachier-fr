@@ -16,4 +16,4 @@ heroImage: '../../assets/telos-eu-logo-hero.jpg'
 
 文章也檢視了阿聯關於能源轉型的說法：ADNOC 2023 至 2027 年的投資計畫中，投入化石燃料的金額約為再生能源的七倍。我的結論是，歐洲應在彼此利益真正交會的領域與阿聯合作，而不是假定雙方有共同的轉型目標：民用核能、海上安全、關鍵礦物，以及低碳氫與低碳氨。
 
-→ [在《Telos》閱讀全文](https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html)
+[在《Telos》閱讀全文](https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html)

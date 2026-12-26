@@ -34,4 +34,4 @@ The island's LNG receiving terminals all sit on the west coast, facing China, an
 
 The message is in the title: this is something to prepare before the blockade.
 
-→ [Read the analysis at the Global Taiwan Institute](https://globaltaiwan.org/2026/10/before-the-blockade/)
+[Read the analysis at the Global Taiwan Institute](https://globaltaiwan.org/2026/10/before-the-blockade/)

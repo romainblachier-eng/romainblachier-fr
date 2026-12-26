@@ -18,4 +18,4 @@ Le texte part de l'arrêt du réacteur 3 du Bugey, le 11 août, à l'approche du
 
 Je m'attache surtout au partage des responsabilités. La Ville, la Métropole et la Région ne décident ni de la température du Rhône ni de la disponibilité des réacteurs, qui relèvent de l'autorité de sûreté, d'EDF, de RTE et de l'État ; elles ont pourtant des leviers, de la rénovation des bâtiments aux plans climat, et c'est sur eux qu'il faut les juger. Je conclus que le réchauffement, dû d'abord aux fossiles, fragilise nucléaire et hydroélectricité : raison de plus pour sortir des fossiles.
 
-→ [Lire la tribune sur Lyon Mag](https://www.lyonmag.com/article/153698/quand-le-rhone-devient-trop-chaud-pour-le-nucleaire)
+[Lire la tribune sur Lyon Mag](https://www.lyonmag.com/article/153698/quand-le-rhone-devient-trop-chaud-pour-le-nucleaire)
