@@ -25,6 +25,9 @@ export const localizedRoutes = {
 	presse: { fr: '/presse', en: '/en/press' },
 	recherche: { fr: '/recherche', en: '/en/research' },
 	reprises: { fr: '/reprises', en: '/en/citations', zh: '/zh/citations' },
+	// Error page: no counterpart to announce, so no hreflang, and the language
+	// switcher leads to each language's home page.
+	notFound: {},
 	// Local preview: registering its language does not publish the page.
 	demoHero: { fr: '/demo-hero/' },
 } as const satisfies Record<string, Partial<Record<Lang, string>>>;

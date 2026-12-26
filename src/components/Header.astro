@@ -3,6 +3,11 @@ import HeaderLink from "./HeaderLink.astro";
 import { getLangFromUrl, useTranslations, getLocalePath } from "../i18n/utils";
 import { routePath, localizedRoutes, type RouteKey } from "../i18n/routes";
 
+interface Props {
+	/** Set by pages that pass an explicit route key to `<Page>`. */
+	routeKey?: RouteKey;
+}
+
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
@@ -25,7 +30,7 @@ const bare = pathname.replace(/^\/(en|zh)(?=\/|$)/, "") || "/";
 // Pages whose slug differs across locales, or that only exist in some of them:
 // the switcher must follow the route map instead of reusing the current path.
 // Without a counterpart, it falls back to that language's home page.
-const currentRoute = (Object.keys(localizedRoutes) as RouteKey[]).find((key) =>
+const currentRoute = Astro.props.routeKey ?? (Object.keys(localizedRoutes) as RouteKey[]).find((key) =>
 	Object.values(localizedRoutes[key]).some((p) => p.replace(/\/$/, "") === pathname.replace(/\/$/, "")),
 );
 const localized = (code: string) => {
