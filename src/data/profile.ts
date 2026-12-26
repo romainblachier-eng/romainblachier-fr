@@ -14,6 +14,8 @@
 /** Profils d'auteur. HAL : pas encore d'IdHAL, donc une recherche sur le nom. */
 export const halUrl = 'https://hal.science/search/index/?q=authFullName_s%3A%22Romain+Blachier%22';
 export const cairnUrl = 'https://stm.cairn.info/publications-de-romain-blachier--905969?lang=fr';
+/** Ajouter `&hl=fr` ou `&hl=en` pour la langue de l'interface. */
+export const scholarUrl = 'https://scholar.google.com/citations?user=8qBdTTcAAAAJ';
 
 export type Institution = {
 	/** Libellé affiché en FR et EN. */
