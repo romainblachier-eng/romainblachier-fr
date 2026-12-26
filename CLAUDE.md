@@ -4,7 +4,7 @@ Instructions permanentes pour toute intervention sur ce site (contenu, code, mé
 
 ## Contexte du site
 
-Site de Romain Blachier : énergie et géopolitique, recherche et enseignement (Taïwan et Indo-Pacifique, Afrique centrale, Europe). Depuis la refonte de décembre 2026, il doit se lire comme le site d'un expert qui publie. La recherche, les publications et l'enseignement passent en premier. Le conseil et la formation via Lapin Bleu viennent ensuite. Le mandat local et les années dans l'électricité se limitent à une courte mention. Ce n'est ni un CV (il existe ailleurs), ni un site politique.
+Site de Romain Blachier : énergie et géopolitique, recherche et enseignement (Taïwan et Indo-Pacifique, Afrique centrale, Europe). Depuis la refonte de décembre 2026, il doit se lire comme le site d'un expert qui publie. La recherche, les publications et l'enseignement passent en premier. Le conseil et la formation viennent ensuite : notes pour des institutions, gestion des risques, diagnostic de secteur, ingénierie de formation. Le mandat local et les années dans l'électricité se limitent à une courte mention. Ce n'est ni un CV (il existe ailleurs), ni un site politique.
 
 Stack : Astro v5.x + TinaCMS, site statique trilingue FR (défaut) / EN (`/en/`) / ZH (`/zh/`), hébergé sur Netlify (déploiement automatique à chaque push sur `main`). La version FR est la source de vérité éditoriale : EN et ZH sont des traductions fidèles de FR, jamais des versions divergentes.
 
@@ -26,7 +26,7 @@ Levée par Romain le 2026-11-02 : clients, commanditaires, organisateurs d'évé
 
 ## Règle n°3 — Employeur salarié
 
-Ne jamais mentionner l'employeur salarié de Romain, ni son nom, ni son sigle, ni une périphrase identifiante (y compris tout descripteur du type « troisième producteur français d'électricité »). Formulations génériques : « secteur de l'électricité renouvelable », « secteur de l'énergie ». Toute l'activité de conseil et de formation présentée sur le site est portée par Lapin Bleu, exclusivement. Cette règle s'applique aussi à ce fichier et à tout le dépôt (public).
+Ne jamais mentionner l'employeur salarié de Romain, ni son nom, ni son sigle, ni une périphrase identifiante (y compris tout descripteur du type « troisième producteur français d'électricité »). Formulations génériques : « secteur de l'électricité renouvelable », « secteur de l'énergie ». Toute l'activité de conseil et de formation présentée sur le site est menée à titre indépendant, par sa propre société, exclusivement. Cette règle s'applique aussi à ce fichier et à tout le dépôt (public).
 
 ## Règle n°4 — Pas de politique
 
@@ -91,9 +91,11 @@ Notes :
 - Doctorat : **pas encore admis** (Université Lyon 2). Ne jamais écrire « thèse en préparation », « doctorant » ni « recherche doctorale », ne pas nommer de codirection. Citer à la place les travaux vérifiables : La Revue de l'Énergie (2026), article accepté par Flux (Kinmen), communication au 10e AIEE Energy Symposium (Turin, 25-26 novembre 2026).
 - Communications retenues pour 2027 : 151e Congrès national des sociétés historiques et scientifiques (CTHS), Maison des Sciences sociales et des Humanités, Lyon, 12-14 mai 2027, « De la paix commerciale à la paix armée : le "bouclier de silicium" à l'épreuve de la vulnérabilité électrique taïwanaise, 2000-2026 » (acceptée par le comité scientifique le 1er décembre 2026) ; World Sustainable Energy Days 2027 (OÖ Energiesparverband), Wels (Autriche), 2-5 mars 2027, poster « Who Gets the Megawatts? Governing New Electricity Demand in Constrained Grids: Lessons from France and Taiwan » (retenu le 2 décembre 2026). Affichées sur Recherche (FR/EN), À propos (FR/EN/ZH) et dans le bloc « À venir » de l'accueil.
 
-### Conseil — Lapin Bleu
+### Conseil et formation
 
-- Lapin Bleu SASU (Lyon) : structure indépendante de conseil et de formation. Facturation France et international.
+- Société : Lapin Bleu SASU (Lyon), conseil et formation, facturation France et international. Son nom n'apparaît plus sur le site (Romain, 26/12/2026) : écrire « ma structure ».
+- Activités à faire apparaître (Romain, 26/12/2026) : notes pour des institutions et gestion des risques.
+- Seule adresse mail publiée : romain.blachier@gmail.com (Romain, 26/12/2026).
 - Numéro de déclaration d'activité : une seule forme admise (article L6352-12 du Code du travail), « organisme de formation enregistré sous le numéro 84692485869. Cet enregistrement ne vaut pas agrément de l'État. » Les mots « déclaré », « agréé » et l'abréviation du numéro sont exclus.
 - Aucun organisme de formation tiers n'est nommé sur le site (Romain, décembre 2026).
 - Expert référencé auprès de la Banque africaine de développement (BAD) depuis 2025.

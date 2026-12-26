@@ -24,7 +24,7 @@ export const ui = {
 		'hero.press': 'Presse et médias',
 		// Enseignement et missions (accueil)
 		'teaching.title': 'Enseignement et missions',
-		'teaching.text': "J'enseigne depuis 2010 en grande école et à l'université. Je forme aussi des élues et élus locaux et leurs équipes. Les missions de diagnostic et d'ingénierie de formation sont portées par Lapin Bleu.",
+		'teaching.text': "J'enseigne depuis 2010 en grande école et à l'université. Je forme aussi des élues et élus locaux et leurs équipes. J'écris des notes pour des institutions. Mes missions couvrent la gestion des risques, le diagnostic de secteur et l'ingénierie de formation.",
 		'teaching.training': 'Formation et enseignement →',
 		'teaching.assignments': 'Missions →',
 		'teaching.more': 'Parcours complet →',
@@ -113,7 +113,7 @@ export const ui = {
 		'hero.press': 'Press and media',
 		// Teaching and assignments (home)
 		'teaching.title': 'Teaching and assignments',
-		'teaching.text': "I have taught at business schools and universities since 2010. I also train local elected officials and their teams. Diagnostic and training-design assignments are carried by Lapin Bleu.",
+		'teaching.text': "I have taught at business schools and universities since 2010. I also train local elected officials and their teams. I write policy notes for institutions. My assignments cover risk management, sector diagnostics and training design.",
 		'teaching.training': 'Training and teaching →',
 		'teaching.assignments': 'Assignments →',
 		'teaching.more': 'Full background →',
@@ -202,7 +202,7 @@ export const ui = {
 		'hero.press': '媒體聯絡',
 		// 教學與顧問任務（首頁）
 		'teaching.title': '教學與顧問任務',
-		'teaching.text': '我自 2010 年起在高等學院與大學任教，也為地方民選代表及其團隊提供培訓。診斷與培訓規劃任務由 Lapin Bleu 承接。',
+		'teaching.text': '我自 2010 年起在高等學院與大學任教，也為地方民選代表及其團隊提供培訓。我為機構撰寫政策分析報告，顧問任務涵蓋風險管理、部門診斷與培訓規劃。',
 		'teaching.more': '完整經歷 →',
 		'teaching.photo.alt': '布拉希耶手持麥克風，站在簡報螢幕前，於巴黎台法會議發言。',
 		'teaching.photo.caption': '台法經濟合作會議，巴黎，2026 年 9 月 10 日。',
