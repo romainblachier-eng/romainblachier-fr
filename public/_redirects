@@ -94,6 +94,20 @@
 /diagnostic-ia/  /conseil  301
 
 # ---------------------------------------------------------------------------
+# Pages removed without a redirect at the time: Analyses (2026-06-13), whose
+# articles are gone, and Travaux (2026-07-06). No Chinese version of Recherche.
+# ---------------------------------------------------------------------------
+/travaux        /recherche/        301
+/en/travaux     /en/research/      301
+/zh/travaux     /zh/publications/  301
+/analyses/*     /publications/     301
+/en/analyses/*  /en/publications/  301
+/zh/analyses/*  /zh/publications/  301
+/analyses       /publications/     301
+/en/analyses    /en/publications/  301
+/zh/analyses    /zh/publications/  301
+
+# ---------------------------------------------------------------------------
 # /blog kept as an alias of /publications (catch-all, after the specific rules)
 # ---------------------------------------------------------------------------
 /blog/*      /publications/     301
@@ -102,3 +116,11 @@
 /blog        /publications/     301
 /en/blog     /en/publications/  301
 /zh/blog     /zh/publications/  301
+
+# ---------------------------------------------------------------------------
+# Unknown addresses: error page in the language of the address. /404.html, in
+# French, covers everything else. Keep these two rules last. Existing pages are
+# always served first, so they never hide one.
+# ---------------------------------------------------------------------------
+/en/*  /en/404/index.html  404
+/zh/*  /zh/404/index.html  404

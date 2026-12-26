@@ -26,7 +26,7 @@ const alternates = routeKey ? routeAlternates(routeKey) : undefined;
 		<BaseHead title={`${title} | ${t('site.name')}`} description={description} alternates={alternates} />
 	</head>
 	<body>
-		<Header />
+		<Header routeKey={routeKey} />
 		<main class="ip">
 			<slot />
 		</main>
