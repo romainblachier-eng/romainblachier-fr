@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/12/16/2003869536"
 kind: tribune
-title: "備用燃煤與氣候目標（台灣） — Taipei Times"
+nature: presse
+title: "備用燃煤與氣候目標（台灣），Taipei Times"
 description: "2026 年 12 月 16 日刊於《Taipei Times》的評論：台灣保留燃煤機組作為備用，我提出五項規則，讓這套備援不違背台灣自己的氣候法。"
 pubDate: 2026-12-16T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

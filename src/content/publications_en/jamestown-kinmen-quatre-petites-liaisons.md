@@ -3,7 +3,8 @@ media: "Jamestown Foundation"
 mediaSlug: jamestown-foundation
 lienCanonique: "https://jamestown.org/beijings-four-small-links-has-new-champion-in-kinmen/"
 kind: tribune
-title: "Beijing’s ‘Four Small Links’ Has New Champion in Kinmen (Taiwan) — China Brief, Jamestown Foundation"
+nature: think-tank
+title: "Beijing’s ‘Four Small Links’ Has New Champion in Kinmen (Taiwan), China Brief, Jamestown Foundation"
 description: "Analysis in China Brief, 15 December 2026: Beijing has nearly finished its side of four links to Kinmen (water, power, gas, bridge). Taipei allows only water."
 pubDate: 2026-12-15T19:19:00.000Z
 heroImage: '../../assets/jamestown-logo-hero.svg'

@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/eni-fronts-republic-congo-grid-repair-bill-distribution-lease"
 kind: tribune
-title: "Eni avance la facture de la remise en état du réseau de la République du Congo, l'affermage de la distribution reste gelé — African Energy"
+nature: presse-specialisee
+title: "Eni avance la facture de la remise en état du réseau de la République du Congo, l'affermage de la distribution reste gelé (African Energy)"
 description: "Analyse en anglais cosignée avec Jon Marks dans African Energy (n° 550, 4 novembre 2026), publication britannique sur l'énergie en Afrique. Sur abonnement."
 pubDate: 2026-11-04T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

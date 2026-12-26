@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/08/29/2003863315"
 kind: tribune
-title: "〈台灣的 AI 戰略有一個公共數據問題〉— Taipei Times"
+nature: presse
+title: "〈台灣的 AI 戰略有一個公共數據問題〉（Taipei Times）"
 description: "刊於 Taipei Times 的調查報導：台灣對人工智慧用電需求的估計相互矛盾，併網數據也不夠透明，難以判斷新建燃氣電廠是否符合實際需求。"
 pubDate: 2026-08-29T09:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

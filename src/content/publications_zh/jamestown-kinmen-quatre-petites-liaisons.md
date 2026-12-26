@@ -3,7 +3,8 @@ media: "Jamestown Foundation"
 mediaSlug: jamestown-foundation
 lienCanonique: "https://jamestown.org/beijings-four-small-links-has-new-champion-in-kinmen/"
 kind: tribune
-title: "北京的「小四通」在金門有了新推手（台灣） — China Brief, Jamestown Foundation"
+nature: think-tank
+title: "北京的「小四通」在金門有了新推手（台灣），China Brief, Jamestown Foundation"
 description: "2026 年 12 月 15 日刊於《China Brief》的分析：通水、通電、通氣與通橋，北京已接近完成自己這一側的工程，台北至今只批准通水；新任金門縣長則主張修法，為離島與中國電網業者合作開路。"
 pubDate: 2026-12-15T19:19:00.000Z
 heroImage: '../../assets/jamestown-logo-hero.svg'

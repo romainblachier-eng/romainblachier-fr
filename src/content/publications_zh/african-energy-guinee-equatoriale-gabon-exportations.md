@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/equatorial-guineas-exports-gabon-await-utility-changes"
 kind: tribune
-title: "赤道幾內亞對加彭的電力出口，有待電力公司改革 — African Energy"
+nature: presse-specialisee
+title: "赤道幾內亞對加彭的電力出口，有待電力公司改革（African Energy）"
 description: "英文文章，刊於《African Energy》第 552 期（2026 年 12 月 20 日）。該刊為聚焦非洲能源的英國專業媒體，本文僅供訂戶閱讀。"
 pubDate: 2026-12-20T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

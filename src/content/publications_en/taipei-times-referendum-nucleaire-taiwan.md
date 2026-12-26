@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/11/21/2003868117"
 kind: tribune
-title: "What Taiwan’s nuclear referendum can change — Taipei Times"
+nature: presse
+title: "What Taiwan’s nuclear referendum can change (Taipei Times)"
 description: >-
   Analysis in the Taipei Times, 21 November 2026: what a yes in the 28 November
   nuclear referendum would oblige the government to do, and what it would leave untouched.

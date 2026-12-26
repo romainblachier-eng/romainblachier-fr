@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/11/21/2003868117"
 kind: tribune
-title: "Ce que le référendum nucléaire peut changer à Taïwan — Taipei Times"
+nature: presse
+title: "Référendum nucléaire à Taïwan : que peut-il changer ? (Taipei Times)"
 description: >-
   Analyse dans le Taipei Times, 21 novembre 2026 : ce qu'un oui au référendum
   nucléaire du 28 novembre imposerait au gouvernement, et ce qu'il laisserait intact.

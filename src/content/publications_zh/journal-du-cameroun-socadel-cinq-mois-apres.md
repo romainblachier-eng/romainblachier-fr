@@ -3,8 +3,9 @@ media: "Journal du Cameroun"
 mediaSlug: journal-du-cameroun
 lienCanonique: "https://fr.journalducameroun.com/socadel-cinq-mois-apres-de-bons-chiffres-et-une-proposition-avant-la-saison-seche/"
 kind: tribune
-title: "Socadel 成立五個月後：亮眼數字與旱季前的一項建議（喀麥隆） — Journal du Cameroun"
-description: "2026 年 10 月 12 日刊於《Journal du Cameroun》的投書：對 Socadel 的初步評估，以及旱季前的一項簡單建議——每月公布各地區的平均停電時數。"
+nature: presse
+title: "Socadel 成立五個月後：亮眼數字與旱季前的一項建議（喀麥隆），Journal du Cameroun"
+description: "2026 年 10 月 12 日刊於《Journal du Cameroun》的投書：對 Socadel 的初步評估，以及旱季前的一項簡單建議：每月公布各地區的平均停電時數。"
 pubDate: 2026-10-12T08:18:00.000Z
 heroImage: '../../assets/journal-du-cameroun-logo.png'
 ---

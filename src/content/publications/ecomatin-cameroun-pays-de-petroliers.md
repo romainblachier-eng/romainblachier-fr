@@ -3,6 +3,7 @@ media: "EcoMatin"
 mediaSlug: ecomatin
 lienCanonique: "https://ecomatin.net/opinions/le-cameroun-est-il-encore-un-pays-de-petroliers"
 kind: tribune
+nature: presse-specialisee
 title: "Le Cameroun est-il encore un pays de pétroliers ?"
 description: >-
   Tribune dans EcoMatin, 11 novembre 2026 : le pétrole pèse de moins en

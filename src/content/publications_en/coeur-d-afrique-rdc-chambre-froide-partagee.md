@@ -3,7 +3,8 @@ media: "Cœur d'Afrique"
 mediaSlug: coeur-d-afrique
 lienCanonique: "https://coeurdafrique.net/article/une-chambre-froide-peut-changer-l-economie-d-un-territoire"
 kind: tribune
-title: "A cold room can change a territory's economy (DR Congo) — Cœur d'Afrique"
+nature: presse
+title: "A cold room can change a territory's economy (DR Congo), Cœur d'Afrique"
 description: "Op-ed published by Cœur d'Afrique on 19 October 2026: in Kinshasa, a shared solar cold room would spare market vendors from selling off or throwing away fresh food on blackout days."
 pubDate: 2026-10-19T07:08:52.000Z
 heroImage: '../../assets/coeur-d-afrique-logo.png'

@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/10/13/2003865856"
 kind: tribune
-title: "Redémarrage nucléaire à Taïwan : un différend sur l'évaluation environnementale — Taipei Times"
+nature: presse
+title: "Redémarrage nucléaire à Taïwan : un différend sur l'évaluation environnementale (Taipei Times)"
 description: >-
   Analyse publiée dans le Taipei Times le 13 octobre 2026 : le plan de remise en
   exploitation de Ma-anshan est approuvé, mais l'évaluation environnementale divise.

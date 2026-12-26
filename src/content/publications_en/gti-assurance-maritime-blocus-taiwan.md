@@ -3,7 +3,8 @@ media: "Global Taiwan Institute"
 mediaSlug: global-taiwan-institute
 lienCanonique: "https://globaltaiwan.org/2026/10/before-the-blockade/"
 kind: tribune
-title: "“Before the Blockade: Marine Insurance's Relevance to Taiwan's Energy Lifeline” — Global Taiwan Institute"
+nature: think-tank
+title: "“Before the Blockade: Marine Insurance's Relevance to Taiwan's Energy Lifeline” (Global Taiwan Institute)"
 description: >-
   Analysis in the Global Taiwan Brief: before any naval blockade, a London
   underwriter's decision can be enough to cut Taiwan off from its LNG.

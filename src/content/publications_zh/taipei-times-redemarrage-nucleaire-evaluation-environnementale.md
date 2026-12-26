@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/10/13/2003865856"
 kind: tribune
-title: "核電重啟遇上環評爭議 — Taipei Times"
+nature: presse
+title: "核電重啟遇上環評爭議（Taipei Times）"
 description: "2026 年 10 月 13 日刊於《Taipei Times》的分析：馬鞍山電廠的重新運轉計畫已獲核准，但是否須進行環境影響評估仍有分歧。"
 pubDate: 2026-10-13T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/cameroon-arrears-flagship-hydroelectric-plant-almost-exhausted"
 kind: tribune
-title: "喀麥隆：旗艦水力電廠的欠款幾乎耗盡擔保 — African Energy"
+nature: presse-specialisee
+title: "喀麥隆：旗艦水力電廠的欠款幾乎耗盡擔保（African Energy）"
 description: "與 Marc Howard 合著的英文分析，刊於《African Energy》第 550 期（2026 年 11 月 1 日）。該刊為聚焦非洲能源的英國專業媒體，本文僅供訂戶閱讀。"
 pubDate: 2026-11-01T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

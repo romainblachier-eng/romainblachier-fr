@@ -3,8 +3,9 @@ media: "Slate.fr"
 mediaSlug: slate-fr
 lienCanonique: "https://www.slate.fr/monde/petrole-depart-emirats-arabes-unis-opep-vraie-raison-strategie-petroliere-guerre-iran-detroit-ormuz"
 kind: tribune
+nature: presse
 title: "My article on Slate.fr: the real reason behind the UAE's departure from OPEC"
-description: "Published on Slate.fr, this article examines the real reasons behind the UAE's withdrawal from OPEC — beyond the Iran-Hormuz war, a fifteen-year oil strategy."
+description: "Published on Slate.fr, this article examines the real reasons behind the UAE's withdrawal from OPEC: beyond the Iran-Hormuz war, a fifteen-year oil strategy."
 pubDate: 2026-05-16T17:00:00.000Z
 heroImage: '../../assets/slate-fr-logo.png'
 ---

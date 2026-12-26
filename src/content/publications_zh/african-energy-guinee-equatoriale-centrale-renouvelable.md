@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/equatorial-guinea-questions-over-vast-new-renewable-plant"
 kind: tribune
-title: "赤道幾內亞：大型再生能源電廠新計畫疑問待解 — African Energy"
+nature: presse-specialisee
+title: "赤道幾內亞：大型再生能源電廠新計畫疑問待解（African Energy）"
 description: "英文文章，刊於《African Energy》第 552 期（2026 年 12 月 22 日）。該刊為聚焦非洲能源的英國專業媒體，本文僅供訂戶閱讀。"
 pubDate: 2026-12-22T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

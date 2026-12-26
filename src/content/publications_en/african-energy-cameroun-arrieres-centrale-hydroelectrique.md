@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/cameroon-arrears-flagship-hydroelectric-plant-almost-exhausted"
 kind: tribune
-title: "Cameroon: Arrears for flagship hydroelectric plant almost exhausted guarantee — African Energy"
+nature: presse-specialisee
+title: "Cameroon: Arrears for flagship hydroelectric plant almost exhausted guarantee (African Energy)"
 description: "Analysis co-written with Marc Howard in African Energy (issue 550, 1 November 2026), a UK-based publication covering energy in Africa. Subscribers only."
 pubDate: 2026-11-01T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

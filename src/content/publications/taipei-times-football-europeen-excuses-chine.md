@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/11/01/2003866936"
 kind: tribune
-title: "Les excuses du football européen à la Chine (Taïwan) — Taipei Times"
+nature: presse
+title: "Les excuses du football européen à la Chine (Taïwan), Taipei Times"
 description: >-
   Tribune du 1er novembre 2026 dans le Taipei Times : après un mème sur Mao,
   Pékin obtient des excuses du football européen. Ce que Taïwan peut y

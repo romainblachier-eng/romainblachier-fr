@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/10/21/2003866326"
 kind: tribune
-title: "Beijing was watching diesel deal (Taiwan) — Taipei Times"
+nature: presse
+title: "Beijing was watching diesel deal (Taiwan), Taipei Times"
 description: "Op-ed published by the Taipei Times on 21 October 2026: after Washington waived its sanctions on Russian diesel, Taiwan should rely on its own gas reserves rather than on promised sanctions."
 pubDate: 2026-10-21T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

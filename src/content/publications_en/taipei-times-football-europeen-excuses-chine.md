@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/11/01/2003866936"
 kind: tribune
-title: "European soccer’s apology to China — Taipei Times"
+nature: presse
+title: "European soccer’s apology to China (Taipei Times)"
 description: >-
   Op-ed in the Taipei Times, 1 November 2026: after a Mao meme, Beijing
   obtained an apology from European soccer. What Taiwan can set against it.

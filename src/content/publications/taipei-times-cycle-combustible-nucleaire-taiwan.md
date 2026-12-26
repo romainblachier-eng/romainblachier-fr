@@ -3,6 +3,7 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/08/04/2003861891"
 kind: tribune
+nature: presse
 title: "Redémarrage nucléaire à Taïwan : ce que le débat intérieur ne décide pas"
 description: "Enquête du 4 août 2026 dans le Taipei Times : Taïwan débat du retour du nucléaire, mais son combustible dépend d'accords et de fournisseurs qui lui échappent."
 pubDate: 2026-08-04T09:00:00.000Z

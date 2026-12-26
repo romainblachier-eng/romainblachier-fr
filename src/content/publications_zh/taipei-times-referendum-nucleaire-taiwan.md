@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/11/21/2003868117"
 kind: tribune
-title: "台灣核能公投能改變什麼 — Taipei Times"
+nature: presse
+title: "台灣核能公投能改變什麼（Taipei Times）"
 description: "2026 年 11 月 21 日刊於《Taipei Times》的分析：11 月 28 日核能公投若通過，政府必須做什麼，又有哪些法律不受影響。"
 pubDate: 2026-11-21T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

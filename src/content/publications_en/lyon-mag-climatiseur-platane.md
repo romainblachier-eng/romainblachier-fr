@@ -3,11 +3,12 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/153266/le-climatiseur-et-le-platane"
 kind: tribune
+nature: lyon-mag
 title: "The air conditioner and the plane tree"
 description: >-
-  Op-ed in Lyon Mag: three decisions taken during Lyon's 2026 heatwave —
-  the abandonment of the Rive Droite riverbank project, regional air conditioners,
-  metropolitan inaction. Draws on Bauer (policy dismantling), Jacobs (self-undermining
+  Op-ed in Lyon Mag: three decisions taken during Lyon's 2026 heatwave
+  (the abandonment of the Rive Droite riverbank project, regional air conditioners,
+  metropolitan inaction). Draws on Bauer (policy dismantling), Jacobs (self-undermining
   feedback), Kehler (the mandate/authority gap in climate adaptation), Förell
   (discursive blurring) and a UK/Denmark comparison on multi-year commitments.
 pubDate: 2026-07-28T06:33:00.000Z

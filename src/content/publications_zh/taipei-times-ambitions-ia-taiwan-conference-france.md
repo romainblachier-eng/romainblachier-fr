@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/09/18/2003864452"
 kind: tribune
-title: "落實台灣的 AI 雄心 — Taipei Times"
+nature: presse
+title: "落實台灣的 AI 雄心（Taipei Times）"
 description: "2026 年 9 月 18 日刊於《Taipei Times》的評論，寫於巴黎台法經濟合作會議之後：台灣 AI 的未來將取決於它的電網。"
 pubDate: 2026-09-18T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

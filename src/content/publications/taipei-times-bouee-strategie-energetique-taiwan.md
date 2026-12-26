@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/06/25/2003859684"
 kind: tribune
-title: "Une bouée de sauvetage n'est pas une stratégie (Taïwan) — Taipei Times"
+nature: presse
+title: "Une bouée de sauvetage n'est pas une stratégie (Taïwan), Taipei Times"
 description: "Tribune du 25 juin 2026 dans le Taipei Times : un projet de loi américain mise sur le gaz livré par mer ; je plaide pour l'électricité produite à Taïwan."
 pubDate: 2026-06-25T09:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/10/21/2003866326"
 kind: tribune
-title: "Pékin regardait l'accord sur le diesel (Taïwan) — Taipei Times"
+nature: presse
+title: "Pékin regardait l'accord sur le diesel (Taïwan), Taipei Times"
 description: "Tribune parue dans le Taipei Times le 21 octobre 2026 : après la levée des sanctions américaines sur le diesel russe, Taïwan doit compter sur ses propres réserves de gaz plutôt que sur les sanctions promises."
 pubDate: 2026-10-21T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

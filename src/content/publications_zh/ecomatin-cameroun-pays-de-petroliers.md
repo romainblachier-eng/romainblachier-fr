@@ -3,6 +3,7 @@ media: "EcoMatin"
 mediaSlug: ecomatin
 lienCanonique: "https://ecomatin.net/opinions/le-cameroun-est-il-encore-un-pays-de-petroliers"
 kind: tribune
+nature: presse-specialisee
 title: "喀麥隆還是石油人才之國嗎？"
 description: "2026 年 11 月 11 日刊於《EcoMatin》的投書：石油在喀麥隆預算中的分量越來越輕，但石油業的管理人才可以補強電力部門。"
 pubDate: 2026-11-11T08:23:00.000Z

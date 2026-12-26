@@ -3,7 +3,8 @@ media: "Telos"
 mediaSlug: telos
 lienCanonique: "https://www.telos-eu.com/fr/economie/electricite-garder-le-tarif-bas-et-le-financer-par-limpot.html"
 kind: tribune
-title: "Électricité: garder le tarif bas et le financer par l'impôt — Telos"
+nature: think-tank
+title: "Électricité: garder le tarif bas et le financer par l'impôt (Telos)"
 description: "Article dans Telos, 22 décembre 2026 : garder un tarif d'électricité bas mais le financer, à commencer par le raccordement de l'éolien en mer payé par l'impôt."
 pubDate: 2026-12-22T10:13:16.000Z
 heroImage: '../../assets/telos-eu-logo-hero.jpg'

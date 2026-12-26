@@ -3,7 +3,8 @@ media: "Gabonactu"
 mediaSlug: gabonactu
 lienCanonique: "https://gabonactu.com/blog/2026/12/21/gaz-faut-il-miser-sur-lexport-ou-les-fours-de-transformation-locale-du-manganese-tribune-libre-par-romain-blachier/"
 kind: tribune
-title: "Gaz : Faut-il miser sur l'export ou les fours de transformation locale du manganèse ? — Gabonactu"
+nature: presse
+title: "Gaz : Faut-il miser sur l'export ou les fours de transformation locale du manganèse ? (Gabonactu)"
 description: "Tribune dans Gabonactu, 21 décembre 2026 : face au manque de gaz au Gabon, servir d'abord les centrales, puis les fours à manganèse, et l'export en dernier."
 pubDate: 2026-12-21T19:21:44.000Z
 heroImage: '../../assets/gabonactu-logo.png'

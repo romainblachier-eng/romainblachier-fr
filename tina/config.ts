@@ -86,6 +86,21 @@ const publicationFields = [
   },
   {
     type: "string",
+    name: "nature",
+    label: "Rubrique de la page Publications",
+    description: "Les textes d'avant 2020 vont d'eux-mêmes dans les archives, quelle que soit la rubrique.",
+    required: true,
+    options: [
+      { value: "revue", label: "Revue à comité de lecture" },
+      { value: "colloque", label: "Colloque, communication" },
+      { value: "think-tank", label: "Note de think tank" },
+      { value: "presse", label: "Presse nationale et internationale" },
+      { value: "presse-specialisee", label: "Presse spécialisée" },
+      { value: "lyon-mag", label: "Chronique Lyon Mag" },
+    ],
+  },
+  {
+    type: "string",
     name: "lienCanonique",
     label: "Lien canonique (URL de l'article sur le média)",
   },

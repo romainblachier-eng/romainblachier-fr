@@ -3,7 +3,8 @@ media: "Défis Actuels"
 mediaSlug: defis-actuels
 lienCanonique: "https://www.newsducamer.com/socadel-defi-distribution-electrique-cameroun/"
 kind: tribune
-title: "Socadel will inherit the meters, not the capacity: the real challenge for Cameroon's power distribution — Défis Actuels (Cameroon)"
+nature: presse-specialisee
+title: "Socadel will inherit the meters, not the capacity: the real challenge for Cameroon's power distribution (Défis Actuels)"
 description: "Op-ed in Défis Actuels (Cameroon), 18 August 2026: the handover of power distribution to Socadel turns less on assets than on the capacity to run them."
 pubDate: 2026-08-18T07:00:00.000Z
 ---

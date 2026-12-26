@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/gabon-first-power-nears-utility-scale-ipp-state-utility-be-split"
 kind: tribune
-title: "Gabon: First power nears at utility-scale IPP as state utility to be split — African Energy"
+nature: presse-specialisee
+title: "Gabon: First power nears at utility-scale IPP as state utility to be split (African Energy)"
 description: "Article published in African Energy (issue 551, 15 December 2026), a UK-based publication covering energy in Africa. Available to subscribers only."
 pubDate: 2026-12-15T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

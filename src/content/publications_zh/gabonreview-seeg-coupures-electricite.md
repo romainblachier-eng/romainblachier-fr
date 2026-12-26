@@ -3,7 +3,8 @@ media: "Gabonreview"
 mediaSlug: gabonreview
 lienCanonique: "https://www.gabonreview.com/tribune-supprimer-la-seeg-ne-suffira-pas-deux-mesures-a-prendre-pour-reduire-les-coupures/"
 kind: tribune
-title: "廢除 SEEG 還不夠：減少停電的兩項措施 — Gabonreview"
+nature: presse
+title: "廢除 SEEG 還不夠：減少停電的兩項措施（Gabonreview）"
 description: "2026 年 12 月 6 日刊於《Gabonreview》的投書：要減少加彭的停電，拆分 SEEG 的法律必須為停電時數設上限，並賦予監管機構開罰的權力。"
 pubDate: 2026-12-06T15:08:06.000Z
 heroImage: '../../assets/gabonreview-logo.png'

@@ -3,6 +3,7 @@ media: "AFP Factuel"
 mediaSlug: afp-factuel
 lienCanonique: "https://factuel.afp.com/doc.afp.com.C6JX6ZQ"
 kind: citation
+nature: presse
 title: "《AFP Factuel》：指控俄羅斯燃油違約的布吉納法索影片是變造的"
 description: "《AFP Factuel》查證一段將布吉納法索燃油漲價歸咎於俄羅斯爭端的病毒式影片，證實其音軌經AI變造。我協助說明區域油價上漲的真正背景。"
 pubDate: 'Aug 27 2026 17:12:00'

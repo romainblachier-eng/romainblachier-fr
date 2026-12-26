@@ -3,7 +3,8 @@ media: "CommonWealth Magazine"
 mediaSlug: commonwealth
 lienCanonique: "https://english.cw.com.tw/article/article.action?id=5005"
 kind: tribune
-title: "法國與台灣如何讓 AI 投資強化能源安全 — 天下雜誌 CommonWealth"
+nature: presse
+title: "法國與台灣如何讓 AI 投資強化能源安全（天下雜誌 CommonWealth）"
 description: "2026 年 9 月 16 日刊於《天下雜誌》英文版的評論，延續在巴黎舉行的第 28 屆台法經濟合作會議：以 AI 專案對電網的貢獻作為政府支持的條件。"
 pubDate: 2026-09-16T08:00:00.000Z
 heroImage: ../../assets/energy-infrastructure.jpg

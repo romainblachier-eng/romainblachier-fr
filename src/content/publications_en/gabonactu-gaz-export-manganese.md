@@ -3,7 +3,8 @@ media: "Gabonactu"
 mediaSlug: gabonactu
 lienCanonique: "https://gabonactu.com/blog/2026/12/21/gaz-faut-il-miser-sur-lexport-ou-les-fours-de-transformation-locale-du-manganese-tribune-libre-par-romain-blachier/"
 kind: tribune
-title: "Gas: should we bet on exports or on local manganese-processing furnaces? — Gabonactu"
+nature: presse
+title: "Gas: should we bet on exports or on local manganese-processing furnaces? (Gabonactu)"
 description: "Op-ed in Gabonactu, 21 December 2026: with gas in short supply in Gabon, serve power plants first, then manganese furnaces, and leave exports for last."
 pubDate: 2026-12-21T19:21:44.000Z
 heroImage: '../../assets/gabonactu-logo.png'

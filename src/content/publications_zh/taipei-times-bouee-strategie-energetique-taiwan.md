@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/06/25/2003859684"
 kind: tribune
-title: "一條救生索不等於一套戰略（台灣） — 台北時報"
+nature: presse
+title: "一條救生索不等於一套戰略（台灣），台北時報"
 description: "2026 年 6 月 25 日刊於《台北時報》的專欄：美國一項法案把重點放在海運天然氣；我主張依靠在台灣本地生產的電力。"
 pubDate: 2026-06-25T09:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

@@ -3,6 +3,7 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/131464/lyon-merite-des-trains-de-nuit/50"
 kind: tribune
+nature: lyon-mag
 title: "Mon article dans Lyon Mag : Lyon mérite des trains de nuit !"
 description: "Publié dans Lyon Mag, cet article plaide pour le retour des trains de nuit au départ de Lyon : mobilité décarbonée, compétitivité face à l'avion, et aménagement du territoire."
 pubDate: 2023-08-04T10:00:00.000Z

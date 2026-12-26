@@ -3,6 +3,7 @@ media: "EcoMatin"
 mediaSlug: ecomatin
 lienCanonique: "https://ecomatin.net/opinions/les-delestages-electriques-vont-durer-il-leur-faut-des-regles"
 kind: tribune
+nature: presse-specialisee
 title: "Les délestages électriques vont durer, il leur faut des règles (Cameroun)"
 description: >-
   Tribune dans EcoMatin, 14 décembre 2026 : les délestages dureront au moins

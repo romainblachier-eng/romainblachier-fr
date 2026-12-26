@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/10/13/2003865856"
 kind: tribune
-title: "Taiwan’s nuclear restart faces an environmental review dispute — Taipei Times"
+nature: presse
+title: "Taiwan’s nuclear restart faces an environmental review dispute (Taipei Times)"
 description: >-
   Analysis in the Taipei Times, 13 October 2026: Ma-anshan's re-operation plan is
   approved, but whether an environmental assessment is required divides opinion.

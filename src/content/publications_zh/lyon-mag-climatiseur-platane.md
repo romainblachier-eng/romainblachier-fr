@@ -3,10 +3,11 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/153266/le-climatiseur-et-le-platane"
 kind: tribune
+nature: lyon-mag
 title: "冷氣機與法國梧桐"
 description: >-
-  刊於 Lyon Mag 的專欄：面對 2026 年里昂熱浪的三項決策——放棄隆河右岸河堤改造、
-  地區發放冷氣機、大都會層級的不作為。借助 Bauer（政策拆解的四種方式）、
+  刊於 Lyon Mag 的專欄：面對 2026 年里昂熱浪的三項決策（放棄隆河右岸河堤改造、
+  地區發放冷氣機、大都會層級的不作為）。借助 Bauer（政策拆解的四種方式）、
   Jacobs（自我毀滅式的政策回饋）、Kehler（氣候調適中職權與權限的落差）、
   Förell（話語模糊化）等理論，並比較英國與丹麥在跨屆承諾上的做法。
 pubDate: 2026-07-28T06:33:00.000Z

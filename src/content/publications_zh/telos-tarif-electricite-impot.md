@@ -3,7 +3,8 @@ media: "Telos"
 mediaSlug: telos
 lienCanonique: "https://www.telos-eu.com/fr/economie/electricite-garder-le-tarif-bas-et-le-financer-par-limpot.html"
 kind: tribune
-title: "電價：維持低電價，並以稅收支應 — Telos"
+nature: think-tank
+title: "電價：維持低電價，並以稅收支應（Telos）"
 description: "2026 年 12 月 22 日刊於《Telos》的文章：法國要維持低電價，就必須為其找到財源，可先由稅收支付離岸風場的併網費用。"
 pubDate: 2026-12-22T10:13:16.000Z
 heroImage: '../../assets/telos-eu-logo-hero.jpg'

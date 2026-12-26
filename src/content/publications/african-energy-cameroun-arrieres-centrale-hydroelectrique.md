@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/cameroon-arrears-flagship-hydroelectric-plant-almost-exhausted"
 kind: tribune
-title: "Cameroun : les impayés d'une grande centrale hydroélectrique ont presque épuisé sa garantie — African Energy"
+nature: presse-specialisee
+title: "Cameroun : les impayés d'une grande centrale hydroélectrique ont presque épuisé sa garantie (African Energy)"
 description: "Analyse en anglais cosignée avec Marc Howard dans African Energy (n° 550, 1er novembre 2026), publication britannique sur l'énergie en Afrique. Sur abonnement."
 pubDate: 2026-11-01T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

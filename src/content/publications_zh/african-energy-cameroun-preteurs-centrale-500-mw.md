@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/cameroon-would-be-lenders-500mw-plant-seek-assurances-after"
 kind: tribune
-title: "喀麥隆：納契加爾（Nachtigal）水電廠欠款後，500MW 電廠的潛在貸款方要求保證 — African Energy"
+nature: presse-specialisee
+title: "喀麥隆：納契加爾（Nachtigal）水電廠欠款後，500MW 電廠的潛在貸款方要求保證（African Energy）"
 description: "英文文章，刊於《African Energy》第 551 期（2026 年 12 月 10 日）。該刊為聚焦非洲能源的英國專業媒體，本文僅供訂戶閱讀。"
 pubDate: 2026-12-10T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

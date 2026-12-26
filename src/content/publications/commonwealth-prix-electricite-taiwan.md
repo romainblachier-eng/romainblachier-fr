@@ -3,7 +3,8 @@ media: "CommonWealth Magazine"
 mediaSlug: commonwealth
 lienCanonique: "https://english.cw.com.tw/article/article.action?id=4772"
 kind: tribune
-title: "Pourquoi des prix de l'électricité trop bas pourraient nuire à Taïwan — CommonWealth Magazine"
+nature: presse
+title: "Pourquoi des prix de l'électricité trop bas pourraient nuire à Taïwan (CommonWealth Magazine)"
 description: >-
   Tribune dans CommonWealth Magazine, 15 mai 2026 : en vendant l'électricité
   sous son coût, Taïwan creuse les pertes de Taipower et ralentit sa

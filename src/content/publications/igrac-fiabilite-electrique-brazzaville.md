@@ -2,6 +2,7 @@
 media: "Les Cahiers de l'IGRAC"
 mediaSlug: cahiers-igrac
 kind: tribune
+nature: revue
 title: "Mon article dans Les Cahiers de l'IGRAC : « Du corridor énergétique au service urbain : gouverner la fiabilité électrique à Brazzaville » (République du Congo)"
 chapo: "Article de recherche, revue académique à comité de lecture"
 description: "Article de recherche paru dans une revue académique à comité de lecture, Les Cahiers de l'IGRAC, n° 28, décembre 2026, p. 33-59 : à Brazzaville, personne n'est tenu de mesurer les coupures d'électricité à l'échelle de la ville, ni d'en rendre compte."

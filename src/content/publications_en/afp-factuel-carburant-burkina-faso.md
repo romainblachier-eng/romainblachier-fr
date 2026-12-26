@@ -3,12 +3,13 @@ media: "AFP Factuel"
 mediaSlug: afp-factuel
 lienCanonique: "https://factuel.afp.com/doc.afp.com.C6JX6ZQ"
 kind: citation
+nature: presse
 title: "In AFP Factuel: the video accusing Russia over fuel in Burkina Faso is manipulated"
 description: "AFP Factuel debunked a viral video blaming Burkina Faso's fuel price rise on a dispute with Russia: the audio was AI-generated. I provided the regional context on oil prices."
 pubDate: 'Aug 27 2026 17:12:00'
 ---
 
-**[AFP Factuel](https://factuel.afp.com/)**, Agence France-Presse's fact-checking unit, authenticated and debunked a video that has circulated on X and Facebook since late August. The edit puts words in the mouth of Abdou-Salam Gampéné, secretary-general of Burkina Faso's Prime Minister's office, accusing Russia of failing to honour its fuel-delivery commitments — supposedly explaining the diesel price rise decided on 10 August. AFP Factuel shows that the original video, aired by state broadcaster RTB on 9 August, never mentions Russia: the audio was AI-generated to make him say something else.
+**[AFP Factuel](https://factuel.afp.com/)**, Agence France-Presse's fact-checking unit, authenticated and debunked a video that has circulated on X and Facebook since late August. The edit puts words in the mouth of Abdou-Salam Gampéné, secretary-general of Burkina Faso's Prime Minister's office, accusing Russia of failing to honour its fuel-delivery commitments, supposedly explaining the diesel price rise decided on 10 August. AFP Factuel shows that the original video, aired by state broadcaster RTB on 9 August, never mentions Russia: the audio was AI-generated to make him say something else.
 
 ## My contribution
 

@@ -4,7 +4,8 @@ mediaSlug: revue-conflits
 lienCanonique: "https://www.youtube.com/watch?v=EsK0dbiTRqs"
 youtubeId: "EsK0dbiTRqs"
 kind: interview
-title: "喀麥隆：一個非洲國家的挑戰 — Revue Conflits"
+nature: presse-specialisee
+title: "喀麥隆：一個非洲國家的挑戰（Revue Conflits）"
 description: "2026 年 12 月 18 日，接受《Revue Conflits》Podcast 主持人 Jean-Baptiste Noé 影音專訪（法語）：喀麥隆的能源、工業與國內情勢。"
 pubDate: 2026-12-18T12:00:00.000Z
 heroImage: '../../assets/revue-conflits-podcast-cameroun.webp'

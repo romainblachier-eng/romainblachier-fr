@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/12/16/2003869536"
 kind: tribune
-title: "Backup coal and climate goals (Taiwan) — Taipei Times"
+nature: presse
+title: "Backup coal and climate goals (Taiwan), Taipei Times"
 description: "Op-ed in the Taipei Times, 16 December 2026: Taiwan is keeping coal plants as backup. Five rules to make that reserve fit its own climate law."
 pubDate: 2026-12-16T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

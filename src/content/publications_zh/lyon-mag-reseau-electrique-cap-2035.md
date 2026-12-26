@@ -3,7 +3,8 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/155197/la-metropole-doit-faire-attention-a-son-reseau-electrique"
 kind: tribune
-title: "里昂都會區須留意其電網 — Lyon Mag"
+nature: lyon-mag
+title: "里昂都會區須留意其電網（Lyon Mag）"
 description: "2026 年 11 月 30 日刊於《Lyon Mag》的投稿：里昂都會區的 CAP 2035 計畫承諾工廠電氣化，卻未提及如何接上電網。"
 pubDate: 2026-11-30T07:06:00.000Z
 heroImage: '../../assets/lyon-mag-logo.svg'

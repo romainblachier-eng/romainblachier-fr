@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/eni-fronts-republic-congo-grid-repair-bill-distribution-lease"
 kind: tribune
-title: "埃尼集團墊付剛果共和國電網修復費用，配電租賃仍遭凍結 — African Energy"
+nature: presse-specialisee
+title: "埃尼集團墊付剛果共和國電網修復費用，配電租賃仍遭凍結（African Energy）"
 description: "與 Jon Marks 合著的英文分析，刊於《African Energy》第 550 期（2026 年 11 月 4 日）。該刊為聚焦非洲能源的英國專業媒體，本文僅供訂戶閱讀。"
 pubDate: 2026-11-04T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

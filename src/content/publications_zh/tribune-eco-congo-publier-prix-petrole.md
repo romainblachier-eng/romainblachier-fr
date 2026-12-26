@@ -3,7 +3,8 @@ media: "Tribune Eco"
 mediaSlug: tribune-eco
 lienCanonique: "https://www.tribune-eco.cg/romain-blachier-publier-les-prix-du-petrole-pour-mieux-vendre-le-brut-congolais/"
 kind: tribune
-title: "公開石油價格，讓剛果原油賣得更好 — Tribune Eco"
+nature: presse-specialisee
+title: "公開石油價格，讓剛果原油賣得更好（Tribune Eco）"
 description: "2026 年 10 月 17 日刊於《Tribune Eco》的投書：每季公布一頁原油銷售資料，縮小剛果原油相對布蘭特原油的折價。"
 pubDate: 2026-10-17T17:46:06.000Z
 heroImage: '../../assets/tribune-eco-logo.png'

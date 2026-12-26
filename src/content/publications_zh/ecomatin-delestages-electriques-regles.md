@@ -3,6 +3,7 @@ media: "EcoMatin"
 mediaSlug: ecomatin
 lienCanonique: "https://ecomatin.net/opinions/les-delestages-electriques-vont-durer-il-leur-faut-des-regles"
 kind: tribune
+nature: presse-specialisee
 title: "輪流停電還會持續，需要訂定規則（喀麥隆）"
 description: "2026 年 12 月 14 日刊於《EcoMatin》的投書：輪流停電至少將持續到 2027 年 6 月；SOCADEL 應提前 48 小時公布停電時間表，並確實遵守。"
 pubDate: 2026-12-14T09:29:00.000Z

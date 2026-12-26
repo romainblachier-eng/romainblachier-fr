@@ -3,6 +3,7 @@ media: "Revue Conflits"
 mediaSlug: revue-conflits
 lienCanonique: "https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/"
 kind: tribune
+nature: presse-specialisee
 title: "My article in Revue Conflits: Local elections in Taiwan, what is at stake for China"
 description: "Revue Conflits, 1 December 2026: what the Kuomintang’s defeat in Taiwan’s 28 November local elections says about Beijing’s strategy."
 pubDate: 2026-12-01T07:50:00.000Z

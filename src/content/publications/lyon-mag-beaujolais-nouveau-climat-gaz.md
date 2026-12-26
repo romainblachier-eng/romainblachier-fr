@@ -3,7 +3,8 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/155087/beaujolais-nouveau-entre-rechauffement-climatique-prix-du-gaz-et-changements-d-habitudes"
 kind: tribune
-title: "Beaujolais nouveau : entre réchauffement climatique, prix du gaz et changements d'habitudes — Lyon Mag"
+nature: lyon-mag
+title: "Beaujolais nouveau : entre réchauffement climatique, prix du gaz et changements d'habitudes (Lyon Mag)"
 description: >-
   Contribution parue dans Lyon Mag le 22 novembre 2026 : vendanges avancées,
   consommation de vin en recul et gaz plus cher pèsent sur le beaujolais nouveau.

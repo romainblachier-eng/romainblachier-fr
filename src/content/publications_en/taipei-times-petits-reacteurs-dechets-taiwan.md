@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/11/18/2003867929"
 kind: tribune
-title: "Taiwan’s small-reactor plans face an unresolved waste-disposal problem — Taipei Times"
+nature: presse
+title: "Taiwan’s small-reactor plans face an unresolved waste-disposal problem (Taipei Times)"
 description: >-
   Feature in the Taipei Times, 18 November 2026: Taiwan is weighing small
   reactors but still has nowhere to dispose of their spent fuel for good.

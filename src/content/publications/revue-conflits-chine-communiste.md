@@ -3,6 +3,7 @@ media: "Revue Conflits"
 mediaSlug: revue-conflits
 lienCanonique: "https://www.revueconflits.com/la-chine-est-elle-communiste-autopsie-dun-marxisme-sans-proletariat/"
 kind: tribune
+nature: presse-specialisee
 title: "Mon article dans Revue Conflits : La Chine est-elle communiste ?"
 description: "Article paru dans le n° 64 de Revue Conflits : le Parti communiste chinois tient plus de Lénine que de Marx, et le parti de Xi rappelle le Kuomintang de Taïwan."
 pubDate: 2026-07-04T10:00:00.000Z

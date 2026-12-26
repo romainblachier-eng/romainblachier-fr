@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/equatorial-guineas-exports-gabon-await-utility-changes"
 kind: tribune
-title: "Equatorial Guinea’s exports to Gabon await utility changes — African Energy"
+nature: presse-specialisee
+title: "Equatorial Guinea’s exports to Gabon await utility changes (African Energy)"
 description: "Article published in African Energy (issue 552, 20 December 2026), a UK-based publication covering energy in Africa. Available to subscribers only."
 pubDate: 2026-12-20T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

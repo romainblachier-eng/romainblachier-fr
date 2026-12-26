@@ -3,6 +3,7 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/153382/en-chantier-nous-ralons-contre-ce-qui-empeche-la-ville-de-tomber-en-panne"
 kind: tribune
+nature: lyon-mag
 title: "工程進行中：我們抱怨的，其實是讓城市不故障的那些東西"
 description: >-
   2026 年 8 月 3 日刊於《Lyon Mag》的專欄：里昂都會區的夏季工程提醒我們，城市仰賴的是一般人看不見的維護工作。

@@ -3,6 +3,7 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/08/04/2003861891"
 kind: tribune
+nature: presse
 title: "台灣重啟核電：島內辯論決定不了的那一半"
 description: "2026 年 8 月 4 日刊於《台北時報》的專題報導：台灣辯論核電是否回歸，但核燃料取決於它無法掌控的協定與供應商。"
 pubDate: 2026-08-04T09:00:00.000Z

@@ -3,6 +3,7 @@ media: "UNICONGO"
 mediaSlug: unicongo
 lienCanonique: "https://www.unicongo.cg/mole-est-le-port-tout-electrique-se-prepare-aussi-sur-le-reseau/"
 kind: tribune
+nature: presse-specialisee
 title: "東碼頭（Môle Est）：全電動港口，也要從電網做起（剛果共和國）"
 description: "2026 年 11 月 16 日刊於剛果雇主聯合會 UNICONGO 網站的分析：黑角未來的全電動貨櫃碼頭，仰賴的是依然脆弱的電網。"
 pubDate: 2026-11-16T18:25:12.000Z

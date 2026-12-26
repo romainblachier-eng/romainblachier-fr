@@ -3,6 +3,7 @@ media: "Global Taiwan Institute"
 mediaSlug: global-taiwan-institute
 lienCanonique: "https://globaltaiwan.org/2026/06/taiwans-paradiplomacy/"
 kind: tribune
+nature: think-tank
 title: "My article at the Global Taiwan Institute: Taiwan's paradiplomacy, performing sovereignty"
 description: "Article published in the Global Taiwan Brief on Taiwan's paradiplomacy: TECRO networks, NGO-based diplomacy, decentralized cooperation, and performed sovereignty in the face of diplomatic isolation."
 pubDate: 2026-06-10T12:00:00.000Z
@@ -11,7 +12,7 @@ heroImage: '../../assets/global-taiwan-institute-logo.png'
 
 The **Global Taiwan Institute** (GTI) is a Washington D.C.-based think tank founded in 2016. Dedicated to policy research on Taiwan, it publishes the *Global Taiwan Brief*, a biweekly publication featuring analysis from international experts on Taiwan's strategic, diplomatic, and security challenges in the Indo-Pacific region. GTI is one of the leading U.S. research centers focused exclusively on Taiwan.
 
-I am publishing an article there on **Taiwan's paradiplomacy** — how Taiwan exercises de facto sovereignty despite formal diplomatic recognition limited to just 12 states.
+I am publishing an article there on **Taiwan's paradiplomacy**: how Taiwan exercises de facto sovereignty despite formal diplomatic recognition limited to just 12 states.
 
 ## Taiwan's diplomatic paradox
 

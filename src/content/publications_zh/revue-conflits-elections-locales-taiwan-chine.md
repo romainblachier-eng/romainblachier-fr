@@ -3,6 +3,7 @@ media: "Revue Conflits"
 mediaSlug: revue-conflits
 lienCanonique: "https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/"
 kind: tribune
+nature: presse-specialisee
 title: "我在《Revue Conflits》的文章：台灣地方選舉對中國的意義"
 description: "刊於《Revue Conflits》，2026 年 12 月 1 日：國民黨在 11 月 28 日台灣地方選舉中失利，透露了北京策略的哪些問題。"
 pubDate: 2026-12-01T07:50:00.000Z

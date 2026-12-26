@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/11/18/2003867929"
 kind: tribune
-title: "Petits réacteurs à Taïwan : les déchets, une question toujours sans réponse — Taipei Times"
+nature: presse
+title: "Petits réacteurs à Taïwan : les déchets, une question toujours sans réponse (Taipei Times)"
 description: >-
   Enquête dans le Taipei Times, 18 novembre 2026 : Taïwan envisage de petits
   réacteurs nucléaires sans savoir où stocker durablement leur combustible usé.

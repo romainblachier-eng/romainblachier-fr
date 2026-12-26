@@ -3,7 +3,8 @@ media: "獨立評論@天下 Opinion@CommonWealth"
 mediaSlug: cw-opinion
 lienCanonique: "https://opinion.cw.com.tw/blog/profile/52/article/17788"
 kind: tribune
-title: "【投書】讓送水的管線也發電！台灣小水力與我們的生活 — 獨立評論@天下"
+nature: presse
+title: "【投書】讓送水的管線也發電！台灣小水力與我們的生活（獨立評論@天下）"
 description: "刊於《獨立評論@天下》的投書：台灣既有的自來水管線與圳路可以發電，但每一處都得先把條件說清楚。"
 pubDate: 2026-09-22T08:00:00.000Z
 heroImage: '../../assets/cw-opinion-logo.svg'

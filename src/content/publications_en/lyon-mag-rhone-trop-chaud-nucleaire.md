@@ -3,7 +3,8 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/153698/quand-le-rhone-devient-trop-chaud-pour-le-nucleaire"
 kind: tribune
-title: "When the Rhône gets too warm for nuclear power — Lyon Mag"
+nature: lyon-mag
+title: "When the Rhône gets too warm for nuclear power (Lyon Mag)"
 description: >-
   Op-ed in Lyon Mag, 24 August 2026: a reactor shutdown at Bugey shows that heat
   deprives the grid of output just when demand peaks.
