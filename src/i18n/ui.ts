@@ -18,7 +18,7 @@ export const ui = {
 		'nav.main': 'Navigation principale',
 		'nav.cta': 'Me contacter',
 		// Hero
-		'hero.subtitle': 'Énergie et géopolitique | Recherche et enseignement',
+		'hero.subtitle': 'Énergie et géopolitique | Publications et enseignement',
 		'hero.pitch': "Qui décide vraiment de l'énergie, et avec quels moyens ? Je pose cette question au pétrole de l'OPEP+, au nucléaire français et aux réseaux électriques, d'Afrique centrale à Taïwan. Un régulateur, une métropole ou un opérateur national peut avoir l'autorité sur le papier sans avoir les moyens d'agir. J'étudie cet écart.",
 		'hero.work': 'Mes travaux',
 		'hero.press': 'Presse et médias',
@@ -72,7 +72,7 @@ export const ui = {
 		'footer.legal': 'Mentions légales',
 		'footer.contact': 'Contact',
 		'footer.jaures': 'Expert associé, Fondation Jean-Jaurès',
-		'footer.tagline': 'Énergie et géopolitique. Recherche et enseignement.',
+		'footer.tagline': 'Énergie et géopolitique. Publications et enseignement.',
 		'footer.nav': 'Navigation',
 		'footer.institutional': 'Le site',
 		'footer.elsewhere': 'Ailleurs',
@@ -93,7 +93,7 @@ export const ui = {
 		'latest.all': 'Toutes les publications →',
 		'latest.citations': 'Reprises et citations →',
 		// SEO
-		'seo.title': 'Romain Blachier | Énergie et géopolitique : recherche et enseignement',
+		'seo.title': 'Romain Blachier | Énergie et géopolitique : publications et enseignement',
 		'seo.description': "Recherches et publications de Romain Blachier sur la gouvernance de l'énergie, de l'Afrique centrale à Taïwan. Articles en revue à comité de lecture, tribunes dans Le Monde et le Taipei Times.",
 	},
 	en: {
@@ -107,7 +107,7 @@ export const ui = {
 		'nav.main': 'Main navigation',
 		'nav.cta': 'Get in touch',
 		// Hero
-		'hero.subtitle': 'Energy and geopolitics | Research and teaching',
+		'hero.subtitle': 'Energy and geopolitics | Publications and teaching',
 		'hero.pitch': "Who really decides on energy, and with what means? I put that question to OPEC+ oil, French nuclear power and electricity grids, from Central Africa to Taiwan. A regulator, a metropolis or a national operator can hold authority on paper without having the means to act. I study that gap.",
 		'hero.work': 'My work',
 		'hero.press': 'Press and media',
@@ -161,7 +161,7 @@ export const ui = {
 		'footer.legal': 'Legal notice',
 		'footer.contact': 'Contact',
 		'footer.jaures': 'Associate Fellow, Fondation Jean-Jaurès',
-		'footer.tagline': 'Energy and geopolitics. Research and teaching.',
+		'footer.tagline': 'Energy and geopolitics. Publications and teaching.',
 		'footer.nav': 'Navigation',
 		'footer.institutional': 'This site',
 		'footer.elsewhere': 'Elsewhere',
@@ -182,7 +182,7 @@ export const ui = {
 		'latest.all': 'All publications →',
 		'latest.citations': 'Citations →',
 		// SEO
-		'seo.title': 'Romain Blachier | Energy and geopolitics: research and teaching',
+		'seo.title': 'Romain Blachier | Energy and geopolitics: publications and teaching',
 		'seo.description': 'Research and publications by Romain Blachier on energy governance, from Central Africa to Taiwan. Peer-reviewed articles, op-eds in Le Monde and the Taipei Times.',
 	},
 	zh: {
@@ -196,7 +196,7 @@ export const ui = {
 		'nav.main': '主要導覽',
 		'nav.cta': '與我聯絡',
 		// Hero
-		'hero.subtitle': '能源與地緣政治 | 研究與教學',
+		'hero.subtitle': '能源與地緣政治 | 著作與教學',
 		'hero.pitch': "能源究竟由誰做主，又握有什麼資源？我以這個問題檢視 OPEC+ 的石油、法國核電與電網，從中部非洲到台灣。監理機關、都會區政府或國營電力公司，可能在紙面上握有權限，卻沒有實際行動的能力。我研究的就是這個落差。",
 		'hero.work': '我的研究與文章',
 		'hero.press': '媒體聯絡',
@@ -245,7 +245,7 @@ export const ui = {
 		'footer.legal': '法律聲明',
 		'footer.contact': '聯絡',
 		'footer.jaures': '讓·饒勒斯基金會副研究員',
-		'footer.tagline': '能源與地緣政治。研究與教學。',
+		'footer.tagline': '能源與地緣政治。著作與教學。',
 		'footer.nav': '網站導覽',
 		'footer.institutional': '關於本站',
 		'footer.elsewhere': '其他平台',
@@ -266,7 +266,7 @@ export const ui = {
 		'latest.all': '所有發表 →',
 		'latest.citations': '引用 →',
 		// SEO
-		'seo.title': '羅曼·布拉希耶 Romain Blachier | 能源與地緣政治：研究與教學',
+		'seo.title': '羅曼·布拉希耶 Romain Blachier | 能源與地緣政治：著作與教學',
 		'seo.description': '羅曼·布拉希耶（Romain Blachier）的能源治理研究與著作，從中部非洲到台灣。論文刊於同儕審查期刊，評論見於《世界報》與《台北時報》。',
 	},
 } as const;

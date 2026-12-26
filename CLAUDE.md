@@ -4,7 +4,7 @@ Instructions permanentes pour toute intervention sur ce site (contenu, code, mé
 
 ## Contexte du site
 
-Site de Romain Blachier : énergie et géopolitique, recherche et enseignement (Taïwan et Indo-Pacifique, Afrique centrale, Europe). Depuis la refonte de décembre 2026, il doit se lire comme le site d'un expert qui publie. La recherche, les publications et l'enseignement passent en premier. Le conseil et la formation viennent ensuite : notes pour des institutions, gestion des risques, diagnostic de secteur, ingénierie de formation. Le mandat local et les années dans l'électricité se limitent à une courte mention. Ce n'est ni un CV (il existe ailleurs), ni un site politique.
+Site de Romain Blachier : énergie et géopolitique, publications et enseignement (Taïwan et Indo-Pacifique, Afrique centrale, Europe). Depuis la refonte de décembre 2026, il doit se lire comme le site d'un expert qui publie. La recherche, les publications et l'enseignement passent en premier. Le conseil et la formation viennent ensuite : notes pour des institutions, gestion des risques, diagnostic de secteur, ingénierie de formation. Le mandat local et les années dans l'électricité se limitent à une courte mention. Ce n'est ni un CV (il existe ailleurs), ni un site politique.
 
 Stack : Astro v5.x + TinaCMS, site statique trilingue FR (défaut) / EN (`/en/`) / ZH (`/zh/`), hébergé sur Netlify (déploiement automatique à chaque push sur `main`). La version FR est la source de vérité éditoriale : EN et ZH sont des traductions fidèles de FR, jamais des versions divergentes.
 
@@ -55,7 +55,8 @@ Cas en attente de compléments (autre boîte mail à connecter) : PCAET 120 000 
 
 ### Identité et positionnement
 
-- Romain Blachier. Énergie et géopolitique, recherche et enseignement.
+- Romain Blachier. Énergie et géopolitique, publications et enseignement.
+- **Accroche sous le nom** (Romain, 26/12/2026) : « Publications et enseignement » (EN « Publications and teaching », ZH « 著作與教學 »). Le mot « recherche » ne s'emploie pas dans l'accroche, le titre d'onglet, le pied de page ni l'image de partage ; il reste dans le menu et sur la page Recherche.
 - Fil rouge intellectuel : l'écart entre l'autorité formellement attribuée et la capacité réelle d'agir dans la gouvernance de l'électricité.
 - ORCID : 0009-0008-3178-1600. LinkedIn : linkedin.com/in/romainblachier. Cairn : publications-de-romain-blachier.
 - Basé à Lyon, France.
@@ -76,7 +77,7 @@ Notes :
 
 - **Sciences Po Paris et Sciences Po Lyon (IEP) sont volontairement absents** de la liste affichée (choix de Romain, 2026-08-04) bien qu'il y enseigne : ne pas les réintroduire sans son accord.
 - Les belles écoles se placent en tête de liste (ordre voulu).
-- École Centrale de Lyon et INSA Lyon sont **programmés 2026-2027** (nouveaux). Ne pas écrire qu'il y intervient « depuis 2010 ».
+- École Centrale de Lyon et INSA Lyon sont **programmés 2026-2027** (nouveaux). Ne pas écrire qu'il y intervient « depuis 2010 ». Depuis le 26/12/2026, à la demande de Romain, École Centrale de Lyon figure dans la liste principale avec la mention « (janvier 2027) » ; INSA Lyon reste dans la ligne « Programmé ».
 - Université de Grenade (Espagne) : cycle invité annuel en espagnol, à mentionner à part (hors des 12).
 - NTU (National Taiwan University) : conférence invitée en ligne, en anglais, le 1er décembre 2026, dans le cours « Decarbonization Strategies » (annoncée à la demande de Romain, 12/11/2026). Intervention ponctuelle : ne pas ajouter NTU à la liste des établissements où il enseigne.
 - Cette liste vit dans `src/data/profile.ts` (source unique) et remplace toute liste divergente.
