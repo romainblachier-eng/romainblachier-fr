@@ -70,13 +70,21 @@ const TITLE_OVERRIDES = {
 	'taipei-times-transition-energetique-taiwan': "Why Taiwan's energy transition keeps falling short",
 };
 
-// Trailing " — <outlet>" forms that appear in site titles, per media value.
+// Outlet names as they close site titles, per media value: "Titre (<outlet>)" or
+// "Titre (Pays), <outlet>".
 const SUFFIX_VARIANTS = {
 	'自由時報 Liberty Times': ['自由時報 (Liberty Times)', '自由時報'],
 	'聯合報 United Daily News': ['聯合報 (United Daily News)', '聯合報'],
-	'Taiwan Insight (Univ. of Nottingham)': ['Taiwan Insight / University of Nottingham', 'Taiwan Insight／諾丁罕大學'],
+	'Taiwan Insight (Univ. of Nottingham)': [
+		'Taiwan Insight, University of Nottingham',
+		'Taiwan Insight, Université de Nottingham',
+		'Taiwan Insight，諾丁罕大學',
+	],
+	'New Bloom Magazine': ['No Man Is An Island, New Bloom', 'No Man Is An Island，New Bloom 破土'],
+	'Jamestown Foundation': ['China Brief, Jamestown Foundation'],
+	'獨立評論@天下 Opinion@CommonWealth': ['獨立評論@天下'],
 	'CommonWealth Magazine': ['CommonWealth Magazine', '天下雜誌 CommonWealth'],
-	'African Arguments': ['tribune dans African Arguments', 'African Arguments評論', 'African Arguments'],
+	'African Arguments': ['tribune dans African Arguments', 'African Arguments 評論', 'African Arguments'],
 	'Radio Taiwan International': ['Radio Taiwan International', '中央廣播電臺'],
 	'Taipei Times': ['Taipei Times', '台北時報'],
 };
@@ -149,18 +157,17 @@ function normaliseTitle(slug, raw, media) {
 		}
 	}
 
-	// Remove a trailing outlet mention, anchored on a known variant so that em dashes
-	// inside the headline itself survive.
+	// Remove a trailing outlet mention, anchored on a known variant so that a country
+	// label or a parenthesis inside the headline itself survives.
 	const variants = [media, ...(SUFFIX_VARIANTS[media] || [])]
 		.filter(Boolean)
 		.sort((a, b) => b.length - a.length);
-	for (const v of variants) {
-		const suffix = ` — ${v}`;
-		if (t.endsWith(suffix)) {
-			t = t.slice(0, -suffix.length).trim();
-			steps.push('suffix');
-			break;
-		}
+	const suffix = variants
+		.flatMap((v) => [` (${v})`, `（${v}）`, `, ${v}`, `，${v}`])
+		.find((form) => t.endsWith(form));
+	if (suffix) {
+		t = t.slice(0, -suffix.length).trim();
+		steps.push('suffix');
 	}
 
 	t = stripQuotes(t);

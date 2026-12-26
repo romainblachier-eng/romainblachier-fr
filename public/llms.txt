@@ -1,23 +1,23 @@
 # romainblachier.fr
 
-> Site professionnel de Romain Blachier — expert en politiques énergétiques, gouvernance publique et coopération internationale. Basé à Lyon, France. Trilingue : français (défaut), anglais (/en/), chinois traditionnel (/zh/).
+> Site de Romain Blachier : énergie et géopolitique, recherche et enseignement. Basé à Lyon, France. Trois langues : français (défaut), anglais (/en/), chinois traditionnel (/zh/).
 
-Près de deux décennies dans le secteur de l'électricité renouvelable, douze ans de mandat local (Ville et Métropole de Lyon, 2008-2020), enseignant en grandes écoles et à l'université depuis 2010. Expert associé à la Fondation Jean-Jaurès. Expert référencé auprès de la Banque africaine de développement et consultant inscrit au registre de la Banque asiatique de développement. Président de l'association France-Formosa. Zones de travail : France et Europe, Afrique francophone, Indo-Pacifique (Taïwan en particulier).
+Romain Blachier étudie la gouvernance de l'énergie, de l'Afrique centrale à Taïwan : l'écart entre l'autorité formellement attribuée et la capacité réelle d'agir. Articles en revue : La Revue de l'Énergie et Les Cahiers de l'IGRAC. Tribunes : Le Monde et le Taipei Times. Expert associé à la Fondation Jean-Jaurès. Correspondant Afrique centrale d'African Energy. Enseigne en grande école et à l'université depuis 2010. Président de l'association France-Formosa. Expert référencé auprès de la Banque africaine de développement et consultant inscrit au registre de la Banque asiatique de développement. Zones de travail : France et Europe, Afrique francophone, Indo-Pacifique (Taïwan en particulier).
 
 ## Pages principales
 
-- [Accueil](https://romainblachier.fr/) : présentation, activités et publics, publications récentes, contact
-- [Missions & conseil](https://romainblachier.fr/conseil) : types de missions, étude de cas, cadre d'intervention (via Lapin Bleu SASU)
-- [Formation & enseignement](https://romainblachier.fr/formation) : formats (cours, formations sur mesure, formation d'élus, conférences), thèmes, établissements
-- [Recherche](https://romainblachier.fr/recherche) : gouvernance de la transition électrique, publications à comité de lecture, notes et terrains
-- [Publications](https://romainblachier.fr/publications/) : tribunes et analyses parues en France et à l'international (Le Temps, Taipei Times, Revue Conflits, African Arguments…)
-- [Presse & médias](https://romainblachier.fr/presse) : sujets d'intervention, biographies prêtes à l'emploi, photo, contact direct
-- [À propos](https://romainblachier.fr/a-propos) : parcours détaillé
+- [Accueil](https://romainblachier.fr/) : quatre constats, publications récentes, affiliations, contact
+- [Recherche](https://romainblachier.fr/recherche) : gouvernance de la transition électrique, publications à comité de lecture, colloques, notes et terrains
+- [Publications](https://romainblachier.fr/publications/) : revues, colloques, notes de think tank, presse nationale et internationale, presse spécialisée
+- [Presse](https://romainblachier.fr/presse) : sujets d'intervention, biographies prêtes à l'emploi, photo, contact direct
+- [Formation](https://romainblachier.fr/formation) : cours, formations sur mesure, formation des élues et élus, conférences, établissements
+- [Conseil](https://romainblachier.fr/conseil) : types de missions, étude de cas, cadre d'intervention (via Lapin Bleu SASU)
+- [À propos](https://romainblachier.fr/a-propos) : parcours
 - [Contact](https://romainblachier.fr/contact) : formulaire et coordonnées
 
 ## Méthode
 
-- [Méthodologie](https://romainblachier.fr/methodologie) : sources, distinction analyse originale / publication externe
+- [Méthodologie](https://romainblachier.fr/methodologie) : sources, distinction entre analyse originale et publication externe
 - [Corrections](https://romainblachier.fr/corrections) : politique de corrections transparente et datée
 
 ## Versions linguistiques
