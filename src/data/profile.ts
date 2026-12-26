@@ -27,8 +27,8 @@ export type Institution = {
 };
 
 /**
- * Liste canonique 2026-2027 (CV expert, août 2026) des établissements
- * d'enseignement. Un cours seulement programmé va dans `upcomingInstitutions`,
+ * Liste canonique (CV expert, août 2026) des établissements où Romain est
+ * intervenu depuis 2010, à des périodes et sur des durées variables. Un cours seulement programmé va dans `upcomingInstitutions`,
  * sauf décision de Romain : il porte alors sa date dans `since`. L'Universidad de Granada (cycle invité
  * annuel en espagnol) se mentionne à part, jamais dans cette liste.
  */

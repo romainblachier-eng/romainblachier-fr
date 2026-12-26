@@ -69,7 +69,7 @@ Cas en attente de compléments (autre boîte mail à connecter) : PCAET 120 000 
 - **5 pays** de publication : France, Taïwan, États-Unis, Cameroun, Suisse.
 - **3 zones** d'intervention : Afrique francophone, Europe, Indo-Pacifique.
 
-### Enseignement 2026-2027 — liste affichée sur le site (10 établissements)
+### Enseignement depuis 2010 — liste affichée sur le site (10 établissements)
 
 emlyon business school • Grenoble École de Management • École Centrale de Lyon • INSA Lyon • ENTPE • UCLy • Université catholique de Lille • HEIP • ILERI • IRIS Sup'.
 
@@ -77,6 +77,7 @@ Notes :
 
 - **Sciences Po Paris et Sciences Po Lyon (IEP) sont volontairement absents** de la liste affichée (choix de Romain, 2026-08-04) bien qu'il y enseigne : ne pas les réintroduire sans son accord.
 - Les belles écoles se placent en tête de liste (ordre voulu).
+- La liste se présente partout comme « depuis 2010, à des périodes et sur des durées variables », jamais comme les cours de l'année 2026-2027 (décision de Romain, 26/12/2026).
 - École Centrale de Lyon et INSA Lyon sont **programmés 2026-2027** (nouveaux). Ne pas écrire qu'il y intervient « depuis 2010 ». Depuis le 26/12/2026, à la demande de Romain, École Centrale de Lyon figure dans la liste principale avec la mention « (janvier 2027) » ; INSA Lyon reste dans la ligne « Programmé ».
 - Université de Grenade (Espagne) : cycle invité annuel en espagnol, à mentionner à part (hors des 12).
 - NTU (National Taiwan University) : conférence invitée en ligne, en anglais, le 1er décembre 2026, dans le cours « Decarbonization Strategies » (annoncée à la demande de Romain, 12/11/2026). Intervention ponctuelle : ne pas ajouter NTU à la liste des établissements où il enseigne.
