@@ -33,7 +33,7 @@ Ne jamais mentionner l'employeur salarié de Romain, ni son nom, ni son sigle, n
 - Aucun contenu partisan, aucune mention d'appartenance ou d'engagement politique passé ou présent.
 - Le mandat local à Lyon peut apparaître comme expérience factuelle des collectivités, sans étiquette et en une courte mention (décision de Romain, décembre 2026).
 - Ne pas remonter d'interviews ou contenus relevant de la vie politique interne dans /publications ou /presse.
-- **Publications classées par nature** (décision de Romain, décembre 2026, qui remplace la liste unique d'août 2026) : revues à comité de lecture, colloques et communications, notes de think tank, presse nationale et internationale, presse spécialisée, chroniques Lyon Mag. Le champ `nature` des fiches porte ce classement. Les textes d'avant 2020 se lisent dans des archives repliées, sans référence à une période politique.
+- **Publications classées par nature** (décision de Romain, décembre 2026, qui remplace la liste unique d'août 2026) : revues à comité de lecture, colloques et communications, notes de think tank, presse nationale et internationale, presse spécialisée, chroniques Lyon Mag. Le champ `nature` des fiches porte ce classement. Telos est une revue en ligne de vulgarisation : presse spécialisée. Les textes d'avant 2020 se lisent dans des archives repliées, sans référence à une période politique.
 
 ## Règle n°5 — Études de cas
 

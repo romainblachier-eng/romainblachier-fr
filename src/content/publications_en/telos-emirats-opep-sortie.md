@@ -3,7 +3,7 @@ media: "Telos"
 mediaSlug: telos
 lienCanonique: "https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html"
 kind: tribune
-nature: think-tank
+nature: presse-specialisee
 title: "Energy: the UAE's exit from OPEC is not what people think (Telos)"
 description: "Article in Telos, 12 May 2026: the UAE's exit from OPEC is not a snap decision driven by the war but the outcome of a long-standing oil-rent strategy."
 pubDate: 2026-05-12T05:31:15.000Z
