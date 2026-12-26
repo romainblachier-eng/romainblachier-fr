@@ -3,7 +3,8 @@ media: "Les Echos"
 mediaSlug: les-echos
 lienCanonique: "https://www.lesechos.fr/idees-debats/cercle/affaire-mbappe-les-ligues-et-les-clubs-devraient-appliquer-aux-recettes-chinoises-une-decote-pour-risque-politique-comme-le-fait-un-investisseur-dans-un-pays-instable-2260741"
 kind: tribune
-title: "姆巴佩事件：〈聯賽與球會應對中國收入計入政治風險折價，一如投資人面對不穩定國家〉 — Les Echos"
+nature: presse
+title: "姆巴佩事件：〈聯賽與球會應對中國收入計入政治風險折價，一如投資人面對不穩定國家〉（Les Echos）"
 description: "2026 年 11 月 3 日刊於法國《回聲報》（Les Echos）「Le Cercle」評論版：姆巴佩事件顯示，足球的中國收入取決於北京，這項風險應在合約中定價。"
 pubDate: 2026-11-03T11:45:00.000Z
 updatedDate: 2026-11-03T13:11:00.000Z

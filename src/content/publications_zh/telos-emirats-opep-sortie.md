@@ -3,7 +3,8 @@ media: "Telos"
 mediaSlug: telos
 lienCanonique: "https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html"
 kind: tribune
-title: "能源：阿聯退出 OPEC，並不是外界以為的那樣 — Telos"
+nature: presse-specialisee
+title: "能源：阿聯退出 OPEC，並不是外界以為的那樣（Telos）"
 description: "2026 年 5 月 12 日刊於《Telos》的文章：阿聯退出 OPEC 並非因戰爭而起的一時衝動，而是長期石油租金策略的結果。"
 pubDate: 2026-05-12T05:31:15.000Z
 heroImage: '../../assets/telos-eu-logo-hero.jpg'

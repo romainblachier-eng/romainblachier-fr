@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/09/18/2003864452"
 kind: tribune
-title: "Realizing Taiwan's AI ambitions — Taipei Times"
+nature: presse
+title: "Realizing Taiwan's AI ambitions (Taipei Times)"
 description: >-
   Op-ed in the Taipei Times, 18 September 2026, after a Taiwan-France economic
   conference in Paris: Taiwan's AI future will be decided on its power grid.

@@ -3,8 +3,9 @@ media: "Cameroun Actuel"
 mediaSlug: cameroun-actuel
 lienCanonique: "https://camerounactuel.com/electricite-au-cameroun-trois-chantiers-pour-transformer-la-nationalisation-en-reussite-durable-tribune/"
 kind: tribune
-title: "我在《Cameroun Actuel》的專欄：喀麥隆電力——讓國有化真正成功的三大工程"
-description: "刊於《Cameroun Actuel》，本文分析喀麥隆電力部門重新國有化——ENEO 更名為 SOCADEL——成功與否的關鍵條件，並指出讓這場轉型長久見效的三項優先工程。"
+nature: presse
+title: "我在《Cameroun Actuel》的專欄：喀麥隆電力，讓國有化真正成功的三大工程"
+description: "刊於《Cameroun Actuel》，本文分析喀麥隆電力部門重新國有化（ENEO 更名為 SOCADEL）成功與否的關鍵條件，並指出讓這場轉型長久見效的三項優先工程。"
 pubDate: 2026-07-18T13:10:00.000Z
 ---
 

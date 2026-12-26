@@ -3,6 +3,7 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/08/04/2003861891"
 kind: tribune
+nature: presse
 title: "Taiwan's nuclear restart: what the domestic debate does not decide"
 description: "Feature in the Taipei Times, 4 August 2026: Taiwan is debating a nuclear return, but its fuel depends on agreements and suppliers beyond its control."
 pubDate: 2026-08-04T09:00:00.000Z

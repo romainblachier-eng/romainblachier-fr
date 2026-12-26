@@ -3,7 +3,8 @@ media: "Telos"
 mediaSlug: telos
 lienCanonique: "https://www.telos-eu.com/fr/economie/energie-la-sortie-des-emirats-arabes-unis-de-lopep-nest-pas-celle-quon-croit.html"
 kind: tribune
-title: "Énergie: la sortie des Émirats Arabes Unis de l'OPEP n'est pas celle qu'on croit — Telos"
+nature: presse-specialisee
+title: "Énergie: la sortie des Émirats Arabes Unis de l'OPEP n'est pas celle qu'on croit (Telos)"
 description: "Article dans Telos, 12 mai 2026 : la sortie des Émirats de l'OPEP n'est pas un coup de tête lié à la guerre, mais l'aboutissement d'une stratégie de rente."
 pubDate: 2026-05-12T05:31:15.000Z
 heroImage: '../../assets/telos-eu-logo-hero.jpg'

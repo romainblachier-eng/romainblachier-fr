@@ -3,7 +3,8 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/154070/le-jour-ou-notre-region-est-devenue-la-medaille-d-or-electrique-de-l-europe"
 kind: tribune
-title: "Le jour où notre région est devenue la médaille d'or électrique de l'Europe — Lyon Mag"
+nature: lyon-mag
+title: "Le jour où notre région est devenue la médaille d'or électrique de l'Europe (Lyon Mag)"
 description: >-
   Contribution parue dans Lyon Mag le 21 septembre 2026 : Auvergne-Rhône-Alpes
   est la première région productrice d'électricité d'Europe, sans l'avoir

@@ -3,7 +3,8 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/153957/data-centers-dans-la-metropole-de-lyon-les-enjeux-derriere-le-nuage"
 kind: tribune
-title: "Data centres in the Lyon Metropolis: what lies behind the cloud — Lyon Mag"
+nature: lyon-mag
+title: "Data centres in the Lyon Metropolis: what lies behind the cloud (Lyon Mag)"
 description: >-
   Contribution in Lyon Mag, 13 September 2026: what the data-centre projects in
   Dardilly and Vénissieux bring to the area, and how to move from announcements
@@ -20,7 +21,7 @@ In Dardilly, Phoenix Group and DC Max plan an **18 MW** centre; in Vénissieux, 
 
 ## The argument
 
-- **From announced megawatts to actual use.** 18 MW is the equivalent of 9,000 two-kilowatt heaters switched on at once. But what exactly is being measured — the servers alone, or the whole building including cooling? According to industry sources, recently connected centres use on average only **20%** of the capacity they requested, and RTE notes that a single project can file multiple connection studies without ever materialising, which complicates grid planning.
+- **From announced megawatts to actual use.** 18 MW is the equivalent of 9,000 two-kilowatt heaters switched on at once. But what exactly is being measured: the servers alone, or the whole building including cooling? According to industry sources, recently connected centres use on average only **20%** of the capacity they requested, and RTE notes that a single project can file multiple connection studies without ever materialising, which complicates grid planning.
 - **Benefits worth scrutinising.** The mayor of Dardilly announces ten on-site jobs; UltraEdge cites around a hundred direct or subcontracted jobs in France and a supervision centre based in Lyon. The question is what these facilities actually bring in return for the resources they use.
 - **A grid that needs preparing.** RTE is keeping its plan to transform the Lyon grid through 2035, with each connection on its own timetable. As Éric Sellin (INSA Lyon) points out, even 10 MW may require reinforcement depending on how the local network is organised.
 - **Planning where they go.** The Metropolis is preparing a dedicated data-centre plan. Not all sites are equal in terms of grid, land, recoverable heat and proximity to users: the capacity map published by Enedis could be cross-referenced with customer needs and outlets for heat.

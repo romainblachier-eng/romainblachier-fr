@@ -3,7 +3,8 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/155087/beaujolais-nouveau-entre-rechauffement-climatique-prix-du-gaz-et-changements-d-habitudes"
 kind: tribune
-title: "Beaujolais nouveau: between global warming, gas prices and changing habits — Lyon Mag"
+nature: lyon-mag
+title: "Beaujolais nouveau: between global warming, gas prices and changing habits (Lyon Mag)"
 description: >-
   Contribution in Lyon Mag, 22 November 2026: an earlier harvest, falling wine
   consumption and dearer gas are all weighing on Beaujolais nouveau.

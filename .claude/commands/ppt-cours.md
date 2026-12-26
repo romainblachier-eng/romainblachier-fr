@@ -10,7 +10,7 @@ Romain Blachier enseigne à Sciences Po Paris, EM Lyon, IEP Lyon, ILERI et HEIP 
 - **Systèmes politiques comparés** : régimes politiques, gouvernance locale, religion & géopolitique
 - **Communication stratégique** : affaires publiques, communication de crise, communication numérique, relations institutionnelles
 
-Il a 18 ans d'expérience dans le secteur de l'énergie (CNR, 3e producteur français d'électricité) et 12 ans d'élu à la Métropole de Lyon. Président de l'Association France-Formosa. Langues : français, anglais, mandarin.
+Il travaille dans le secteur de l'électricité renouvelable depuis 2008 et a été élu local à Lyon. Président de l'Association France-Formosa. Langues : français, anglais, mandarin.
 
 ## Argument reçu
 

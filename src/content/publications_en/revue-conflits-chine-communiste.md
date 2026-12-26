@@ -3,6 +3,7 @@ media: "Revue Conflits"
 mediaSlug: revue-conflits
 lienCanonique: "https://www.revueconflits.com/la-chine-est-elle-communiste-autopsie-dun-marxisme-sans-proletariat/"
 kind: tribune
+nature: presse-specialisee
 title: "My article in Revue Conflits: Is China communist?"
 description: "Article in Revue Conflits no. 64: the Chinese Communist Party owes more to Lenin than to Marx, and Xi's party recalls Taiwan's Kuomintang."
 pubDate: 2026-07-04T10:00:00.000Z

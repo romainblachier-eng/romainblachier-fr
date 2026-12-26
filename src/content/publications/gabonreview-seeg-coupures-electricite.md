@@ -3,7 +3,8 @@ media: "Gabonreview"
 mediaSlug: gabonreview
 lienCanonique: "https://www.gabonreview.com/tribune-supprimer-la-seeg-ne-suffira-pas-deux-mesures-a-prendre-pour-reduire-les-coupures/"
 kind: tribune
-title: "Supprimer la SEEG ne suffira pas : deux mesures à prendre pour réduire les coupures — Gabonreview"
+nature: presse
+title: "Supprimer la SEEG ne suffira pas : deux mesures à prendre pour réduire les coupures (Gabonreview)"
 description: "Tribune dans Gabonreview, 6 décembre 2026 : pour réduire les délestages au Gabon, la loi qui scinde la SEEG doit plafonner les coupures et armer le régulateur."
 pubDate: 2026-12-06T15:08:06.000Z
 heroImage: '../../assets/gabonreview-logo.png'

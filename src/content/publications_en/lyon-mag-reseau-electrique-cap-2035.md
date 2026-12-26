@@ -3,7 +3,8 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/155197/la-metropole-doit-faire-attention-a-son-reseau-electrique"
 kind: tribune
-title: "Lyon Metropolis must watch its electricity grid — Lyon Mag"
+nature: lyon-mag
+title: "Lyon Metropolis must watch its electricity grid (Lyon Mag)"
 description: >-
   Contribution in Lyon Mag, 30 November 2026: the Lyon Metropolis's CAP 2035
   plan promises electrified factories without saying how they will be connected.

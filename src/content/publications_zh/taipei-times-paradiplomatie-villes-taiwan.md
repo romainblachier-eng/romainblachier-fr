@@ -3,6 +3,7 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/05/20/2003857627"
 kind: tribune
+nature: presse
 title: "我在《台北時報》的評論：城市的準外交，台灣的 C 計畫"
 description: "刊於《台北時報》的評論，探討歐洲與台灣城市之間的夥伴關係，如何在台灣面臨孤立時成為外交槓桿。"
 pubDate: 2026-05-20T12:00:00.000Z
@@ -11,7 +12,7 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 《台北時報》（Taipei Times）是台灣主要的英文日報，創立於 1999 年。作為島上國際社群的重要參考媒體，它刊登來自世界各地的專家、研究者與政治人物針對台灣與區域議題的社論與評論。
 
-我在該報發表了一篇新評論，探討**準外交**（paradiplomacy）——在城市層級建立的國際關係——作為台灣的戰略槓桿。
+我在該報發表了一篇新評論，探討**準外交**（paradiplomacy），即在城市層級建立的國際關係，作為台灣的戰略槓桿。
 
 ## 主題：城市作為外交的 C 計畫
 

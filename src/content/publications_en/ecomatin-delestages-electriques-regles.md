@@ -3,6 +3,7 @@ media: "EcoMatin"
 mediaSlug: ecomatin
 lienCanonique: "https://ecomatin.net/opinions/les-delestages-electriques-vont-durer-il-leur-faut-des-regles"
 kind: tribune
+nature: presse-specialisee
 title: "Load-shedding will last, so it needs rules (Cameroon)"
 description: >-
   Op-ed in EcoMatin, 14 December 2026: power cuts will last until at least

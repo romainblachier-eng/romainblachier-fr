@@ -3,7 +3,8 @@ media: "CommonWealth Magazine"
 mediaSlug: commonwealth
 lienCanonique: "https://english.cw.com.tw/article/article.action?id=4772"
 kind: tribune
-title: "Why Electricity Prices That Are Too Low Could Hurt Taiwan — CommonWealth Magazine"
+nature: presse
+title: "Why Electricity Prices That Are Too Low Could Hurt Taiwan (CommonWealth Magazine)"
 description: >-
   Op-ed in CommonWealth Magazine, 15 May 2026: by selling electricity below
   cost, Taiwan deepens Taipower's losses and slows its own energy transition.

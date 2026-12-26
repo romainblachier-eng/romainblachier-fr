@@ -1,6 +1,5 @@
 ---
 import Page from '../../layouts/Page.astro';
-import TrainingLogosBand from '../../components/TrainingLogosBand.astro';
 import { teachingInstitutions, upcomingInstitutions, institutionLabel } from '../../data/profile';
 
 const taught = teachingInstitutions.map((i) => institutionLabel(i, 'en'));
@@ -18,9 +17,9 @@ const upcoming = upcomingInstitutions.map((i) => institutionLabel(i, 'en')).join
 	<div class="page-body ip-split">
 <section class="ip-sec ip-sec--intro">
 <div class="ip-sec-body">
-<p>I have been teaching since 2010 and I design training for audiences that start from very different places: business school students, senior executives, elected officials, public servants. The content changes every time. The method does not: start from their files, show how an energy policy actually gets decided, and leave them something they can use the next day.</p>
+<p>I have been teaching since 2010 and I design training for audiences that start from very different places: business school students, senior executives, elected officials, public servants. The content changes every time. The method stays the same: start from their files, show how an energy policy actually gets decided, and leave them something they can use the next day.</p>
 
-<p>Training outside the academic setting is carried by <strong>Lapin Bleu SASU</strong> (Lyon), a registered training provider (NDA 84692485869).</p>
+<p>Training outside the academic setting is carried by my own firm, a training provider registered under number 84692485869. This registration does not constitute accreditation by the French State.</p>
 </div>
 </section>
 
@@ -38,7 +37,7 @@ const upcoming = upcomingInstitutions.map((i) => institutionLabel(i, 'en')).join
 
 <div class="hp-feature ip-card">
 	<h3>Bespoke training</h3>
-	<p>Modules built on a prior diagnosis: executive seminars, team training, thematic workshops. The content starts from the organization's own files, not from a catalogue.</p>
+	<p>Modules built on a prior diagnosis: executive seminars, team training, thematic workshops. The content starts from the organization's own files.</p>
 	<div class="ip-card-foot">
 		<span class="hp-feature-kind">For:</span> public and private organizations, continuing-education providers.
 	</div>
@@ -46,7 +45,7 @@ const upcoming = upcomingInstitutions.map((i) => institutionLabel(i, 'en')).join
 
 <div class="hp-feature ip-card">
 	<h3>Training for elected officials</h3>
-	<p>Energy, crisis communications, institutional relations and public affairs, drawing on twelve years of executive office in the City and then the Metropolitan area of Lyon.</p>
+	<p>Energy, crisis communications, institutional relations and public affairs, taught by a former local elected official.</p>
 	<div class="ip-card-foot">
 		<span class="hp-feature-kind">For:</span> local elected officials and their teams, and the bodies that train them.
 	</div>
@@ -82,7 +81,6 @@ const upcoming = upcomingInstitutions.map((i) => institutionLabel(i, 'en')).join
 	{taught.map((name) => <li class="hp-tag">{name}</li>)}
 </ul>
 <p class="ip-note">Institutions where I have taught since 2010, at different times and for varying durations. Scheduled for 2026-2027: {upcoming}. In addition, an annual guest lecture series in Spanish at the Universidad de Granada.</p>
-<TrainingLogosBand heading="Organizations I train for" />
 </div>
 </section>
 
@@ -92,7 +90,6 @@ const upcoming = upcomingInstitutions.map((i) => institutionLabel(i, 'en')).join
 <ul>
 <li>Teaching languages: French, English, Spanish.</li>
 <li>Based in Lyon, working in France and internationally.</li>
-<li>Training carried by Lapin Bleu, a registered training provider.</li>
 </ul>
 
 <p class="ip-note">Need a study or a diagnosis rather than training? See <a href="/en/consulting">consulting assignments</a>.</p>

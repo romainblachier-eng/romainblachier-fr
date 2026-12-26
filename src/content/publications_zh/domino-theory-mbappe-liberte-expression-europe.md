@@ -3,7 +3,8 @@ media: "Domino Theory"
 mediaSlug: domino-theory
 lienCanonique: "https://dominotheory.com/mbappe-affair-augurs-poorly-for-free-speech-in-europe/"
 kind: tribune
-title: "姆巴佩事件：歐洲言論自由的不祥之兆 — Domino Theory"
+nature: presse
+title: "姆巴佩事件：歐洲言論自由的不祥之兆（Domino Theory）"
 description: "2026 年 11 月 10 日刊於《Domino Theory》的評論：姆巴佩事件之後，歐洲足協與歐盟應回應北京的施壓，而不是保持沉默。"
 pubDate: 2026-11-10T11:56:00.000Z
 heroImage: '../../assets/domino-theory-logo.svg'

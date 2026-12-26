@@ -3,7 +3,8 @@ media: "CEIAS"
 mediaSlug: ceias
 lienCanonique: "https://ceias.eu/europes-chip-de-risking-has-no-energy-chapter/"
 kind: tribune
-title: "“Europe's chip de-risking has no energy chapter” (Taiwan) — CEIAS"
+nature: think-tank
+title: "“Europe's chip de-risking has no energy chapter” (Taiwan), CEIAS"
 description: >-
   Analysis in CEIAS Insights, 24 August 2026: Europe tracks its reliance on
   Taiwanese chips but not the electricity needed to make them.

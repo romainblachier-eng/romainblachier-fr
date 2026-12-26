@@ -3,7 +3,8 @@ media: "New Bloom Magazine"
 mediaSlug: new-bloom
 lienCanonique: "https://nomanisanis.land/no-name-no-call/"
 kind: tribune
-title: "Ni appel, ni nom : comment est choisi le premier ou la première artiste de Taïwan à la Nuit Blanche de Paris — No Man Is An Island (New Bloom)"
+nature: presse
+title: "Ni appel, ni nom : comment est choisi le premier ou la première artiste de Taïwan à la Nuit Blanche de Paris (No Man Is An Island, New Bloom)"
 description: "Article du 17 décembre 2026 dans No Man Is An Island, le site culturel de New Bloom : comment Taipei et Paris choisissent l'artiste de la Nuit Blanche 2027."
 pubDate: 2026-12-17T06:50:00.000Z
 heroImage: '../../assets/new-bloom-logo-hero.png'

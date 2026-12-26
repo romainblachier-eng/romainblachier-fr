@@ -3,6 +3,7 @@ media: "Revue Conflits"
 mediaSlug: revue-conflits
 lienCanonique: "https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/"
 kind: tribune
+nature: presse-specialisee
 title: "Mon article dans Revue Conflits : « Élections locales à Taïwan : les enjeux pour la Chine »"
 description: "Revue Conflits, 1er décembre 2026 : ce que la défaite du Kuomintang aux élections locales taïwanaises du 28 novembre dit de la stratégie de Pékin."
 pubDate: 2026-12-01T07:50:00.000Z

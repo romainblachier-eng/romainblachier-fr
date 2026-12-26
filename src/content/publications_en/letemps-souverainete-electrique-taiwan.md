@@ -3,6 +3,7 @@ media: "Le Temps"
 mediaSlug: le-temps
 lienCanonique: "https://www.letemps.ch/opinions/taiwan-ou-le-retour-de-la-souverainete-electrique"
 kind: tribune
+nature: presse
 title: "My op-ed in Le Temps: Taiwan, or the return of electric sovereignty"
 description: "Op-ed in Le Temps, 28 July 2026: Taiwan makes the most advanced chips, yet imports its energy and has no power link with the outside world."
 pubDate: 2026-07-28T17:25:00.000Z

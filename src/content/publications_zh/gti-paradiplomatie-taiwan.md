@@ -3,6 +3,7 @@ media: "Global Taiwan Institute"
 mediaSlug: global-taiwan-institute
 lienCanonique: "https://globaltaiwan.org/2026/06/taiwans-paradiplomacy/"
 kind: tribune
+nature: think-tank
 title: "我在全球台灣研究中心的文章：台灣的準外交，展演主權"
 description: "刊於《全球台灣簡報》的文章，探討台灣的準外交：TECRO網絡、非政府組織外交、分散式合作，以及在外交孤立下的主權展演。"
 pubDate: 2026-06-10T12:00:00.000Z
@@ -11,7 +12,7 @@ heroImage: '../../assets/global-taiwan-institute-logo.png'
 
 **全球台灣研究中心**（Global Taiwan Institute, GTI）是一所位於華盛頓特區的智庫，成立於 2016 年。專注於台灣相關的政策研究，出版雙週刊《全球台灣簡報》（Global Taiwan Brief），匯集國際專家對台灣在印太區域的戰略、外交及安全挑戰的分析。GTI 是美國專門聚焦台灣議題的主要研究機構之一。
 
-我在該刊發表了一篇關於**台灣準外交**的文章——探討台灣如何在僅獲 12 個國家正式外交承認的情況下，行使事實上的主權。
+我在該刊發表了一篇關於**台灣準外交**的文章，探討台灣如何在僅獲 12 個國家正式外交承認的情況下，行使事實上的主權。
 
 ## 台灣的外交悖論
 
@@ -25,7 +26,7 @@ heroImage: '../../assets/global-taiwan-institute-logo.png'
 
 - **非政府組織外交**：台灣民主基金會與國際合作發展基金會透過形式上獨立的組織，實現國際參與。
 
-- **分散式合作**：城市、大學與體育俱樂部建立直接夥伴關係。2020 年的布拉格—台北結盟展示了次國家行為者如何在國家政府猶豫之處積極參與。
+- **分散式合作**：城市、大學與體育俱樂部建立直接夥伴關係。2020 年布拉格與台北的結盟展示了次國家行為者如何在國家政府猶豫之處積極參與。
 
 ## 展演的主權
 

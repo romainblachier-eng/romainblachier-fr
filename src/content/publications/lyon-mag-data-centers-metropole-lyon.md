@@ -3,7 +3,8 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/153957/data-centers-dans-la-metropole-de-lyon-les-enjeux-derriere-le-nuage"
 kind: tribune
-title: "Data centers dans la métropole de Lyon : les enjeux derrière le nuage — Lyon Mag"
+nature: lyon-mag
+title: "Data centers dans la métropole de Lyon : les enjeux derrière le nuage (Lyon Mag)"
 description: >-
   Contribution parue dans Lyon Mag le 13 septembre 2026 : ce que les projets de
   data centers de Dardilly et Vénissieux apportent au territoire, et comment

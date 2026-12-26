@@ -3,7 +3,8 @@ media: "獨立評論@天下 Opinion@CommonWealth"
 mediaSlug: cw-opinion
 lienCanonique: "https://opinion.cw.com.tw/blog/profile/52/article/17788"
 kind: tribune
-title: "【投書】讓送水的管線也發電！— “Let the water pipes generate power too” (獨立評論@天下 Opinion@CommonWealth, Taiwan)"
+nature: presse
+title: "【投書】讓送水的管線也發電！ “Let the water pipes generate power too” (Taiwan), 獨立評論@天下 Opinion@CommonWealth"
 description: >-
   Op-ed in 獨立評論@天下: Taiwan's existing water mains and irrigation channels can
   generate power, provided each site proves it first.

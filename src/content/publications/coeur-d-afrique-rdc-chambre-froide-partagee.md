@@ -3,7 +3,8 @@ media: "Cœur d'Afrique"
 mediaSlug: coeur-d-afrique
 lienCanonique: "https://coeurdafrique.net/article/une-chambre-froide-peut-changer-l-economie-d-un-territoire"
 kind: tribune
-title: "Une chambre froide peut changer l'économie d'un territoire (RDC) — Cœur d'Afrique"
+nature: presse
+title: "Une chambre froide peut changer l'économie d'un territoire (RDC), Cœur d'Afrique"
 description: "Tribune parue dans Cœur d'Afrique le 19 octobre 2026 : à Kinshasa, une chambre froide solaire partagée éviterait aux vendeuses et aux vendeurs de brader ou jeter leurs produits frais les jours de coupure."
 pubDate: 2026-10-19T07:08:52.000Z
 heroImage: '../../assets/coeur-d-afrique-logo.png'

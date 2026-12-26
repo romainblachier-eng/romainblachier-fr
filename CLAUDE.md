@@ -4,7 +4,7 @@ Instructions permanentes pour toute intervention sur ce site (contenu, code, mé
 
 ## Contexte du site
 
-Site professionnel de Romain Blachier, repositionné énergie–géopolitique (énergie, Taiwan/Indo-Pacifique, Afrique). Objectif : générer des demandes entrantes — enseignement, interventions médias, conférences, conseil et formation via Lapin Bleu. Ce n'est ni un CV (il existe ailleurs), ni un site politique.
+Site de Romain Blachier : énergie et géopolitique, recherche et enseignement (Taïwan et Indo-Pacifique, Afrique centrale, Europe). Depuis la refonte de décembre 2026, il doit se lire comme le site d'un expert qui publie. La recherche, les publications et l'enseignement passent en premier. Le conseil et la formation viennent ensuite : notes pour des institutions, gestion des risques, diagnostic de secteur, ingénierie de formation. Le mandat local et les années dans l'électricité se limitent à une courte mention. Ce n'est ni un CV (il existe ailleurs), ni un site politique.
 
 Stack : Astro v5.x + TinaCMS, site statique trilingue FR (défaut) / EN (`/en/`) / ZH (`/zh/`), hébergé sur Netlify (déploiement automatique à chaque push sur `main`). La version FR est la source de vérité éditoriale : EN et ZH sont des traductions fidèles de FR, jamais des versions divergentes.
 
@@ -26,14 +26,14 @@ Levée par Romain le 2026-11-02 : clients, commanditaires, organisateurs d'évé
 
 ## Règle n°3 — Employeur salarié
 
-Ne jamais mentionner l'employeur salarié de Romain, ni son nom, ni son sigle, ni une périphrase identifiante (y compris tout descripteur du type « troisième producteur français d'électricité »). Formulations génériques : « secteur de l'électricité renouvelable », « secteur de l'énergie ». Toute l'activité de conseil et de formation présentée sur le site est portée par Lapin Bleu, exclusivement. Cette règle s'applique aussi à ce fichier et à tout le dépôt (public).
+Ne jamais mentionner l'employeur salarié de Romain, ni son nom, ni son sigle, ni une périphrase identifiante (y compris tout descripteur du type « troisième producteur français d'électricité »). Formulations génériques : « secteur de l'électricité renouvelable », « secteur de l'énergie ». Toute l'activité de conseil et de formation présentée sur le site est menée à titre indépendant, par sa propre société, exclusivement. Cette règle s'applique aussi à ce fichier et à tout le dépôt (public).
 
 ## Règle n°4 — Pas de politique
 
 - Aucun contenu partisan, aucune mention d'appartenance ou d'engagement politique passé ou présent.
-- Les mandats locaux (12 ans d'élu à Lyon) peuvent apparaître comme crédential factuel d'expérience des collectivités, sans étiquette.
+- Le mandat local à Lyon peut apparaître comme expérience factuelle des collectivités, sans étiquette et en une courte mention (décision de Romain, décembre 2026).
 - Ne pas remonter d'interviews ou contenus relevant de la vie politique interne dans /publications ou /presse.
-- **Pas de repli/étiquetage par période** (décision Romain, 2026-08-09) : `/publications` affichait auparavant les textes 2012-2017 dans un `<details>` replié « période d'engagement politique ». Supprimé à sa demande — toutes les publications approuvées se lisent dans une seule liste chronologique, sans distinction visuelle par date. Cette règle ne change rien au filtre amont (rien de partisan n'est publié) : elle porte uniquement sur l'affichage de ce qui est déjà en ligne.
+- **Publications classées par nature** (décision de Romain, décembre 2026, qui remplace la liste unique d'août 2026) : revues à comité de lecture, colloques et communications, notes de think tank, presse nationale et internationale, presse spécialisée, chroniques Lyon Mag. Le champ `nature` des fiches porte ce classement. Telos est une revue en ligne de vulgarisation : presse spécialisée. Les textes d'avant 2020 se lisent dans des archives repliées, sans référence à une période politique.
 
 ## Règle n°5 — Études de cas
 
@@ -55,10 +55,10 @@ Cas en attente de compléments (autre boîte mail à connecter) : PCAET 120 000 
 
 ### Identité et positionnement
 
-- Romain Blachier. Expert senior — politiques énergétiques, gouvernance publique et coopération internationale.
+- Romain Blachier. Énergie et géopolitique, recherche et enseignement.
 - Fil rouge intellectuel : l'écart entre l'autorité formellement attribuée et la capacité réelle d'agir dans la gouvernance de l'électricité.
 - ORCID : 0009-0008-3178-1600. LinkedIn : linkedin.com/in/romainblachier. Cairn : publications-de-romain-blachier.
-- Basé à Lyon, France. Mobilité internationale immédiate.
+- Basé à Lyon, France.
 
 ### Chiffres clés (à utiliser tels quels, ne pas arrondir autrement)
 
@@ -83,7 +83,7 @@ Notes :
 
 ### Positions institutionnelles
 
-- Chef de projet Innovation dans le secteur de l'électricité renouvelable (depuis 2017, dans l'entreprise depuis 2008 — voir règle n°3, ne jamais nommer).
+- Électricité renouvelable depuis 2008 (voir règle n°3) : une courte mention, sans intitulé de poste.
 - Expert associé, Fondation Jean-Jaurès.
 - Membre du collège société civile, Plateforme RSE (France Stratégie, services du Premier ministre).
 - Correspondant Afrique centrale d'African Energy (publication britannique, africa-energy.com). Articles signés dans le n° 550 (1er et 4 novembre 2026, Cameroun et Congo). Page de correspondant : https://www.africa-energy.com/about-african-energy/staff-romain-blachier (liée depuis l'accueil, À propos et les fiches d'articles). Ne pas ajouter de date de début.
@@ -91,9 +91,13 @@ Notes :
 - Doctorat : **pas encore admis** (Université Lyon 2). Ne jamais écrire « thèse en préparation », « doctorant » ni « recherche doctorale », ne pas nommer de codirection. Citer à la place les travaux vérifiables : La Revue de l'Énergie (2026), article accepté par Flux (Kinmen), communication au 10e AIEE Energy Symposium (Turin, 25-26 novembre 2026).
 - Communications retenues pour 2027 : 151e Congrès national des sociétés historiques et scientifiques (CTHS), Maison des Sciences sociales et des Humanités, Lyon, 12-14 mai 2027, « De la paix commerciale à la paix armée : le "bouclier de silicium" à l'épreuve de la vulnérabilité électrique taïwanaise, 2000-2026 » (acceptée par le comité scientifique le 1er décembre 2026) ; World Sustainable Energy Days 2027 (OÖ Energiesparverband), Wels (Autriche), 2-5 mars 2027, poster « Who Gets the Megawatts? Governing New Electricity Demand in Constrained Grids: Lessons from France and Taiwan » (retenu le 2 décembre 2026). Affichées sur Recherche (FR/EN), À propos (FR/EN/ZH) et dans le bloc « À venir » de l'accueil.
 
-### Conseil — Lapin Bleu
+### Conseil et formation
 
-- Lapin Bleu SASU (Lyon) : structure indépendante de conseil et de formation, organisme de formation déclaré NDA 84692485869. Facturation France et international.
+- Société : Lapin Bleu SASU (Lyon), conseil et formation, facturation France et international. Son nom n'apparaît plus sur le site (Romain, 26/12/2026) : écrire « ma structure ».
+- Activités à faire apparaître (Romain, 26/12/2026) : notes pour des institutions et gestion des risques.
+- Seule adresse mail publiée : romain.blachier@gmail.com (Romain, 26/12/2026).
+- Numéro de déclaration d'activité : une seule forme admise (article L6352-12 du Code du travail), « organisme de formation enregistré sous le numéro 84692485869. Cet enregistrement ne vaut pas agrément de l'État. » Les mots « déclaré », « agréé » et l'abréviation du numéro sont exclus.
+- Aucun organisme de formation tiers n'est nommé sur le site (Romain, décembre 2026).
 - Expert référencé auprès de la Banque africaine de développement (BAD) depuis 2025.
 - Consultant inscrit au registre des consultants (CMS) de la Banque asiatique de développement (BAsD) depuis le 4 octobre 2026. Formulation sur le site : « consultant référencé / inscrit au registre », pas « expert énergie » (la spécialité n'est pas précisée par la BAsD).
 - Inscrit sur la liste d'experts de l'Agence européenne pour l'environnement (AEE, appel EEA/CEI/2024/5) depuis le 21 octobre 2026, après évaluation du dossier. L'AEE précise que l'inscription ne vaut ni contrat, ni qualité de représentant.
@@ -103,7 +107,9 @@ Notes :
 
 ## Conventions éditoriales
 
-- **Voix FR homepage** : conserver la structure « J'enseigne / J'écris / J'expertise / Je réfléchis ». C'est la signature du site, ne pas la remplacer par des catégories génériques.
+- **Accueil** : huit blocs, dans cet ordre (refonte de décembre 2026) : présentation, Quatre constats, bandeau presse, Publications récentes, podcast, Affiliations, Enseignement et missions, Contact.
+- **Écriture** : aucun tiret cadratin ; aucun titre ni phrase qui commence par « Ce que » ou « Ce qui » ; aucune opposition du type « ceci, pas cela » ; phrases simples, faits concrets, noms propres ; féminin et masculin (« élues et élus »).
+- **Chinois** : caractères traditionnels et usage de Taïwan, jamais de caractères simplifiés.
 - Ton : sobre, factuel, première personne. Pas d'emphase marketing (« leader », « reconnu », « incontournable »), pas d'emoji dans le corps des pages FR.
 - Dates et chiffres toujours vérifiables contre la fiche de faits ci-dessus.
 - Les pages Méthodologie et Corrections existent : les préserver, ne jamais les supprimer.

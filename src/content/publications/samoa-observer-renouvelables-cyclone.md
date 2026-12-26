@@ -3,7 +3,8 @@ media: "Samoa Observer"
 mediaSlug: samoa-observer
 lienCanonique: "https://www.samoaobserver.ws/category/op_ed/120503"
 kind: tribune
-title: "Pour les Samoa, les renouvelables sont le bon pari — à condition de résister aux cyclones — Samoa Observer"
+nature: presse
+title: "Pour les Samoa, les renouvelables sont le bon pari, à condition de résister aux cyclones (Samoa Observer)"
 description: "Tribune dans le Samoa Observer : pour les Samoa, le passage aux énergies renouvelables est économiquement justifié, mais sa réussite dépend de leur résilience aux cyclones, de la gouvernance et de la formation locale."
 pubDate: 2026-06-20T20:00:00.000Z
 ---
@@ -16,6 +17,6 @@ Le raisonnement économique est simple : pour les Samoa, miser sur les énergies
 
 Le débat ne devrait pas porter sur le *faut-il* passer aux renouvelables, mais sur le *comment les construire pour qu'elles durent*. Le cyclone Evan, en 2012, a détruit des installations hydroélectriques de l'île : toute infrastructure énergétique doit donc être pensée dès le départ pour résister aux événements climatiques extrêmes. La résilience aux cyclones n'est pas une option ajoutée après coup, c'est le cœur de la conception.
 
-J'insiste aussi sur le fait que la réussite ne sera pas seulement technique : elle dépendra autant de la gouvernance, de la formation des compétences locales et du consentement des communautés que des choix technologiques. C'est cette combinaison — robustesse physique et ancrage local — qui fera la différence pour un petit État insulaire.
+J'insiste aussi sur le fait que la réussite ne sera pas seulement technique : elle dépendra autant de la gouvernance, de la formation des compétences locales et du consentement des communautés que des choix technologiques. C'est cette combinaison (robustesse physique et ancrage local) qui fera la différence pour un petit État insulaire.
 
 → [Lire la tribune complète sur le Samoa Observer](https://www.samoaobserver.ws/category/op_ed/120503)

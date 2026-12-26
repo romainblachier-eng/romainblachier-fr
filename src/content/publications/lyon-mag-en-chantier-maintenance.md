@@ -3,6 +3,7 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/153382/en-chantier-nous-ralons-contre-ce-qui-empeche-la-ville-de-tomber-en-panne"
 kind: tribune
+nature: lyon-mag
 title: "En chantier : nous râlons contre ce qui empêche la ville de tomber en panne"
 description: >-
   Tribune parue dans Lyon Mag le 3 août 2026 : les travaux d'été de

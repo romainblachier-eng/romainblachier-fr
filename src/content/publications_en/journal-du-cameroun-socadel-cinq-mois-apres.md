@@ -3,7 +3,8 @@ media: "Journal du Cameroun"
 mediaSlug: journal-du-cameroun
 lienCanonique: "https://fr.journalducameroun.com/socadel-cinq-mois-apres-de-bons-chiffres-et-une-proposition-avant-la-saison-seche/"
 kind: tribune
-title: "Socadel, five months on: good figures and a proposal before the dry season (Cameroon) — Journal du Cameroun"
+nature: presse
+title: "Socadel, five months on: good figures and a proposal before the dry season (Cameroon), Journal du Cameroun"
 description: "Op-ed published by Journal du Cameroun on 12 October 2026: a first assessment of Socadel and a simple proposal before the dry season, publishing the average length of outages by region every month."
 pubDate: 2026-10-12T08:18:00.000Z
 heroImage: '../../assets/journal-du-cameroun-logo.png'

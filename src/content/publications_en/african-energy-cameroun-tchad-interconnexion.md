@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/cameroonchad-major-international-interconnector-development-eyes"
 kind: tribune
-title: "Cameroon/Chad: Major international interconnector development eyes financing milestone — African Energy"
+nature: presse-specialisee
+title: "Cameroon/Chad: Major international interconnector development eyes financing milestone (African Energy)"
 description: "Article published in African Energy (issue 551, 16 December 2026), a UK-based publication covering energy in Africa. Available to subscribers only."
 pubDate: 2026-12-16T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

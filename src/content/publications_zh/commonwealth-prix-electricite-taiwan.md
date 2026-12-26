@@ -3,7 +3,8 @@ media: "CommonWealth Magazine"
 mediaSlug: commonwealth
 lienCanonique: "https://english.cw.com.tw/article/article.action?id=4772"
 kind: tribune
-title: "為什麼過低的電價長遠來看可能傷害台灣 — 天下雜誌 CommonWealth"
+nature: presse
+title: "為什麼過低的電價長遠來看可能傷害台灣（天下雜誌 CommonWealth）"
 description: "2026 年 5 月 15 日刊於《天下雜誌》的評論：以低於成本的價格售電，讓台電虧損擴大，也拖慢台灣的能源轉型。"
 pubDate: 2026-05-15T09:00:00.000Z
 heroImage: ../../assets/energy-infrastructure.jpg

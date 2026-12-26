@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/09/19/2003864519"
 kind: tribune
-title: "稀土：台灣尋求擺脫「紅色供應鏈」— Taipei Times"
+nature: presse
+title: "稀土：台灣尋求擺脫「紅色供應鏈」（Taipei Times）"
 description: "2026 年 9 月 19 日刊於《Taipei Times》的專題報導：台灣在稀土精煉與回收方面具備可信的技術能力，但仍須串連原料、製程、客戶與商業可行性。"
 pubDate: 2026-09-19T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

@@ -4,8 +4,10 @@ import type { ImageMetadata } from 'astro';
 interface Props {
 	mediaSlug: string;
 	media: string;
+	/** Sigle à afficher faute de logo (colloques) ; à défaut, les initiales du média. */
+	acronym?: string;
 }
-const { mediaSlug, media } = Astro.props;
+const { mediaSlug, media, acronym } = Astro.props;
 
 // Eagerly resolve every asset so we can pick a logo by filename at build time.
 const files = import.meta.glob<ImageMetadata>('../assets/*', { eager: true, import: 'default' });
@@ -82,7 +84,7 @@ const wideW = pill(asset, 32);
 const pairW = [pill(asset, 24), pill(secondAsset, 24)];
 
 // Fallback monogram from the outlet name (e.g. "Asia Times" → "AT").
-const monogram = media
+const monogram = acronym ?? media
 	.replace(/[^\p{L}\s]/gu, ' ')
 	.trim()
 	.split(/\s+/)
@@ -117,6 +119,9 @@ const monogram = media
 		padding: 4px;
 	}
 	.pub-logo--mono {
+		width: auto;
+		min-width: 44px;
+		padding: 4px 10px;
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;

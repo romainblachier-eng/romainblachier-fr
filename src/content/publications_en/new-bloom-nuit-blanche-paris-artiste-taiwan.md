@@ -3,7 +3,8 @@ media: "New Bloom Magazine"
 mediaSlug: new-bloom
 lienCanonique: "https://nomanisanis.land/no-name-no-call/"
 kind: tribune
-title: "No Call, No Name: How Taiwan’s First Artist for Nuit Blanche Paris Is Being Chosen — No Man Is An Island (New Bloom)"
+nature: presse
+title: "No Call, No Name: How Taiwan’s First Artist for Nuit Blanche Paris Is Being Chosen (No Man Is An Island, New Bloom)"
 description: "Article in No Man Is An Island, New Bloom's arts and culture site, 17 December 2026: how Taipei and Paris are choosing Taiwan's artist for Nuit Blanche 2027."
 pubDate: 2026-12-17T06:50:00.000Z
 heroImage: '../../assets/new-bloom-logo-hero.png'

@@ -3,6 +3,7 @@ media: "Le Temps"
 mediaSlug: le-temps
 lienCanonique: "https://www.letemps.ch/opinions/taiwan-ou-le-retour-de-la-souverainete-electrique"
 kind: tribune
+nature: presse
 title: "Ma tribune dans Le Temps : Taïwan ou le retour de la souveraineté électrique"
 description: "Tribune dans Le Temps, 28 juillet 2026 : Taïwan fabrique les puces les plus avancées, mais importe son énergie sans aucun lien électrique avec l'extérieur."
 pubDate: 2026-07-28T17:25:00.000Z

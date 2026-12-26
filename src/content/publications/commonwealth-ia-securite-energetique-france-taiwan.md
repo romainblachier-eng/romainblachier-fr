@@ -3,7 +3,8 @@ media: "CommonWealth Magazine"
 mediaSlug: commonwealth
 lienCanonique: "https://english.cw.com.tw/article/article.action?id=5005"
 kind: tribune
-title: "Comment la France et Taïwan peuvent faire servir l'investissement dans l'IA à la sécurité énergétique — CommonWealth Magazine"
+nature: presse
+title: "Comment la France et Taïwan peuvent faire servir l'investissement dans l'IA à la sécurité énergétique (CommonWealth Magazine)"
 description: >-
   Tribune parue dans CommonWealth Magazine le 16 septembre 2026, après la 28e
   Conférence de coopération économique franco-taïwanaise à Paris : conditionner

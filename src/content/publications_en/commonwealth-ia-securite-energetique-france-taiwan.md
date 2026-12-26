@@ -3,7 +3,8 @@ media: "CommonWealth Magazine"
 mediaSlug: commonwealth
 lienCanonique: "https://english.cw.com.tw/article/article.action?id=5005"
 kind: tribune
-title: "How France and Taiwan Can Make AI Investment Strengthen Energy Security — CommonWealth Magazine"
+nature: presse
+title: "How France and Taiwan Can Make AI Investment Strengthen Energy Security (CommonWealth Magazine)"
 description: >-
   Op-ed in CommonWealth Magazine, 16 September 2026, following the 28th
   Taiwan-France Economic Cooperation Conference in Paris: tying public support

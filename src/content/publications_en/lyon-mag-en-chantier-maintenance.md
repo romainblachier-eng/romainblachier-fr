@@ -3,6 +3,7 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/153382/en-chantier-nous-ralons-contre-ce-qui-empeche-la-ville-de-tomber-en-panne"
 kind: tribune
+nature: lyon-mag
 title: "Under construction: we grumble at what keeps the city from breaking down"
 description: >-
   Op-ed in Lyon Mag, 3 August 2026: summer roadworks in the Lyon area are a

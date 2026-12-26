@@ -3,7 +3,8 @@ media: "Tribune Eco"
 mediaSlug: tribune-eco
 lienCanonique: "https://www.tribune-eco.cg/romain-blachier-publier-les-prix-du-petrole-pour-mieux-vendre-le-brut-congolais/"
 kind: tribune
-title: "Publier les prix du pétrole pour mieux vendre le brut congolais (Congo) — Tribune Eco"
+nature: presse-specialisee
+title: "Publier les prix du pétrole pour mieux vendre le brut congolais (Congo), Tribune Eco"
 description: "Tribune parue dans Tribune Eco le 17 octobre 2026 : publier chaque trimestre une page sur les ventes de brut pour réduire la décote du pétrole congolais face au Brent."
 pubDate: 2026-10-17T17:46:06.000Z
 heroImage: '../../assets/tribune-eco-logo.png'

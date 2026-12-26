@@ -3,6 +3,7 @@ media: "EcoMatin"
 mediaSlug: ecomatin
 lienCanonique: "https://ecomatin.net/opinions/le-cameroun-est-il-encore-un-pays-de-petroliers"
 kind: tribune
+nature: presse-specialisee
 title: "Is Cameroon still a country of oil professionals?"
 description: >-
   Op-ed in EcoMatin, 11 November 2026: oil counts for less and less in

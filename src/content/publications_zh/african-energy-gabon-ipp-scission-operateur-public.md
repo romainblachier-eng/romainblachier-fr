@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/gabon-first-power-nears-utility-scale-ipp-state-utility-be-split"
 kind: tribune
-title: "加彭：大型獨立電廠即將首度供電，國營電力公司將分拆 — African Energy"
+nature: presse-specialisee
+title: "加彭：大型獨立電廠即將首度供電，國營電力公司將分拆（African Energy）"
 description: "英文文章，刊於《African Energy》第 551 期（2026 年 12 月 15 日）。該刊為聚焦非洲能源的英國專業媒體，本文僅供訂戶閱讀。"
 pubDate: 2026-12-15T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

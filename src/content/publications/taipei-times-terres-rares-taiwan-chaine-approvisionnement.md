@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/09/19/2003864519"
 kind: tribune
-title: "Terres rares : Taïwan cherche une voie au-delà de la « chaîne rouge » — Taipei Times"
+nature: presse
+title: "Terres rares : Taïwan cherche une voie au-delà de la « chaîne rouge » (Taipei Times)"
 description: >-
   Enquête publiée dans le Taipei Times le 19 septembre 2026 : Taïwan dispose
   de compétences crédibles en raffinage et en recyclage des terres rares,
@@ -12,7 +13,7 @@ pubDate: 2026-09-19T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'
 ---
 
-Je signe dans le **[Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/09/19/2003864519)** une enquête intitulée « With rare earths, Taiwan looks beyond the ‘red supply chain’ » — « Terres rares : Taïwan cherche une voie au-delà de la chaîne rouge ».
+Je signe dans le **[Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/09/19/2003864519)** une enquête intitulée « With rare earths, Taiwan looks beyond the ‘red supply chain’ » (« Terres rares : Taïwan cherche une voie au-delà de la chaîne rouge »).
 
 ## Une ouverture industrielle crédible, mais encore incomplète
 

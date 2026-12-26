@@ -3,7 +3,8 @@ media: "Gabon Media Time"
 mediaSlug: gabon-media-time
 lienCanonique: "https://gabonmediatime.com/kinguele-aval-a-quelles-conditions-le-premier-barrage-prive-du-gabon-fera-ecole/"
 kind: tribune
-title: "Kinguélé Aval: the conditions under which Gabon's first private dam will set a precedent — Gabon Media Time"
+nature: presse
+title: "Kinguélé Aval: the conditions under which Gabon's first private dam will set a precedent (Gabon Media Time)"
 description: "Op-ed in Gabon Media Time, 5 December 2026: Kinguélé Aval, Gabon's first dam run by a private company, and what it takes for the model to be repeated."
 pubDate: 2026-12-05T12:37:17.000Z
 heroImage: '../../assets/gabon-media-time-logo.png'

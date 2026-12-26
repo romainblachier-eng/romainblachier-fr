@@ -3,14 +3,15 @@ media: "Cameroun Actuel"
 mediaSlug: cameroun-actuel
 lienCanonique: "https://camerounactuel.com/electricite-au-cameroun-trois-chantiers-pour-transformer-la-nationalisation-en-reussite-durable-tribune/"
 kind: tribune
+nature: presse
 title: "My op-ed in Cameroun Actuel: Electricity in Cameroon, three priorities to turn nationalisation into a lasting success"
-description: "Published in Cameroun Actuel, this op-ed analyses the conditions for a successful renationalisation of Cameroon's electricity sector — ENEO becoming SOCADEL — and identifies three priority workstreams to make it a lasting success."
+description: "Published in Cameroun Actuel, this op-ed analyses the conditions for a successful renationalisation of Cameroon's electricity sector (ENEO becoming SOCADEL) and identifies three priority workstreams to make it a lasting success."
 pubDate: 2026-07-18T13:10:00.000Z
 ---
 
 ## Cameroun Actuel
 
-**Cameroun Actuel** is a leading general-news portal covering Cameroonian and African current affairs — politics, the economy, energy and society.
+**Cameroun Actuel** is a leading general-news portal covering Cameroonian and African current affairs: politics, the economy, energy and society.
 
 ## The op-ed
 

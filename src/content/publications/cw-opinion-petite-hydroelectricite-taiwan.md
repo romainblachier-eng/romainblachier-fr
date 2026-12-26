@@ -3,7 +3,8 @@ media: "獨立評論@天下 Opinion@CommonWealth"
 mediaSlug: cw-opinion
 lienCanonique: "https://opinion.cw.com.tw/blog/profile/52/article/17788"
 kind: tribune
-title: "【投書】讓送水的管線也發電！— « Faire produire de l'électricité aux conduites d'eau » (獨立評論@天下, Taïwan)"
+nature: presse
+title: "【投書】讓送水的管線也發電！ « Faire produire de l'électricité aux conduites d'eau » (Taïwan), 獨立評論@天下"
 description: >-
   Tribune dans 獨立評論@天下 : à Taïwan, conduites d'eau et canaux d'irrigation
   existants peuvent produire de l'électricité, site par site.

@@ -1,4 +1,4 @@
-# robots.txt — romainblachier.fr
+# robots.txt de romainblachier.fr
 
 User-agent: *
 Allow: /

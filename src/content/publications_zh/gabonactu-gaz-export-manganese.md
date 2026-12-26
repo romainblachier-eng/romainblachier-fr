@@ -3,7 +3,8 @@ media: "Gabonactu"
 mediaSlug: gabonactu
 lienCanonique: "https://gabonactu.com/blog/2026/12/21/gaz-faut-il-miser-sur-lexport-ou-les-fours-de-transformation-locale-du-manganese-tribune-libre-par-romain-blachier/"
 kind: tribune
-title: "天然氣：該押注出口，還是在地錳加工熔爐？ — Gabonactu"
+nature: presse
+title: "天然氣：該押注出口，還是在地錳加工熔爐？（Gabonactu）"
 description: "2026 年 12 月 21 日刊於《Gabonactu》的投書：加彭天然氣不足，應先供應發電廠，其次是錳加工熔爐，最後才是出口。"
 pubDate: 2026-12-21T19:21:44.000Z
 heroImage: '../../assets/gabonactu-logo.png'

@@ -2,6 +2,7 @@
 media: "Les Cahiers de l'IGRAC"
 mediaSlug: cahiers-igrac
 kind: tribune
+nature: revue
 title: "My article in Les Cahiers de l'IGRAC: \"Du corridor énergétique au service urbain : gouverner la fiabilité électrique à Brazzaville\" (Republic of the Congo)"
 chapo: "Research article, peer-reviewed academic journal"
 description: "Research article published in a peer-reviewed academic journal, Les Cahiers de l'IGRAC, no. 28, December 2026, pp. 33-59: in Brazzaville, nobody is required to measure power cuts at city level, or to answer for them."

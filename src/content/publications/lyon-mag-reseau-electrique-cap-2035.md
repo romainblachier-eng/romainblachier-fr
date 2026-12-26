@@ -3,7 +3,8 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/155197/la-metropole-doit-faire-attention-a-son-reseau-electrique"
 kind: tribune
-title: "La Métropole doit faire attention à son réseau électrique — Lyon Mag"
+nature: lyon-mag
+title: "La Métropole doit faire attention à son réseau électrique (Lyon Mag)"
 description: >-
   Contribution parue dans Lyon Mag le 30 novembre 2026 : le plan CAP 2035 de
   la Métropole de Lyon promet des usines électrifiées sans parler de raccordement.

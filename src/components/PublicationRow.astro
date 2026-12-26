@@ -1,0 +1,31 @@
+---
+// Une ligne de la page Publications : fiche (lien interne) ou communication (site du colloque).
+import FormattedDate from './FormattedDate.astro';
+import PublicationLogo from './PublicationLogo.astro';
+import type { Lang } from '../lib/sections';
+
+interface Props {
+	lang: Lang;
+	mediaSlug: string;
+	media: string;
+	/** Sigle affiché faute de logo (colloques). */
+	acronym?: string;
+	/** Nom du média, précédé s'il y a lieu de « Cité dans » ou « Entretien : ». */
+	meta: string;
+	/** Date de parution, ou dates du colloque telles qu'affichées. */
+	date: Date | string;
+	href: string;
+	title: string;
+	desc: string;
+}
+const { lang, mediaSlug, media, acronym, meta, date, href, title, desc } = Astro.props;
+const external = /^https?:/.test(href) ? { target: '_blank', rel: 'noopener' } : {};
+---
+
+<li class="pubs-row" data-media={mediaSlug}>
+	<PublicationLogo mediaSlug={mediaSlug} media={media} acronym={acronym} />
+	<p class="pubs-meta">{meta}</p>
+	<p class="pubs-date">{typeof date === 'string' ? date : <FormattedDate date={date} lang={lang} />}</p>
+	<h3 class="pubs-title"><a href={href} {...external}>{title}</a></h3>
+	<p class="pubs-desc">{desc}</p>
+</li>

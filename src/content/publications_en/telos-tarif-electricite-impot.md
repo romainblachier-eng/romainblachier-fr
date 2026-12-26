@@ -3,7 +3,8 @@ media: "Telos"
 mediaSlug: telos
 lienCanonique: "https://www.telos-eu.com/fr/economie/electricite-garder-le-tarif-bas-et-le-financer-par-limpot.html"
 kind: tribune
-title: "Electricity: keep the tariff low and fund it through taxation — Telos"
+nature: presse-specialisee
+title: "Electricity: keep the tariff low and fund it through taxation (Telos)"
 description: "Article in Telos, 22 December 2026: keep French electricity tariffs low but pay for it, starting with taxpayer funding for connecting offshore wind farms."
 pubDate: 2026-12-22T10:13:16.000Z
 heroImage: '../../assets/telos-eu-logo-hero.jpg'

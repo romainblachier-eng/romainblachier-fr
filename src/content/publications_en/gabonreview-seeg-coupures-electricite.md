@@ -3,7 +3,8 @@ media: "Gabonreview"
 mediaSlug: gabonreview
 lienCanonique: "https://www.gabonreview.com/tribune-supprimer-la-seeg-ne-suffira-pas-deux-mesures-a-prendre-pour-reduire-les-coupures/"
 kind: tribune
-title: "Abolishing SEEG will not be enough: two measures to reduce power cuts — Gabonreview"
+nature: presse
+title: "Abolishing SEEG will not be enough: two measures to reduce power cuts (Gabonreview)"
 description: "Op-ed in Gabonreview, 6 December 2026: to curb Gabon's power cuts, the law splitting up SEEG must cap outage hours and give the regulator the power to fine."
 pubDate: 2026-12-06T15:08:06.000Z
 heroImage: '../../assets/gabonreview-logo.png'

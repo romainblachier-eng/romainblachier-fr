@@ -3,7 +3,8 @@ media: "Gabon Media Time"
 mediaSlug: gabon-media-time
 lienCanonique: "https://gabonmediatime.com/kinguele-aval-a-quelles-conditions-le-premier-barrage-prive-du-gabon-fera-ecole/"
 kind: tribune
-title: "Kinguélé Aval : à quelles conditions le premier barrage privé du Gabon fera école — Gabon Media Time"
+nature: presse
+title: "Kinguélé Aval : à quelles conditions le premier barrage privé du Gabon fera école (Gabon Media Time)"
 description: "Tribune dans Gabon Media Time, 5 décembre 2026 : Kinguélé Aval, premier barrage gabonais à capitaux privés, et les conditions pour qu'il fasse école."
 pubDate: 2026-12-05T12:37:17.000Z
 heroImage: '../../assets/gabon-media-time-logo.png'

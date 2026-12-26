@@ -3,7 +3,8 @@ media: "CEIAS"
 mediaSlug: ceias
 lienCanonique: "https://ceias.eu/europes-chip-de-risking-has-no-energy-chapter/"
 kind: tribune
-title: "« Europe's chip de-risking has no energy chapter » — Le de-risking européen des semi-conducteurs n'a pas de chapitre énergie (Taïwan) — CEIAS"
+nature: think-tank
+title: "« Europe's chip de-risking has no energy chapter » : le de-risking européen des semi-conducteurs n'a pas de chapitre énergie (Taïwan), CEIAS"
 description: >-
   Analyse dans les CEIAS Insights, 24 août 2026 : l'Europe suit sa dépendance
   aux puces taïwanaises sans regarder l'électricité nécessaire à leur

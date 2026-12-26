@@ -3,7 +3,8 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/153698/quand-le-rhone-devient-trop-chaud-pour-le-nucleaire"
 kind: tribune
-title: "Quand le Rhône devient trop chaud pour le nucléaire — Lyon Mag"
+nature: lyon-mag
+title: "Quand le Rhône devient trop chaud pour le nucléaire (Lyon Mag)"
 description: >-
   Tribune parue dans Lyon Mag le 24 août 2026 : l'arrêt d'un réacteur du Bugey
   montre que la chaleur prive le réseau de production quand la demande culmine.

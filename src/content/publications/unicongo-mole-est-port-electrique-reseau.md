@@ -3,6 +3,7 @@ media: "UNICONGO"
 mediaSlug: unicongo
 lienCanonique: "https://www.unicongo.cg/mole-est-le-port-tout-electrique-se-prepare-aussi-sur-le-reseau/"
 kind: tribune
+nature: presse-specialisee
 title: "Môle Est : le port tout électrique se prépare aussi sur le réseau (Congo)"
 description: "Analyse parue sur le site d'UNICONGO le 16 novembre 2026 : à Pointe-Noire, le futur terminal portuaire électrique dépend d'un réseau encore fragile."
 pubDate: 2026-11-16T18:25:12.000Z

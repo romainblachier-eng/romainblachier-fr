@@ -3,6 +3,7 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/153513/la-clim-est-une-machine-son-acces-est-une-politique"
 kind: tribune
+nature: lyon-mag
 title: "Air conditioning is a machine, access to it is a policy"
 description: >-
   Investigation in Lyon Mag into unequal access to air conditioning in Lyon

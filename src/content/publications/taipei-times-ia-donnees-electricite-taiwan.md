@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/08/29/2003863315"
 kind: tribune
-title: "« Taiwan's AI strategy has a public data problem » — La stratégie IA de Taïwan a un problème de données publiques (Taipei Times, Taïwan)"
+nature: presse
+title: "« Taiwan's AI strategy has a public data problem » : la stratégie IA de Taïwan a un problème de données publiques (Taipei Times)"
 description: >-
   Enquête dans le Taipei Times : les estimations de la demande électrique de
   l'IA à Taïwan se contredisent, les données de raccordement restent opaques.

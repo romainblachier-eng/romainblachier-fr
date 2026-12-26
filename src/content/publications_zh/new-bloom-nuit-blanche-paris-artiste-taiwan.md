@@ -3,7 +3,8 @@ media: "New Bloom Magazine"
 mediaSlug: new-bloom
 lienCanonique: "https://nomanisanis.land/no-name-no-call/"
 kind: tribune
-title: "沒有公開徵件，也沒有名字：台灣第一位參加巴黎白晝之夜的藝術家如何選出 — No Man Is An Island（New Bloom 破土）"
+nature: presse
+title: "沒有公開徵件，也沒有名字：台灣第一位參加巴黎白晝之夜的藝術家如何選出（No Man Is An Island，New Bloom 破土）"
 description: "2026 年 12 月 17 日刊於破土（New Bloom）藝文網站《No Man Is An Island》的英文文章：台北與巴黎如何選出 2027 年巴黎白晝之夜的台灣藝術家。"
 pubDate: 2026-12-17T06:50:00.000Z
 heroImage: '../../assets/new-bloom-logo-hero.png'

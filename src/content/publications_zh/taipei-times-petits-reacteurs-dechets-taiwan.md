@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/11/18/2003867929"
 kind: tribune
-title: "小型反應爐計畫面臨懸而未決的核廢料問題 — Taipei Times"
+nature: presse
+title: "小型反應爐計畫面臨懸而未決的核廢料問題（Taipei Times）"
 description: "2026 年 11 月 18 日刊於《Taipei Times》的專題報導：台灣規劃小型核反應爐，卻仍不知道用過核燃料最終要存放在哪裡。"
 pubDate: 2026-11-18T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

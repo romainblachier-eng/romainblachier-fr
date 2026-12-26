@@ -1,6 +1,7 @@
 ---
 import { getLangFromUrl, useTranslations, getLocalePath } from '../i18n/utils';
 import { routePath } from '../i18n/routes';
+import { cairnUrl, halUrl } from '../data/profile';
 import cairnLogo from '../assets/cairn-logo.png';
 import halLogo from '../assets/hal-logo.svg';
 
@@ -8,16 +9,16 @@ const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const today = new Date();
 
-// Conseil / Presse / Recherche exist in FR and EN only; routePath returns
+// Recherche / Presse / Formation / Conseil exist in FR and EN only; routePath returns
 // undefined elsewhere and the entry is dropped rather than linking to a 404.
+// Same order as the header.
 const navLinks = [
 	{ href: getLocalePath(lang, '/'), label: t('nav.home') },
-	{ href: routePath('conseil', lang), label: t('nav.consulting') },
-	{ href: routePath('formation', lang), label: t('nav.training') },
-	// FR-only offer page, no EN/ZH version yet: only listed for lang === 'fr'.
-	{ href: getLocalePath(lang, '/publications'), label: t('nav.publications') },
 	{ href: routePath('recherche', lang), label: t('nav.research') },
+	{ href: getLocalePath(lang, '/publications'), label: t('nav.publications') },
 	{ href: routePath('presse', lang), label: t('nav.press') },
+	{ href: routePath('formation', lang), label: t('nav.training') },
+	{ href: routePath('conseil', lang), label: t('nav.consulting') },
 	{ href: getLocalePath(lang, '/a-propos'), label: t('footer.about') },
 	{ href: getLocalePath(lang, '/contact'), label: t('footer.contact') },
 ].filter((l): l is { href: string; label: string } => Boolean(l.href));
@@ -28,14 +29,12 @@ const institutional = [
 	{ href: getLocalePath(lang, '/mentions-legales'), label: t('footer.legal') },
 ];
 
-// Cairn et HAL s'affichent par leur logo. HAL : pas encore d'IdHAL (donc pas de page CV),
-// le lien ouvre la recherche des dépôts au nom de Romain Blachier.
+// Cairn et HAL s'affichent par leur logo.
 const elsewhere: { href: string; label: string; logo?: { src: string }; logoHeight?: number }[] = [
 	{ href: 'https://www.linkedin.com/in/romainblachier/', label: 'LinkedIn' },
-	{ href: 'https://sciencespo.academia.edu/RomainBlachier', label: 'Academia' },
 	{ href: 'https://orcid.org/0009-0008-3178-1600', label: 'ORCID' },
-	{ href: 'https://stm.cairn.info/publications-de-romain-blachier--905969?lang=fr', label: 'Cairn.info', logo: cairnLogo, logoHeight: 17 },
-	{ href: 'https://hal.science/search/index/?q=authFullName_s%3A%22Romain+Blachier%22', label: 'HAL', logo: halLogo, logoHeight: 30 },
+	{ href: cairnUrl, label: 'Cairn.info', logo: cairnLogo, logoHeight: 17 },
+	{ href: halUrl, label: 'HAL', logo: halLogo, logoHeight: 30 },
 	{ href: 'https://france-formosa.org', label: 'France-Formosa' },
 ];
 ---

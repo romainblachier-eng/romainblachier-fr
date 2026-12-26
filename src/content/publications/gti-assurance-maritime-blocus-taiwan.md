@@ -3,7 +3,8 @@ media: "Global Taiwan Institute"
 mediaSlug: global-taiwan-institute
 lienCanonique: "https://globaltaiwan.org/2026/10/before-the-blockade/"
 kind: tribune
-title: "« Before the Blockade: Marine Insurance's Relevance to Taiwan's Energy Lifeline » — Avant le blocus : l'assurance maritime et la ligne de vie énergétique de Taïwan (Global Taiwan Institute)"
+nature: think-tank
+title: "« Before the Blockade: Marine Insurance's Relevance to Taiwan's Energy Lifeline » : avant le blocus, l'assurance maritime et la ligne de vie énergétique de Taïwan (Global Taiwan Institute)"
 description: >-
   Analyse publiée dans le Global Taiwan Brief : avant tout blocus naval, la
   décision d'un assureur londonien peut suffire à couper Taïwan de son GNL.
@@ -11,7 +12,7 @@ pubDate: 2026-10-14T12:00:00.000Z
 heroImage: '../../assets/global-taiwan-institute-logo.png'
 ---
 
-Je publie dans le **[Global Taiwan Brief](https://globaltaiwan.org/2026/10/before-the-blockade/)**, la publication du Global Taiwan Institute, think tank de Washington D.C., une analyse intitulée **« Before the Blockade: Marine Insurance's Relevance to Taiwan's Energy Lifeline »** — « Avant le blocus : l'assurance maritime et la ligne de vie énergétique de Taïwan ». Elle est parue le 14 octobre 2026 (vol. 11, n° 17).
+Je publie dans le **[Global Taiwan Brief](https://globaltaiwan.org/2026/10/before-the-blockade/)**, la publication du Global Taiwan Institute, think tank de Washington D.C., une analyse intitulée **« Before the Blockade: Marine Insurance's Relevance to Taiwan's Energy Lifeline »** (« Avant le blocus : l'assurance maritime et la ligne de vie énergétique de Taïwan »). Elle est parue le 14 octobre 2026 (vol. 11, n° 17).
 
 ## L'argument
 

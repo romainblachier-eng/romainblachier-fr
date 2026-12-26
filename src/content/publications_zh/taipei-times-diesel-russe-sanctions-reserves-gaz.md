@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/10/21/2003866326"
 kind: tribune
-title: "北京一直在看那筆柴油交易（台灣） — 台北時報"
+nature: presse
+title: "北京一直在看那筆柴油交易（台灣），台北時報"
 description: "2026 年 10 月 21 日刊於《台北時報》的投書：華府解除對俄羅斯柴油的制裁之後，台灣應該依靠自己的天然氣儲備，而不是別人承諾的制裁。"
 pubDate: 2026-10-21T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

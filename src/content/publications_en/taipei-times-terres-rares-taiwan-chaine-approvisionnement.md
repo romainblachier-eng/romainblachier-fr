@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/09/19/2003864519"
 kind: tribune
-title: "With rare earths, Taiwan looks beyond the ‘red supply chain’ — Taipei Times"
+nature: presse
+title: "With rare earths, Taiwan looks beyond the ‘red supply chain’ (Taipei Times)"
 description: >-
   A Taipei Times feature published on 19 September 2026: Taiwan has credible
   rare-earth refining and recycling expertise, but still has to connect

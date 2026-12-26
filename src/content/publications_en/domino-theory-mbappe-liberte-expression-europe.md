@@ -3,7 +3,8 @@ media: "Domino Theory"
 mediaSlug: domino-theory
 lienCanonique: "https://dominotheory.com/mbappe-affair-augurs-poorly-for-free-speech-in-europe/"
 kind: tribune
-title: "Mbappe Affair Augurs Poorly for Free Speech in Europe — Domino Theory"
+nature: presse
+title: "Mbappe Affair Augurs Poorly for Free Speech in Europe (Domino Theory)"
 description: >-
   Op-ed in Domino Theory, 10 November 2026: after the Mbappé affair, UEFA and
   the European Union should answer Beijing's pressure rather than stay silent.

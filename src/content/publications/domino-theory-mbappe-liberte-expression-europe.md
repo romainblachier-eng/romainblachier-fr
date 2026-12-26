@@ -3,7 +3,8 @@ media: "Domino Theory"
 mediaSlug: domino-theory
 lienCanonique: "https://dominotheory.com/mbappe-affair-augurs-poorly-for-free-speech-in-europe/"
 kind: tribune
-title: "L'affaire Mbappé, mauvais présage pour la liberté d'expression en Europe — Domino Theory"
+nature: presse
+title: "L'affaire Mbappé, mauvais présage pour la liberté d'expression en Europe (Domino Theory)"
 description: >-
   Tribune dans Domino Theory, 10 novembre 2026 : après l'affaire Mbappé,
   l'UEFA et l'Union européenne devraient répondre aux pressions de Pékin, pas

@@ -3,7 +3,8 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/154070/le-jour-ou-notre-region-est-devenue-la-medaille-d-or-electrique-de-l-europe"
 kind: tribune
-title: "我們這一區成為歐洲電力金牌的那一天 — Lyon Mag"
+nature: lyon-mag
+title: "我們這一區成為歐洲電力金牌的那一天（Lyon Mag）"
 description: "2026 年 9 月 21 日刊於《Lyon Mag》的投稿：奧弗涅-隆河-阿爾卑斯大區已是歐洲發電量最高的地區，卻沒有人宣布過。"
 pubDate: 2026-09-21T07:00:00.000Z
 heroImage: '../../assets/lyon-mag-logo.svg'

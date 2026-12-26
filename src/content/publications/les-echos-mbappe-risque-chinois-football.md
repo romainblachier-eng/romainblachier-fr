@@ -3,7 +3,8 @@ media: "Les Echos"
 mediaSlug: les-echos
 lienCanonique: "https://www.lesechos.fr/idees-debats/cercle/affaire-mbappe-les-ligues-et-les-clubs-devraient-appliquer-aux-recettes-chinoises-une-decote-pour-risque-politique-comme-le-fait-un-investisseur-dans-un-pays-instable-2260741"
 kind: tribune
-title: "Affaire Mbappé : « Les ligues et les clubs devraient appliquer aux recettes chinoises une décote pour risque politique, comme le fait un investisseur dans un pays instable » — Les Echos"
+nature: presse
+title: "Affaire Mbappé : « Les ligues et les clubs devraient appliquer aux recettes chinoises une décote pour risque politique, comme le fait un investisseur dans un pays instable » (Les Echos)"
 description: >-
   Tribune dans Le Cercle des Echos, 3 novembre 2026 : l'affaire Mbappé montre
   que l'argent chinois du football dépend de Pékin, un risque à chiffrer par

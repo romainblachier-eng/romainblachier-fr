@@ -3,7 +3,8 @@ media: "Gabon Media Time"
 mediaSlug: gabon-media-time
 lienCanonique: "https://gabonmediatime.com/kinguele-aval-a-quelles-conditions-le-premier-barrage-prive-du-gabon-fera-ecole/"
 kind: tribune
-title: "Kinguélé Aval：加彭第一座民營水壩要成為典範，需要哪些條件 — Gabon Media Time"
+nature: presse
+title: "Kinguélé Aval：加彭第一座民營水壩要成為典範，需要哪些條件（Gabon Media Time）"
 description: "2026 年 12 月 5 日刊於《Gabon Media Time》的投書：加彭第一座由民營公司經營的水壩 Kinguélé Aval，以及這個模式要能複製所需的條件。"
 pubDate: 2026-12-05T12:37:17.000Z
 heroImage: '../../assets/gabon-media-time-logo.png'

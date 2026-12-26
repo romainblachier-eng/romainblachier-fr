@@ -3,7 +3,8 @@ media: "CEIAS"
 mediaSlug: ceias
 lienCanonique: "https://ceias.eu/europes-chip-de-risking-has-no-energy-chapter/"
 kind: tribune
-title: "〈歐洲的晶片去風險化少了能源這一章〉（台灣） — CEIAS"
+nature: think-tank
+title: "〈歐洲的晶片去風險化少了能源這一章〉（台灣），CEIAS"
 description: "2026 年 8 月 24 日刊於《CEIAS Insights》的分析：歐洲追蹤自己對台灣晶片的依賴，卻沒有考慮製造這些晶片所需的電力。"
 pubDate: 2026-08-24T07:00:00.000Z
 heroImage: '../../assets/ceias-logo.svg'

@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/feat/archives/2026/08/29/2003863315"
 kind: tribune
-title: "“Taiwan's AI strategy has a public data problem” — Taipei Times"
+nature: presse
+title: "“Taiwan's AI strategy has a public data problem” (Taipei Times)"
 description: >-
   Feature in the Taipei Times: Taiwan's AI power-demand estimates conflict,
   and grid-connection data stays too opaque to check new gas plants against

@@ -3,7 +3,8 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/154070/le-jour-ou-notre-region-est-devenue-la-medaille-d-or-electrique-de-l-europe"
 kind: tribune
-title: "The day our region became Europe's electricity gold medallist — Lyon Mag"
+nature: lyon-mag
+title: "The day our region became Europe's electricity gold medallist (Lyon Mag)"
 description: >-
   Contribution in Lyon Mag, 21 September 2026: Auvergne-Rhône-Alpes is Europe's
   leading electricity-producing region, and nobody announced it.

@@ -2,6 +2,7 @@
 media: "Les Cahiers de l'IGRAC"
 mediaSlug: cahiers-igrac
 kind: tribune
+nature: revue
 title: "我在《Les Cahiers de l'IGRAC》的論文：〈從能源走廊到城市服務：布拉乍維爾供電可靠度的治理〉（剛果共和國）"
 chapo: "研究論文，同儕審查學術期刊"
 description: "刊於同儕審查學術期刊《Les Cahiers de l'IGRAC》第 28 期（2026 年 12 月），第 33-59 頁的研究論文：在布拉乍維爾，沒有任何機構必須以城市為單位統計停電，也沒有任何機構必須為此負責。"

@@ -3,10 +3,11 @@ media: "Lyon Mag"
 mediaSlug: lyon-mag
 lienCanonique: "https://www.lyonmag.com/article/153266/le-climatiseur-et-le-platane"
 kind: tribune
+nature: lyon-mag
 title: "Le climatiseur et le platane"
 description: >-
-  Tribune dans Lyon Mag : trois décisions face à la canicule lyonnaise de 2026 —
-  abandon des quais Rive Droite, climatiseurs régionaux, inaction métropolitaine.
+  Tribune dans Lyon Mag : trois décisions face à la canicule lyonnaise de 2026
+  (abandon des quais Rive Droite, climatiseurs régionaux, inaction métropolitaine).
   Mobilise Bauer (démantèlement de politiques), Jacobs (rétroaction auto-destructrice),
   Kehler (écart mandat/autorité en adaptation climatique), Förell (brouillage discursif)
   et une comparaison UK/Danemark sur les engagements pluriannuels.

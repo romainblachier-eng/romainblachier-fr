@@ -3,7 +3,8 @@ media: "Rue89 Lyon"
 mediaSlug: rue89-lyon
 lienCanonique: "https://www.rue89lyon.fr/2015/05/04/loi-renseignement-si-jetais-depute/"
 kind: tribune
-title: "Mon article dans Rue89 Lyon : Projet de loi renseignement — si j'étais député…"
+nature: presse
+title: "Mon article dans Rue89 Lyon : Projet de loi renseignement, si j'étais député…"
 description: "Publié dans Rue89 Lyon, cet article expose les raisons pour lesquelles, en tant que citoyen élu, j'aurais voté contre le projet de loi renseignement : surveillance de masse, libertés fondamentales et contrôle démocratique insuffisant."
 pubDate: 2015-05-04T10:00:00.000Z
 heroImage: '../../assets/rue89-lyon-logo.svg'

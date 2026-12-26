@@ -3,7 +3,8 @@ media: "Jamestown Foundation"
 mediaSlug: jamestown-foundation
 lienCanonique: "https://jamestown.org/beijings-four-small-links-has-new-champion-in-kinmen/"
 kind: tribune
-title: "Les « quatre petites liaisons » de Pékin ont une nouvelle championne à Kinmen (Taïwan) — China Brief, Jamestown Foundation"
+nature: think-tank
+title: "Les « quatre petites liaisons » de Pékin ont une nouvelle championne à Kinmen (Taïwan), China Brief, Jamestown Foundation"
 description: "Analyse dans China Brief, 15 décembre 2026 : Pékin a presque fini sa part de quatre liaisons vers Kinmen (eau, courant, gaz, pont). Taipei n'autorise que l'eau."
 pubDate: 2026-12-15T19:19:00.000Z
 heroImage: '../../assets/jamestown-logo-hero.svg'

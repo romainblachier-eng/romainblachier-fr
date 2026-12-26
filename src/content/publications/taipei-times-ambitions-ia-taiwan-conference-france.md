@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/09/18/2003864452"
 kind: tribune
-title: "Realizing Taiwan's AI ambitions — Taipei Times"
+nature: presse
+title: "Realizing Taiwan's AI ambitions (Taipei Times)"
 description: >-
   Tribune du 18 septembre 2026 dans le Taipei Times, après une conférence
   économique Taïwan-France à Paris : l'IA de Taïwan se jouera sur son réseau

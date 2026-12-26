@@ -3,7 +3,8 @@ media: "France Inter"
 mediaSlug: france-inter
 lienCanonique: "https://www.radiofrance.fr/franceinter/podcasts/l-invite-d-un-jour-dans-le-monde/l-invite-d-un-jour-dans-le-monde-du-mercredi-09-decembre-2026-1323373"
 kind: interview
-title: "全球近半數核電機組由中國興建 — France Inter"
+nature: presse
+title: "全球近半數核電機組由中國興建（France Inter）"
 description: "2026 年 12 月 9 日受邀上法國國際廣播電台節目《Un jour dans le monde》：核能為何回歸，哪些國家重新押注核電。"
 pubDate: 2026-12-09T17:23:00.000Z
 heroImage: '../../assets/france-inter-un-jour-dans-le-monde.webp'

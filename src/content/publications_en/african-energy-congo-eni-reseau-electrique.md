@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/eni-fronts-republic-congo-grid-repair-bill-distribution-lease"
 kind: tribune
-title: "Eni fronts Republic of Congo grid repair bill as distribution lease stays frozen — African Energy"
+nature: presse-specialisee
+title: "Eni fronts Republic of Congo grid repair bill as distribution lease stays frozen (African Energy)"
 description: "Analysis co-written with Jon Marks in African Energy (issue 550, 4 November 2026), a UK-based publication covering energy in Africa. Subscribers only."
 pubDate: 2026-11-04T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'

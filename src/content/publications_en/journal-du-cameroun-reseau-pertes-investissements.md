@@ -3,7 +3,8 @@ media: "Journal du Cameroun"
 mediaSlug: journal-du-cameroun
 lienCanonique: "https://fr.journalducameroun.com/electricite-au-cameroun-deux-solutions-concretes-pour-ameliorer-le-reseau-et-reduire-les-pertes/"
 kind: tribune
-title: "Electricity in Cameroon: two practical ways to improve the grid and reduce losses — Journal du Cameroun"
+nature: presse
+title: "Electricity in Cameroon: two practical ways to improve the grid and reduce losses (Journal du Cameroun)"
 description: >-
   Op-ed published by Journal du Cameroun on 31 August 2026: two methods that
   can be tested immediately to improve grid investment planning and separate,
@@ -20,7 +21,7 @@ With Nachtigal adding 420 MW, the Ministry of Water and Energy preparing a geogr
 
 I propose two methods that can be piloted before they are rolled out nationally:
 
-- **Create electricity profiles for each load area.** They would bring together substation and line loading, incidents, losses, connection requests and forthcoming local developments. Investments could then be ranked against stable criteria — saturation, outage frequency, expected demand, cost and the importance of the users supplied — and placed in a rolling three-to-five-year programme.
+- **Create electricity profiles for each load area.** They would bring together substation and line loading, incidents, losses, connection requests and forthcoming local developments. Investments could then be ranked against stable criteria (saturation, outage frequency, expected demand, cost and the importance of the users supplied) and placed in a rolling three-to-five-year programme.
 - **Track losses and collection feeder by feeder.** A monthly balance would compare the electricity injected at the head of each feeder, the energy recorded by meters, the volumes billed and the cash actually collected. This would distinguish technical losses from illegal connections, metering failures, customer-database errors or unpaid bills, allowing the operator to choose the right response.
 
 A handful of contrasting territories and around ten medium-voltage feeders would be enough to start. After six to twelve months, the results would show which interventions work, what they recover and which measures deserve to be extended.

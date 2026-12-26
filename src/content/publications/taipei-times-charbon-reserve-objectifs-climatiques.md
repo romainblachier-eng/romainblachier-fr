@@ -3,7 +3,8 @@ media: "Taipei Times"
 mediaSlug: taipei-times
 lienCanonique: "https://www.taipeitimes.com/News/editorials/archives/2026/12/16/2003869536"
 kind: tribune
-title: "Le charbon de réserve et les objectifs climatiques (Taïwan) — Taipei Times"
+nature: presse
+title: "Le charbon de réserve et les objectifs climatiques (Taïwan), Taipei Times"
 description: "Tribune du 16 décembre 2026 dans le Taipei Times : Taïwan garde des centrales à charbon en réserve. Cinq règles pour tenir aussi sa loi climat."
 pubDate: 2026-12-16T08:00:00.000Z
 heroImage: '../../assets/taipei-times-logo.gif'

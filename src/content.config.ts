@@ -2,7 +2,7 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
 // ---------------------------------------------------------------------------
-// PUBLICATIONS — portfolio of op-eds published in other outlets.
+// PUBLICATIONS: portfolio of op-eds published in other outlets.
 // Detail pages are indexable and self-canonical; lienCanonique is only the
 // outbound link to the publisher.
 // ---------------------------------------------------------------------------
@@ -21,6 +21,9 @@ const publicationSchema = ({ image }: { image: Function }) =>
 		youtubeId: z.string().regex(/^[\w-]{11}$/).optional(),
 		chapo: z.string().optional(),
 		kind: z.enum(['tribune', 'citation', 'interview']).default('tribune'),
+		// Rubrique de la page Publications (ordre et titres : PublicationsIndex.astro). Les
+		// textes d'avant 2020 y passent dans les archives, quelle que soit leur nature.
+		nature: z.enum(['revue', 'colloque', 'think-tank', 'presse', 'presse-specialisee', 'lyon-mag']).default('presse'),
 	});
 
 const publications = defineCollection({

@@ -3,6 +3,7 @@ media: "Revue Conflits"
 mediaSlug: revue-conflits
 lienCanonique: "https://www.revueconflits.com/la-chine-est-elle-communiste-autopsie-dun-marxisme-sans-proletariat/"
 kind: tribune
+nature: presse-specialisee
 title: "我在《Revue Conflits》的文章：中國還算共產主義國家嗎？"
 description: "刊於《Revue Conflits》第 64 期：中國共產黨受列寧的影響多於馬克思，而習近平的黨令人想起台灣的國民黨。"
 pubDate: 2026-07-04T10:00:00.000Z

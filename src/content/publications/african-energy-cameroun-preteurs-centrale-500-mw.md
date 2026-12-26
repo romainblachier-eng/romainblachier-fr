@@ -3,7 +3,8 @@ media: "African Energy"
 mediaSlug: african-energy
 lienCanonique: "https://www.africa-energy.com/news-centre/article/cameroon-would-be-lenders-500mw-plant-seek-assurances-after"
 kind: tribune
-title: "Cameroun : les prêteurs pressentis d'une centrale de 500 MW demandent des assurances après les impayés de Nachtigal — African Energy"
+nature: presse-specialisee
+title: "Cameroun : les prêteurs pressentis d'une centrale de 500 MW demandent des assurances après les impayés de Nachtigal (African Energy)"
 description: "Article en anglais paru dans African Energy (n° 551, 10 décembre 2026), publication britannique consacrée à l'énergie en Afrique. Réservé aux abonnés."
 pubDate: 2026-12-10T12:00:00.000Z
 heroImage: '../../assets/african-energy-logo.svg'
