@@ -148,6 +148,7 @@ html[lang="zh-Hant"] .page-title { letter-spacing: 0; line-height: 1.15 }
 	color: var(--muted);
 }
 .ip-card-foot .hp-feature-kind { display: block; margin-bottom: .3rem }
+.ip-card-foot .hp-feature-kind:not(:first-child) { margin-top: .9rem }
 
 /* Bios: the heading reads as the card's label. */
 .ip-bio + .ip-bio { margin-top: 1.25rem }

@@ -95,7 +95,7 @@ Notes :
 ### Conseil et formation
 
 - Société : Lapin Bleu SASU (Lyon), conseil et formation, facturation France et international. Son nom n'apparaît plus sur le site (Romain, 26/12/2026) : écrire « ma structure ».
-- Activités à faire apparaître (Romain, 26/12/2026) : notes pour des institutions et gestion des risques.
+- Activités à faire apparaître (Romain, 26/12/2026) : notes pour des institutions et gestion des risques. Sur la page Conseil, le bloc « Notes et études » liste des formats, sans thèmes ni prix ; l'exemple d'août 2026 garde sa formulation anonyme, ne rien y préciser sans l'accord de Romain.
 - Seule adresse mail publiée : romain.blachier@gmail.com (Romain, 26/12/2026).
 - Numéro de déclaration d'activité : une seule forme admise (article L6352-12 du Code du travail), « organisme de formation enregistré sous le numéro 84692485869. Cet enregistrement ne vaut pas agrément de l'État. » Les mots « déclaré », « agréé » et l'abréviation du numéro sont exclus.
 - Aucun organisme de formation tiers n'est nommé sur le site (Romain, décembre 2026).
