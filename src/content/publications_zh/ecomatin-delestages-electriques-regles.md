@@ -18,4 +18,4 @@ heroImage: '../../assets/ecomatin-logo.svg'
 
 這篇投書延續我在 2026 年 [10 月](/zh/publications/ecomatin/ecomatin-douala-prevoir-coupures-usines/)與 [11 月](/zh/publications/ecomatin/ecomatin-cameroun-pays-de-petroliers/)於《EcoMatin》發表的文章。
 
-→ [在《EcoMatin》閱讀法文全文](https://ecomatin.net/opinions/les-delestages-electriques-vont-durer-il-leur-faut-des-regles)
+[在《EcoMatin》閱讀法文全文](https://ecomatin.net/opinions/les-delestages-electriques-vont-durer-il-leur-faut-des-regles)

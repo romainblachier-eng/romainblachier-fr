@@ -18,4 +18,4 @@ On 28 November, alongside the local elections, voters will answer a question the
 
 The article also points out that the official referendum gazette carries no view from the ministries on its legal effects, a step the law waives when the legislature initiates a vote. It draws on an interview with Su Yen-tu, who studies law at Academia Sinica and doubts that the question is a genuine policy choice.
 
-→ [Read the article in the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/11/21/2003868117)
+[Read the article in the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/11/21/2003868117)

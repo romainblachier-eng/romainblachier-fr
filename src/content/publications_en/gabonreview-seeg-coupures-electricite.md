@@ -16,4 +16,4 @@ Gabon is about to split SEEG into two mixed-economy companies, one for water and
 
 I therefore propose writing two articles into the law. The first would cap the hours of outage tolerated each year and require the operator to make its results public every month, commune by commune. The second would allow the regulator, ARSEE, to impose financial penalties whenever the cap is exceeded. Senegal offers an example: its energy regulator rates Senelec on continuity of service and can penalise it.
 
-→ [Read the op-ed on Gabonreview](https://www.gabonreview.com/tribune-supprimer-la-seeg-ne-suffira-pas-deux-mesures-a-prendre-pour-reduire-les-coupures/)
+[Read the op-ed on Gabonreview](https://www.gabonreview.com/tribune-supprimer-la-seeg-ne-suffira-pas-deux-mesures-a-prendre-pour-reduire-les-coupures/)

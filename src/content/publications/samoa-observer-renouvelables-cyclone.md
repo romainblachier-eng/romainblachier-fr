@@ -19,4 +19,4 @@ Le débat ne devrait pas porter sur le *faut-il* passer aux renouvelables, mais 
 
 J'insiste aussi sur le fait que la réussite ne sera pas seulement technique : elle dépendra autant de la gouvernance, de la formation des compétences locales et du consentement des communautés que des choix technologiques. C'est cette combinaison (robustesse physique et ancrage local) qui fera la différence pour un petit État insulaire.
 
-→ [Lire la tribune complète sur le Samoa Observer](https://www.samoaobserver.ws/category/op_ed/120503)
+[Lire la tribune complète sur le Samoa Observer](https://www.samoaobserver.ws/category/op_ed/120503)

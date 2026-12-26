@@ -21,4 +21,4 @@ D'autres pays l'ont fait. L'Afrique du Sud encadre ses délestages par un code t
 
 Cette tribune prolonge celles que j'ai publiées dans EcoMatin en [octobre](/publications/ecomatin/ecomatin-douala-prevoir-coupures-usines/) et en [novembre 2026](/publications/ecomatin/ecomatin-cameroun-pays-de-petroliers/).
 
-→ [Lire la tribune sur EcoMatin](https://ecomatin.net/opinions/les-delestages-electriques-vont-durer-il-leur-faut-des-regles)
+[Lire la tribune sur EcoMatin](https://ecomatin.net/opinions/les-delestages-electriques-vont-durer-il-leur-faut-des-regles)

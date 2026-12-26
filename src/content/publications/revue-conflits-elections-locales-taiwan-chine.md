@@ -16,4 +16,4 @@ Aux élections locales du 28 novembre, le Kuomintang, le parti avec lequel Péki
 
 Le KMT l'emporte pourtant sur l'énergie : le référendum pour le retour au nucléaire passe largement, sur une île qui dépend du gaz arrivé par la mer. L'article se tourne enfin vers la présidentielle de janvier 2028, où le seul responsable du KMT que ce scrutin place en position de l'emporter, Chiang Wan-an, réélu maire de Taipei, dit ne pas vouloir se présenter.
 
-→ [Lire l'article sur Revue Conflits](https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/)
+[Lire l'article sur Revue Conflits](https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/)

@@ -19,4 +19,4 @@ Lorsque la diplomatie d'État se heurte aux contraintes que Pékin impose à l'e
 
 À partir de l'expérience lyonnaise, j'évoque le travail qui reste à mener pour faire vivre ces relations : nouer des partenariats entre territoires comparables, faire circuler les savoir-faire (transition énergétique, transports, politiques culturelles), et inscrire ces échanges dans la durée plutôt que dans le coup d'éclat ponctuel. La diplomatie des villes n'a pas vocation à se substituer à la diplomatie d'État, mais à l'épauler, discrètement, méthodiquement, au plus près des populations.
 
-→ [Écouter l'émission sur Radio Taiwan International](https://www.rti.org.tw/en/programnews?uid=4&pid=106416)
+[Écouter l'émission sur Radio Taiwan International](https://www.rti.org.tw/en/programnews?uid=4&pid=106416)

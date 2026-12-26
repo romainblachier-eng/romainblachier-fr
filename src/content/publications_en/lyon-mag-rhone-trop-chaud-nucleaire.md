@@ -18,4 +18,4 @@ The piece starts from the shutdown of reactor 3 at Bugey on 11 August, as the Rh
 
 My main focus is how responsibility is shared. The City, the Metropolis and the Region decide neither the temperature of the Rhône nor the availability of reactors, which fall to the safety authority, EDF, RTE and the State; yet they do have levers, from building retrofits to climate plans, and that is what they should be judged on. I conclude that warming, driven above all by fossil fuels, weakens both nuclear and hydropower: all the more reason to leave fossil fuels behind.
 
-→ [Read the op-ed on Lyon Mag](https://www.lyonmag.com/article/153698/quand-le-rhone-devient-trop-chaud-pour-le-nucleaire)
+[Read the op-ed on Lyon Mag](https://www.lyonmag.com/article/153698/quand-le-rhone-devient-trop-chaud-pour-le-nucleaire)

@@ -16,4 +16,4 @@ heroImage: '../../assets/african-energy-logo.svg'
 
 本文僅供《African Energy》訂戶閱讀。
 
-→ [在 African Energy 閱讀英文原文（限訂戶）](https://www.africa-energy.com/news-centre/article/cameroon-arrears-flagship-hydroelectric-plant-almost-exhausted)
+[在 African Energy 閱讀英文原文（限訂戶）](https://www.africa-energy.com/news-centre/article/cameroon-arrears-flagship-hydroelectric-plant-almost-exhausted)

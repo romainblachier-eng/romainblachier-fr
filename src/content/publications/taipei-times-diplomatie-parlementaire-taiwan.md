@@ -22,4 +22,4 @@ L'article met en lumière un paradoxe : les élus qui visitent librement Taïwan
 
 Je plaide pour que Taïwan approfondisse ce canal parlementaire en inversant les flux d'information, en co-rédigeant des législations avec des parlementaires internationaux, et en créant des comités législatifs bilatéraux permanents.
 
-→ [Lire la tribune complète sur le Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/05/03/2003856651)
+[Lire la tribune complète sur le Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/05/03/2003856651)

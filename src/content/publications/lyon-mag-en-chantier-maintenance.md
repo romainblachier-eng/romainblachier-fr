@@ -19,4 +19,4 @@ Je m'appuie sur Susan Leigh Star et Karen Ruhleder, pour qui une infrastructure 
 
 Le texte relève enfin un biais politique, que la polémique estivale sur les fontaines lyonnaises illustre : une panne évitée ne se voit jamais, alors que reporter l'entretien procure une économie immédiate et laisse la facture à un mandat suivant. Ma conclusion : un chantier mal organisé mérite la critique, mais l'absence de réparations devrait inquiéter bien davantage.
 
-→ [Lire la tribune dans Lyon Mag](https://www.lyonmag.com/article/153382/en-chantier-nous-ralons-contre-ce-qui-empeche-la-ville-de-tomber-en-panne)
+[Lire la tribune dans Lyon Mag](https://www.lyonmag.com/article/153382/en-chantier-nous-ralons-contre-ce-qui-empeche-la-ville-de-tomber-en-panne)

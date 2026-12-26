@@ -18,4 +18,4 @@ I compare the mechanisms for compensating and involving local communities in bot
 
 The article concludes by identifying avenues for bilateral cooperation between France and Taiwan on these issues, in a spirit of shared learning between two democracies facing structurally different yet politically comparable energy challenges.
 
-→ [Read the article on New Bloom Magazine](https://newbloommag.net/2026/05/24/decarbonizing-france-tw/)
+[Read the article on New Bloom Magazine](https://newbloommag.net/2026/05/24/decarbonizing-france-tw/)

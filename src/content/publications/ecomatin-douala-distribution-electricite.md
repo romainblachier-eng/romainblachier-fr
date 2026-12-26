@@ -17,4 +17,4 @@ Ma thèse : la capitale économique du Cameroun souffre moins d'un déficit de p
 
 J'avance trois pistes : une règle commune pour les demandes de raccordement direct des gros consommateurs, avec un tarif qui les fasse participer aux coûts fixes, au lieu d'arbitrages au cas par cas ; une part des décisions, aujourd'hui prises à Yaoundé, rendue au territoire ; une autoproduction industrielle qui passe du diesel au solaire sur les toits et à la cogénération au gaz de Logbaba. La transformation d'ENEO en SOCADEL vise la santé financière du secteur ; elle n'ajoute aucune capacité aux lignes.
 
-→ [Lire la tribune sur EcoMatin](https://ecomatin.net/opinions/a-douala-lelectricite-ne-manque-pas-elle-narrive-pas-assez)
+[Lire la tribune sur EcoMatin](https://ecomatin.net/opinions/a-douala-lelectricite-ne-manque-pas-elle-narrive-pas-assez)

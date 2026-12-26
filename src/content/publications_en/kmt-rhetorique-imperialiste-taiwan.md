@@ -16,4 +16,4 @@ During her visit to China this week, KMT President Cheng Li-wun blamed "imperial
 
 In this article, I analyze why this word, "imperialist", marks a break with previous KMT presidents, how it fits into a progressive erosion of the party's rhetorical safeguards, and what this means for democratic alternation in Taiwan.
 
-→ [Read the article on Asia Times](https://asiatimes.com/2026/04/kmts-imperialist-rhetoric-shifts-taiwans-democratic-fault-line/)
+[Read the article on Asia Times](https://asiatimes.com/2026/04/kmts-imperialist-rhetoric-shifts-taiwans-democratic-fault-line/)

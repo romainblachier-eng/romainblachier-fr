@@ -15,6 +15,6 @@ heroImage: '../../assets/revue-conflits-podcast-cameroun.webp'
 
 喀麥隆希望成為中部非洲的能源生產大國，並擁有足夠電力以發展工業。節目也談到英語區與北部的情勢。
 
-→ [在 YouTube 觀看節目](https://www.youtube.com/watch?v=EsK0dbiTRqs)（43 分鐘，法語）
+[在 YouTube 觀看節目](https://www.youtube.com/watch?v=EsK0dbiTRqs)（43 分鐘，法語）
 
-→ [在《Revue Conflits》網站收聽音訊版](https://www.revueconflits.com/podcast-cameroun-les-defis-dun-pays-africain/)（法語）
+[在《Revue Conflits》網站收聽音訊版](https://www.revueconflits.com/podcast-cameroun-les-defis-dun-pays-africain/)（法語）

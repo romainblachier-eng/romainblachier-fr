@@ -20,4 +20,4 @@ Chen Yu-jen (陳玉珍), a Kuomintang legislator, introduced a bill on 8 May tha
 
 On the same subject: [my op-ed in the Taipei Times](/en/publications/taipei-times/taipei-times-kinmen-electricite-chine/) (26 July 2026) and [my op-ed in the Liberty Times](/en/publications/liberty-times/liberty-times-xiamen-kinmen-electricite/) (17 August 2026).
 
-→ [Read the analysis on the Jamestown Foundation website](https://jamestown.org/beijings-four-small-links-has-new-champion-in-kinmen/)
+[Read the analysis on the Jamestown Foundation website](https://jamestown.org/beijings-four-small-links-has-new-champion-in-kinmen/)

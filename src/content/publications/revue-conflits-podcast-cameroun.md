@@ -15,6 +15,6 @@ J'ai été interviewé sur le Cameroun par Jean-Baptiste Noé, pour le podcast d
 
 Le Cameroun veut devenir un grand producteur d'énergie en Afrique centrale et disposer d'assez d'électricité pour développer son industrie. L'émission aborde aussi la situation dans les régions anglophones et dans le nord.
 
-→ [Voir l'émission sur YouTube](https://www.youtube.com/watch?v=EsK0dbiTRqs) (43 min)
+[Voir l'émission sur YouTube](https://www.youtube.com/watch?v=EsK0dbiTRqs) (43 min)
 
-→ [Écouter la version audio sur le site de la Revue Conflits](https://www.revueconflits.com/podcast-cameroun-les-defis-dun-pays-africain/)
+[Écouter la version audio sur le site de la Revue Conflits](https://www.revueconflits.com/podcast-cameroun-les-defis-dun-pays-africain/)

@@ -16,4 +16,4 @@ heroImage: '../../assets/gabonactu-logo.png'
 
 我建議訂出優先順序：先供應公共電網，其次是加工工廠，最後才是出口，且出口量每年以法規訂定上限，而《碳氫化合物法》第 117 條已經提供這樣做的法律依據。我也建議由碳氫化合物總局每月公布一頁表格，列出天然氣的訂購量與實際交付量，讓民眾知道停電究竟是缺氣還是設備故障。奈及利亞與千里達及托巴哥都是可參考的例子。
 
-→ [在《Gabonactu》閱讀全文](https://gabonactu.com/blog/2026/12/21/gaz-faut-il-miser-sur-lexport-ou-les-fours-de-transformation-locale-du-manganese-tribune-libre-par-romain-blachier/)
+[在《Gabonactu》閱讀全文](https://gabonactu.com/blog/2026/12/21/gaz-faut-il-miser-sur-lexport-ou-les-fours-de-transformation-locale-du-manganese-tribune-libre-par-romain-blachier/)

@@ -18,4 +18,4 @@ Le millésime 2026 porte la marque du climat. Le ban des vendanges est tombé le
 
 Reste l'énergie. Les fours des verriers tournent surtout au gaz, dont le prix de gros a retrouvé à la mi-octobre un niveau inédit depuis 2022 : la bouteille elle-même renchérit. Le beaujolais devient ainsi une affaire d'environnement autant que d'énergie.
 
-→ [Lire la contribution sur Lyon Mag](https://www.lyonmag.com/article/155087/beaujolais-nouveau-entre-rechauffement-climatique-prix-du-gaz-et-changements-d-habitudes)
+[Lire la contribution sur Lyon Mag](https://www.lyonmag.com/article/155087/beaujolais-nouveau-entre-rechauffement-climatique-prix-du-gaz-et-changements-d-habitudes)

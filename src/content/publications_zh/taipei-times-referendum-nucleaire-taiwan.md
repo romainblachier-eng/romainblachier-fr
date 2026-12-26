@@ -16,4 +16,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 文章也指出，依《公民投票法》，立法院提出的公投不必由主管機關說明通過或否決的法律效果，因此公投公報中沒有任何政府機關的意見。文章採訪了中央研究院的法律學者蘇彥圖，他質疑這項提案是否真是一個政策問題。
 
-→ [閱讀 Taipei Times 上的文章](https://www.taipeitimes.com/News/feat/archives/2026/11/21/2003868117)
+[閱讀 Taipei Times 上的文章](https://www.taipeitimes.com/News/feat/archives/2026/11/21/2003868117)

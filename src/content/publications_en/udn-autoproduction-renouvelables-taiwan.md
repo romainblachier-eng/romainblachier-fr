@@ -37,7 +37,7 @@ The law is passed. But the key battle will be fought in the **implementing regul
 
 That is what I am calling for: closing the door on natural gas as an easy escape, and requiring that self-generation actually serves the island's resilience.
 
-→ [Read the op-ed in the 聯合報 (United Daily News)](https://udn.com/news/story/7339/9578535)
+[Read the op-ed in the 聯合報 (United Daily News)](https://udn.com/news/story/7339/9578535)
 
 ---
 

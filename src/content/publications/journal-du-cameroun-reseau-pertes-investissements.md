@@ -27,4 +27,4 @@ Je propose deux méthodes simples, à tester avant de les généraliser :
 
 Quelques territoires contrastés et une dizaine de départs moyenne tension suffiraient pour lancer l'expérimentation. Après six à douze mois, les résultats montreraient quelles interventions fonctionnent, ce qu'elles rapportent et ce qui mérite d'être étendu.
 
-→ [Lire la tribune dans Journal du Cameroun](https://fr.journalducameroun.com/electricite-au-cameroun-deux-solutions-concretes-pour-ameliorer-le-reseau-et-reduire-les-pertes/)
+[Lire la tribune dans Journal du Cameroun](https://fr.journalducameroun.com/electricite-au-cameroun-deux-solutions-concretes-pour-ameliorer-le-reseau-et-reduire-les-pertes/)

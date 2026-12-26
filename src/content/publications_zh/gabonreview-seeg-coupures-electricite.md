@@ -16,4 +16,4 @@ heroImage: '../../assets/gabonreview-logo.png'
 
 因此，我建議在法律中加入兩項條文。第一條為每年可容許的停電時數設定上限，並要求業者每月按市鎮公開實際結果。第二條讓監管機構 ARSEE 能對任何超標情形處以罰款。塞內加爾就是一個例子：該國的能源監管機構依供電連續性為 Senelec 評分，並可對其處以罰款。
 
-→ [在《Gabonreview》閱讀全文](https://www.gabonreview.com/tribune-supprimer-la-seeg-ne-suffira-pas-deux-mesures-a-prendre-pour-reduire-les-coupures/)
+[在《Gabonreview》閱讀全文](https://www.gabonreview.com/tribune-supprimer-la-seeg-ne-suffira-pas-deux-mesures-a-prendre-pour-reduire-les-coupures/)

@@ -16,4 +16,4 @@ heroImage: '../../assets/revue-conflits-logo.jpg'
 
 在這篇文章中，我分析為什麼這個詞（「帝國主義」）標誌著與歷任國民黨主席的決裂、它如何嵌入該黨話術防線逐步崩解的過程，以及這對台灣的民主輪替意味著什麼。
 
-→ [在 Asia Times 閱讀全文](https://asiatimes.com/2026/04/kmts-imperialist-rhetoric-shifts-taiwans-democratic-fault-line/)
+[在 Asia Times 閱讀全文](https://asiatimes.com/2026/04/kmts-imperialist-rhetoric-shifts-taiwans-democratic-fault-line/)

@@ -18,4 +18,4 @@ I draw on Susan Leigh Star and Karen Ruhleder, for whom infrastructure only gets
 
 Finally, the piece points to a political bias, illustrated by the summer row over Lyon's fountains: an avoided breakdown is never seen, whereas putting off maintenance yields an immediate saving and leaves the bill to a later term of office. My conclusion: a badly run worksite deserves criticism, but the absence of repairs should worry us far more.
 
-→ [Read the op-ed in Lyon Mag](https://www.lyonmag.com/article/153382/en-chantier-nous-ralons-contre-ce-qui-empeche-la-ville-de-tomber-en-panne)
+[Read the op-ed in Lyon Mag](https://www.lyonmag.com/article/153382/en-chantier-nous-ralons-contre-ce-qui-empeche-la-ville-de-tomber-en-panne)

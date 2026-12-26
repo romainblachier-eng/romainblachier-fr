@@ -31,4 +31,4 @@ heroImage: '../../assets/lyon-mag-logo.svg'
 
 大里昂有充分理由迎接這些投資，但不能不設條件：唯有如此，雲端背後的百萬瓦才能成為真正的地方發展計畫。
 
-→ [在《Lyon Mag》閱讀全文](https://www.lyonmag.com/article/153957/data-centers-dans-la-metropole-de-lyon-les-enjeux-derriere-le-nuage)
+[在《Lyon Mag》閱讀全文](https://www.lyonmag.com/article/153957/data-centers-dans-la-metropole-de-lyon-les-enjeux-derriere-le-nuage)

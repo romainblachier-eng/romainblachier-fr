@@ -16,4 +16,4 @@ Je signe dans **[African Energy](https://www.africa-energy.com/news-centre/artic
 
 L'article est réservé aux abonnés d'African Energy.
 
-→ [Lire l'article sur African Energy (en anglais, réservé aux abonnés)](https://www.africa-energy.com/news-centre/article/gabon-first-power-nears-utility-scale-ipp-state-utility-be-split)
+[Lire l'article sur African Energy (en anglais, réservé aux abonnés)](https://www.africa-energy.com/news-centre/article/gabon-first-power-nears-utility-scale-ipp-state-utility-be-split)

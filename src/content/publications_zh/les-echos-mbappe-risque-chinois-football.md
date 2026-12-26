@@ -19,4 +19,4 @@ heroImage: '../../assets/les-echos-logo.png'
 
 同一事件、從台灣的角度：[我在《Taipei Times》的社論](/zh/publications/taipei-times/taipei-times-football-europeen-excuses-chine/)，2026 年 11 月 1 日。
 
-→ [在《回聲報》閱讀全文](https://www.lesechos.fr/idees-debats/cercle/affaire-mbappe-les-ligues-et-les-clubs-devraient-appliquer-aux-recettes-chinoises-une-decote-pour-risque-politique-comme-le-fait-un-investisseur-dans-un-pays-instable-2260741)
+[在《回聲報》閱讀全文](https://www.lesechos.fr/idees-debats/cercle/affaire-mbappe-les-ligues-et-les-clubs-devraient-appliquer-aux-recettes-chinoises-une-decote-pour-risque-politique-comme-le-fait-un-investisseur-dans-un-pays-instable-2260741)

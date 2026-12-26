@@ -19,4 +19,4 @@ Elle prolonge la Conférence de coopération économique Taïwan-France, organis
 
 La tribune invite Taïwan et la France à dépasser les déclarations de principe : comparer leurs scénarios de demande liés à l'IA et aux semi-conducteurs, échanger sur la planification des réseaux et retenir quelques projets aux résultats mesurables. La coopération irait dans les deux sens, des industriels taïwanais comme Fortune Electric pouvant aussi équiper les réseaux européens.
 
-→ [Lire la tribune sur le Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/09/18/2003864452)
+[Lire la tribune sur le Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/09/18/2003864452)

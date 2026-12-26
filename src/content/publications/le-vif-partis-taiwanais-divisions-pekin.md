@@ -24,4 +24,4 @@ L'article met en lumière le blocage budgétaire sur la défense (le KMT et le T
 
 Mon analyse y est également reprise, notamment sur la rhétorique adoptée par Cheng Li-wun à Pékin et sur l'équilibre à trois variables qui conditionne le statu quo taïwanais depuis 1979 : la capacité de Taïwan à se défendre, la crédibilité de l'engagement américain, et la patience stratégique de Pékin.
 
-→ [Lire l'article sur Le Vif](https://www.levif.be/international/chine-vs-etats-unis-pourquoi-les-divisions-des-partis-taiwanais-sont-une-aubaine-pour-pekin/)
+[Lire l'article sur Le Vif](https://www.levif.be/international/chine-vs-etats-unis-pourquoi-les-divisions-des-partis-taiwanais-sont-une-aubaine-pour-pekin/)

@@ -18,4 +18,4 @@ Le 28 novembre, en même temps que les élections locales, les Taïwanais se pro
 
 L'article relève aussi que le bulletin officiel du référendum ne contient aucun avis des ministères sur ses effets juridiques, une étape dont la loi dispense les consultations d'origine parlementaire. Il s'appuie sur un entretien avec le juriste Su Yen-tu, de l'Academia Sinica, qui doute que la question relève d'un vrai choix de politique publique.
 
-→ [Lire l'article sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/11/21/2003868117)
+[Lire l'article sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/11/21/2003868117)

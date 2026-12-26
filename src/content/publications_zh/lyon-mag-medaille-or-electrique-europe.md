@@ -16,4 +16,4 @@ heroImage: '../../assets/lyon-mag-logo.svg'
 
 我也自己點出兩項限制：歐洲沒有官方的地區排名，因此我以排除法推論；德國的數據也未計入工業自用的發電量，這會縮小差距，但不會抹除差距。最後我提到，大區在提交給電網公共辯論的文件中並未主張這個名次，而支撐這些發電的隆河，仍容易受到氣候變遷影響。
 
-→ [閱讀 Lyon Mag 上的投稿（法文）](https://www.lyonmag.com/article/154070/le-jour-ou-notre-region-est-devenue-la-medaille-d-or-electrique-de-l-europe)
+[閱讀 Lyon Mag 上的投稿（法文）](https://www.lyonmag.com/article/154070/le-jour-ou-notre-region-est-devenue-la-medaille-d-or-electrique-de-l-europe)

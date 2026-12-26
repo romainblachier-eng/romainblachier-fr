@@ -19,4 +19,4 @@ The debate should not be about *whether* to go renewable, but about *how to buil
 
 I also stress that success will not be purely technical: it will depend as much on governance, on training local skills and on community consent as on the technology itself. It is that combination (physical robustness and local ownership) that will make the difference for a small island state.
 
-→ [Read the full op-ed on the Samoa Observer](https://www.samoaobserver.ws/category/op_ed/120503)
+[Read the full op-ed on the Samoa Observer](https://www.samoaobserver.ws/category/op_ed/120503)

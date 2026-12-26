@@ -16,4 +16,4 @@ With Jon Marks, I co-wrote an analysis in **[African Energy](https://www.africa-
 
 The article is available to African Energy subscribers.
 
-→ [Read the article on African Energy (subscribers only)](https://www.africa-energy.com/news-centre/article/eni-fronts-republic-congo-grid-repair-bill-distribution-lease)
+[Read the article on African Energy (subscribers only)](https://www.africa-energy.com/news-centre/article/eni-fronts-republic-congo-grid-repair-bill-distribution-lease)

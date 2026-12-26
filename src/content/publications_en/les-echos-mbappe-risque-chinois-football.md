@@ -22,4 +22,4 @@ Rather than piling up apologies, football can handle this risk through contracts
 
 On the same affair, seen from Taiwan: [my editorial in the Taipei Times](/en/publications/taipei-times/taipei-times-football-europeen-excuses-chine/), 1 November 2026.
 
-→ [Read the op-ed on Les Echos](https://www.lesechos.fr/idees-debats/cercle/affaire-mbappe-les-ligues-et-les-clubs-devraient-appliquer-aux-recettes-chinoises-une-decote-pour-risque-politique-comme-le-fait-un-investisseur-dans-un-pays-instable-2260741)
+[Read the op-ed on Les Echos](https://www.lesechos.fr/idees-debats/cercle/affaire-mbappe-les-ligues-et-les-clubs-devraient-appliquer-aux-recettes-chinoises-une-decote-pour-risque-politique-comme-le-fait-un-investisseur-dans-un-pays-instable-2260741)

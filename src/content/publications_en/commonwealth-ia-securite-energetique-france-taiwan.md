@@ -21,4 +21,4 @@ The op-ed asks how Taiwan's artificial intelligence boom can reinforce the power
 
 I propose trading land, incentives and grid connection for commitments from the developer: paying a share of the substations and lines the project requires, keeping to a firm consumption schedule, installing storage or flexibility on site. I also suggest a French-Taiwanese project in one industrial zone, to measure what storage and flexible consumption preserve during an outage and to publish the results.
 
-→ [Read the op-ed on CommonWealth Magazine](https://english.cw.com.tw/article/article.action?id=5005)
+[Read the op-ed on CommonWealth Magazine](https://english.cw.com.tw/article/article.action?id=5005)

@@ -16,4 +16,4 @@ It deals with a bipartisan bill, the *Taiwan Energy Security and Anti-Embargo Ac
 
 My argument: help that leaves Taiwan hanging on tankers, and on a single ally whose disposition may shift, does not add up to a strategy. What truly protects the island is the electricity it generates for itself, out of a blockade's reach, and that is where the effort should go.
 
-→ [Read the op-ed on the Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/06/25/2003859684)
+[Read the op-ed on the Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/06/25/2003859684)

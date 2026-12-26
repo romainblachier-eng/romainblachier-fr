@@ -16,4 +16,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 報導訪問了清華大學與台灣大學的學者、國防安全研究院的分析員，以及反對小型反應爐的綠色公民行動聯盟。
 
-→ [閱讀 Taipei Times 上的報導](https://www.taipeitimes.com/News/feat/archives/2026/11/18/2003867929)
+[閱讀 Taipei Times 上的報導](https://www.taipeitimes.com/News/feat/archives/2026/11/18/2003867929)

@@ -24,4 +24,4 @@ heroImage: '../../assets/le-vif-logo.svg'
 
 我的分析也被引用，特別是關於鄭麗文在北京所採用的措辭，以及自 1979 年以來維繫台灣現狀的三項變數之間的平衡：台灣自我防衛的能力、美國承諾的可信度，以及北京的戰略耐心。
 
-→ [在 Le Vif 閱讀全文](https://www.levif.be/international/chine-vs-etats-unis-pourquoi-les-divisions-des-partis-taiwanais-sont-une-aubaine-pour-pekin/)
+[在 Le Vif 閱讀全文](https://www.levif.be/international/chine-vs-etats-unis-pourquoi-les-divisions-des-partis-taiwanais-sont-une-aubaine-pour-pekin/)

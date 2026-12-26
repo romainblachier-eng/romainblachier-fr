@@ -16,4 +16,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 我的建議：台電應公布去識別化的併網申請排隊資料，依縣市與變電所區分，把初步申請與確定承諾分開；能源署則應更新 AI 用電需求的估計區間，並說明其假設。是否接受更依賴進口天然氣，仍是政治選擇，但民意代表、地方政府與在地居民將能檢驗背後的計算。
 
-→ [閱讀 Taipei Times 上的報導](https://www.taipeitimes.com/News/feat/archives/2026/08/29/2003863315)
+[閱讀 Taipei Times 上的報導](https://www.taipeitimes.com/News/feat/archives/2026/08/29/2003863315)

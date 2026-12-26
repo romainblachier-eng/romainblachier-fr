@@ -18,7 +18,7 @@ heroImage: ../../assets/energy-infrastructure.jpg
 
 凍漲也拖累能源轉型。面對無法反映化石燃料實際發電成本的管制電價，離岸風電、太陽能與地熱很難找到簽訂購電協議的買家；與此同時，AI 將推高用電需求，電網也需要大量投資。
 
-→ [在天下雜誌閱讀全文](https://english.cw.com.tw/article/article.action?id=4772)
+[在天下雜誌閱讀全文](https://english.cw.com.tw/article/article.action?id=4772)
 
 ---
 

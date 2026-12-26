@@ -16,4 +16,4 @@ The article traces that trajectory (eight Taiwanese companies invited by Bernard
 
 My argument is that the binding constraint is not Beijing's objections to how Taiwan is labelled, but the criteria of French programmers. Language appears nowhere in the stated criteria, yet it filters: favouring work "able to perform in a foreign context" privileges the non-verbal and screens out theatre, which would need translation. The outcome reads as a series of artistic judgements rather than as a filter. I argue that Taiwan's cultural diplomacy would gain from pursuing credibility rather than legitimacy alone, and point to co-production schemes such as the Villa Formose (2023), which allow co-authorship rather than mere display.
 
-→ [Read the article on Taiwan Insight](https://taiwaninsight.org/2026/08/14/twenty-years-of-taiwan-in-avignon-soft-power-on-someone-elses-terms/)
+[Read the article on Taiwan Insight](https://taiwaninsight.org/2026/08/14/twenty-years-of-taiwan-in-avignon-soft-power-on-someone-elses-terms/)

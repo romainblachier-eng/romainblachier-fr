@@ -26,4 +26,4 @@ I propose two methods that can be piloted before they are rolled out nationally:
 
 A handful of contrasting territories and around ten medium-voltage feeders would be enough to start. After six to twelve months, the results would show which interventions work, what they recover and which measures deserve to be extended.
 
-→ [Read the op-ed in Journal du Cameroun (in French)](https://fr.journalducameroun.com/electricite-au-cameroun-deux-solutions-concretes-pour-ameliorer-le-reseau-et-reduire-les-pertes/)
+[Read the op-ed in Journal du Cameroun (in French)](https://fr.journalducameroun.com/electricite-au-cameroun-deux-solutions-concretes-pour-ameliorer-le-reseau-et-reduire-les-pertes/)

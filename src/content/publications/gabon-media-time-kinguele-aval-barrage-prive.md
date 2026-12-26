@@ -16,4 +16,4 @@ La centrale de Kinguélé Aval (35 MW), dont les premiers mégawatts sont attend
 
 J'identifie deux fragilités : la régularité des paiements de l'État au producteur, au moment où la SEEG doit céder la place à deux nouvelles sociétés, et la dépendance d'une centrale au fil de l'eau à la pluviométrie. Je plaide pour que les contrats prévoient un mécanisme garantissant le paiement du producteur, et pour un suivi ouvert au régulateur, aux collectivités et aux usagers, appuyé sur des données publiques.
 
-→ [Lire la tribune sur Gabon Media Time](https://gabonmediatime.com/kinguele-aval-a-quelles-conditions-le-premier-barrage-prive-du-gabon-fera-ecole/)
+[Lire la tribune sur Gabon Media Time](https://gabonmediatime.com/kinguele-aval-a-quelles-conditions-le-premier-barrage-prive-du-gabon-fera-ecole/)

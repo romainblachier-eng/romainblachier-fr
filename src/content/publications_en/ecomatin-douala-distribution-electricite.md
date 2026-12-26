@@ -18,4 +18,4 @@ My argument: Cameroon's economic capital suffers less from a shortage of generat
 
 I put forward three avenues: a common rule for large consumers' requests to connect directly to the transmission grid, with a tariff that makes them share fixed costs, instead of case-by-case decisions; a share of the decisions now taken in Yaoundé handed back to the local level; and industrial self-generation that moves from diesel to rooftop solar and to cogeneration using Logbaba gas. Turning ENEO into SOCADEL addresses the sector's financial health; it adds no capacity to the lines.
 
-→ [Read the op-ed on EcoMatin](https://ecomatin.net/opinions/a-douala-lelectricite-ne-manque-pas-elle-narrive-pas-assez)
+[Read the op-ed on EcoMatin](https://ecomatin.net/opinions/a-douala-lelectricite-ne-manque-pas-elle-narrive-pas-assez)

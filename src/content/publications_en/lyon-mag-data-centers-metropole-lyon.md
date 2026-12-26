@@ -33,4 +33,4 @@ Move from announcements to verifiable commitments: a **public sheet for each pro
 
 Greater Lyon has good reasons to welcome these investments, but not on just any terms: that is how the megawatts behind the cloud can become a genuine local project.
 
-→ [Read the contribution on Lyon Mag](https://www.lyonmag.com/article/153957/data-centers-dans-la-metropole-de-lyon-les-enjeux-derriere-le-nuage)
+[Read the contribution on Lyon Mag](https://www.lyonmag.com/article/153957/data-centers-dans-la-metropole-de-lyon-les-enjeux-derriere-le-nuage)

@@ -16,4 +16,4 @@ Le Gabon s'apprête à scinder la SEEG en deux sociétés d'économie mixte, cha
 
 Je propose donc d'inscrire deux articles dans la loi. Le premier plafonnerait les heures de coupure tolérées chaque année et obligerait l'opérateur à rendre publics ses résultats tous les mois, par commune. Le second permettrait au régulateur, l'ARSEE, de sanctionner financièrement tout dépassement. Le Sénégal sert d'exemple : son régulateur de l'énergie note la Senelec sur la continuité du service et peut lui infliger des pénalités.
 
-→ [Lire la tribune sur Gabonreview](https://www.gabonreview.com/tribune-supprimer-la-seeg-ne-suffira-pas-deux-mesures-a-prendre-pour-reduire-les-coupures/)
+[Lire la tribune sur Gabonreview](https://www.gabonreview.com/tribune-supprimer-la-seeg-ne-suffira-pas-deux-mesures-a-prendre-pour-reduire-les-coupures/)

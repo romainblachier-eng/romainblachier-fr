@@ -16,4 +16,4 @@ I wrote an article in **[African Energy](https://www.africa-energy.com/news-cent
 
 The article is available to African Energy subscribers.
 
-→ [Read the article on African Energy (subscribers only)](https://www.africa-energy.com/news-centre/article/equatorial-guinea-questions-over-vast-new-renewable-plant)
+[Read the article on African Energy (subscribers only)](https://www.africa-energy.com/news-centre/article/equatorial-guinea-questions-over-vast-new-renewable-plant)

@@ -26,4 +26,4 @@ The line I defend in the piece: an **empowered cross-agency body** (with real fi
 
 Japan, through its **JOGMEC** agency, knows how to absorb upfront risk. And yet geothermal still supplies only **0.3% of its electricity**, held back by local opposition. The lesson is clear: institutional capacity is necessary, but it is not sufficient. Without sustained political will and coordination held over time (across changes of government), even the soundest framework stays on paper.
 
-→ [Read the article on the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/06/16/2003859166)
+[Read the article on the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/06/16/2003859166)

@@ -17,4 +17,4 @@ heroImage: '../../assets/lyon-mag-logo.svg'
 
 我主要關注的是權責如何劃分。里昂市、里昂都會區與大區既不決定隆河水溫，也不決定反應爐的可用率，這些屬於核安主管機關、EDF、RTE 與國家的權限；但它們仍握有從建築翻新到氣候計畫等槓桿，評價它們也應以此為準。我的結論是：主要由化石燃料造成的暖化，同時削弱了核電與水力發電，這更是擺脫化石燃料的理由。
 
-→ [在《Lyon Mag》閱讀全文](https://www.lyonmag.com/article/153698/quand-le-rhone-devient-trop-chaud-pour-le-nucleaire)
+[在《Lyon Mag》閱讀全文](https://www.lyonmag.com/article/153698/quand-le-rhone-devient-trop-chaud-pour-le-nucleaire)

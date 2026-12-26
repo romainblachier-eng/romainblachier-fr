@@ -32,4 +32,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 成敗不能只以宣布的噸數或實驗室純度衡量，而要看是否具備**穩定原料、明確買家、實際合約，以及能以合理價格持續交貨的能力**。未來試量產線真正需要建立的，正是這種產業連續性。
 
-→ [在 Taipei Times 閱讀全文](https://www.taipeitimes.com/News/feat/archives/2026/09/19/2003864519)
+[在 Taipei Times 閱讀全文](https://www.taipeitimes.com/News/feat/archives/2026/09/19/2003864519)

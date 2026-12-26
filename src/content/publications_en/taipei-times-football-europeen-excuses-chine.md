@@ -18,4 +18,4 @@ The piece starts from a video in which Kylian Mbappé laughs at a meme that port
 
 My proposal: Taiwan cannot afford to buy clubs’ courage, but it can ease what that courage costs them. Its representative offices in Europe could open ten years of documented cases to players’ unions such as FIFPRO, and a Taiwanese brand that took on as its ambassador a player who had laughed at a Mao meme would make more friends in Europe than any tourism campaign.
 
-→ [Read the editorial in the Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/11/01/2003866936)
+[Read the editorial in the Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/11/01/2003866936)

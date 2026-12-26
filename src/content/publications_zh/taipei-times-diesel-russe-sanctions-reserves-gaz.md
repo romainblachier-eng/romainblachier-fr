@@ -16,4 +16,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 我建議把法定的 14 天液化天然氣存量視為最低門檻，以國家預算設立戰略天然氣儲備，並加快台電的電網韌性計畫。台北也應與歐洲的天然氣儲存業者和電網營運商建立聯繫，因為歐洲已大幅降低對俄羅斯天然氣的依賴。今年 8 月，我曾為 [CEIAS](/zh/publications/ceias/ceias-europe-chip-de-risking-energie/) 撰文指出，歐洲的晶片仰賴台灣的電網。
 
-→ [在台北時報閱讀專欄全文](https://www.taipeitimes.com/News/editorials/archives/2026/10/21/2003866326)
+[在台北時報閱讀專欄全文](https://www.taipeitimes.com/News/editorials/archives/2026/10/21/2003866326)

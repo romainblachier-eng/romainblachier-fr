@@ -18,4 +18,4 @@ The piece maps the structural bottlenecks holding back this baseload resource: r
 
 The article draws on interviews with key players in the sector: **Baseload Capital / Baseload Power**, **FengYeu Green Energy** (Lin Po-keng), and **Bernard Sanjuan**, a geothermal specialist from the French Geological Survey (BRGM), and concludes that the government must share early-stage exploration risk in order to attract private capital.
 
-→ [Read the article on Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/04/17/2003855742)
+[Read the article on Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/04/17/2003855742)

@@ -18,4 +18,4 @@ Taïwan envisage des petits réacteurs modulaires et des microréacteurs, alors 
 
 L'enquête donne la parole à des universitaires de Tsing Hua et de l'Université nationale de Taïwan, à une analyste de l'Institute for National Defense and Security Research et à l'Alliance d'action des citoyens verts, opposée à ces réacteurs.
 
-→ [Lire l'enquête sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/11/18/2003867929)
+[Lire l'enquête sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/11/18/2003867929)

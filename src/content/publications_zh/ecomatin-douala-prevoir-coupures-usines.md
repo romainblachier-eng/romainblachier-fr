@@ -31,4 +31,4 @@ ARSEL 將制定兩種標準合約，採用共同規則。首批參與者應是�
 
 這些措施不能取代新的線路或已承諾的接入工程，但能在施工期間先行改善：**讓工廠更容易規劃生產，並為現有電網騰出容量**。
 
-→ [在《EcoMatin》閱讀法文全文](https://ecomatin.net/opinions/a-douala-les-usines-devraient-connaitre-la-veille-lheure-de-la-coupure)
+[在《EcoMatin》閱讀法文全文](https://ecomatin.net/opinions/a-douala-les-usines-devraient-connaitre-la-veille-lheure-de-la-coupure)

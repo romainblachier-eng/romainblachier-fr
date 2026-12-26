@@ -22,4 +22,4 @@ pubDate: 2026-09-09T07:00:00.000Z
 
 ---
 
-→ [在《Défis Actuels》閱讀全文](https://www.newsducamer.com/reforme-tarifaire-electricite-cameroun/)
+[在《Défis Actuels》閱讀全文](https://www.newsducamer.com/reforme-tarifaire-electricite-cameroun/)

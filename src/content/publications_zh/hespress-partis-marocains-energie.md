@@ -20,4 +20,4 @@ heroImage: '../../assets/hespress-logo.jpg'
 
 但利害關係非常具體：預定 2027 年 3 月 1 日上路的電價改革，目標是讓價格貼近真實成本；海水淡化計畫完成後將耗用全國約 15% 的用電；而每度電的價格，直接影響工業投資的取捨。我提出三個國會可以著力之處：在電價方法學生效之前、而非之後展開辯論；為施行細則的公布設定最長期限；並在簽署前審查跨國電網互聯協議。
 
-→ [在 Hespress 閱讀全文（法文）](https://fr.hespress.com/484689-pourquoi-les-partis-marocains-ne-parlent-ils-pas-denergie.html)
+[在 Hespress 閱讀全文（法文）](https://fr.hespress.com/484689-pourquoi-les-partis-marocains-ne-parlent-ils-pas-denergie.html)

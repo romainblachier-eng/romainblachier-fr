@@ -20,4 +20,4 @@ Et pourtant l'énergie est absente de la campagne qui s'ouvre le 10 septembre. J
 
 L'enjeu est pourtant très concret : la refonte de la grille tarifaire prévue au 1er mars 2027 doit rapprocher les prix des coûts réels, le programme de dessalement absorbera à terme environ 15 % de la consommation électrique du pays, et le prix du kilowattheure pèse sur les arbitrages industriels. Je propose trois points d'appui pour le Parlement : discuter du mode de calcul des tarifs avant son entrée en vigueur, imposer un délai maximum de publication des décrets d'application, et examiner les accords d'interconnexion avant signature.
 
-→ [Lire la tribune sur Hespress](https://fr.hespress.com/484689-pourquoi-les-partis-marocains-ne-parlent-ils-pas-denergie.html)
+[Lire la tribune sur Hespress](https://fr.hespress.com/484689-pourquoi-les-partis-marocains-ne-parlent-ils-pas-denergie.html)

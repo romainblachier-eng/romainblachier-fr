@@ -22,4 +22,4 @@ Results would be published every quarter, using a method set by the regulator AR
 
 ---
 
-→ [Read the op-ed on Défis Actuels](https://www.newsducamer.com/reforme-tarifaire-electricite-cameroun/)
+[Read the op-ed on Défis Actuels](https://www.newsducamer.com/reforme-tarifaire-electricite-cameroun/)

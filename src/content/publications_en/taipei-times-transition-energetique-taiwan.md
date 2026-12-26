@@ -24,4 +24,4 @@ This is the first installment of a two-part series. The second will be published
 
 The article draws on field research and analysis by scholars published in **Taiwan Insight**, as well as insights from Taiwanese actors working in the geothermal sector. Many thanks to the Taipei Times Features desk.
 
-→ [Read the article on the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/05/27/2003858036)
+[Read the article on the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/05/27/2003858036)

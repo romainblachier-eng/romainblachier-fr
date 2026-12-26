@@ -40,7 +40,7 @@ heroImage: ../../assets/udn-taiwan-energy-newspaper.jpg
 
 這是一場台灣的辯論，也是一個普世的問題。
 
-→ [在《聯合報》閱讀全文](https://udn.com/news/story/7339/9549010)
+[在《聯合報》閱讀全文](https://udn.com/news/story/7339/9549010)
 
 ---
 

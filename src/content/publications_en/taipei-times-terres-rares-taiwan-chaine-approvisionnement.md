@@ -35,4 +35,4 @@ Kristy Hsu (徐遵慈), of the Chung-Hua Institution for Economic Research, prop
 
 Success will not be measured only in announced tonnage or laboratory purity. It will depend on **contracts, available feedstock, identified buyers and repeat deliveries at the right price**. Building that industrial continuity is the practical task for the future pilot line.
 
-→ [Read the feature in the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/09/19/2003864519)
+[Read the feature in the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/09/19/2003864519)

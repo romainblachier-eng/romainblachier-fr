@@ -46,7 +46,7 @@ Mais aucune de ces étapes ne tiendra sans l'essentiel : des **politiques énerg
 
 C'est un débat taïwanais. C'est aussi une question universelle.
 
-→ [Lire la tribune sur le 聯合報 (United Daily News)](https://udn.com/news/story/7339/9549010)
+[Lire la tribune sur le 聯合報 (United Daily News)](https://udn.com/news/story/7339/9549010)
 
 ---
 

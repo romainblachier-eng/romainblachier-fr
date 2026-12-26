@@ -18,4 +18,4 @@ Le 24 septembre, la Commission de sûreté nucléaire (核安會) a approuvé le
 
 Ma proposition : trancher avant qu'un juge ne le fasse. Le ministère peut clarifier l'article 29 de ces critères ; la Commission peut, en vertu de ses propres règles d'examen, réclamer des rapports environnementaux. Les années d'inspection laissent le temps d'agir, et les opposants au redémarrage disposeraient d'une procédure où se faire entendre.
 
-→ [Lire l'analyse sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/10/13/2003865856)
+[Lire l'analyse sur le Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/10/13/2003865856)

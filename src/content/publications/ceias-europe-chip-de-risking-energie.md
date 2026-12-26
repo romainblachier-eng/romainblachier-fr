@@ -19,4 +19,4 @@ L'Europe sait qu'elle dépend de Taïwan pour l'essentiel des puces les plus ava
 
 Le danger tient moins au blocus qu'à un étranglement progressif : raccordements refusés, extensions repoussées, tarifs industriels en hausse, de quoi ralentir la production dont l'Europe a besoin et renchérir chaque puce importée. Je propose quatre mesures : ajouter des indicateurs électriques taïwanais à la veille prévue par le Chips Act 2.0, voir dans la coopération énergétique avec Taïwan une assurance pour l'approvisionnement en puces, éprouver les plans industriels européens face à une Taïwan bridée par son électricité, et inscrire l'énergie au dialogue économique entre l'UE et Taïwan.
 
-→ [Lire l'analyse sur le site du CEIAS](https://ceias.eu/europes-chip-de-risking-has-no-energy-chapter/)
+[Lire l'analyse sur le site du CEIAS](https://ceias.eu/europes-chip-de-risking-has-no-energy-chapter/)

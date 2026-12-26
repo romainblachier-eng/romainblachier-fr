@@ -19,4 +19,4 @@ Le texte part d'une vidéo où Kylian Mbappé rit devant un mème qui le représ
 
 Ma proposition : Taïwan n'a pas les moyens d'acheter le courage des clubs, mais elle peut alléger ce qu'il leur coûte. Ses bureaux de représentation en Europe pourraient ouvrir dix ans de cas documentés aux syndicats de joueurs comme la FIFPRO, et une marque taïwanaise qui prendrait pour égérie un joueur ayant ri d'un mème sur Mao se ferait plus d'amis en Europe qu'avec une campagne touristique.
 
-→ [Lire l'éditorial sur le Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/11/01/2003866936)
+[Lire l'éditorial sur le Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/11/01/2003866936)

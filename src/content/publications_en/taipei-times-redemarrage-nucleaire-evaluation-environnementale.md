@@ -18,4 +18,4 @@ On 24 September, the Nuclear Safety Commission (核安會) approved the plan Tai
 
 My proposal: settle the matter before a judge does. The ministry can clarify Article 29 of those criteria; the commission can use its own review rules to request environmental reports. The years of inspection leave time to act, and opponents of the restart would gain a procedure in which to be heard.
 
-→ [Read the analysis in the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/10/13/2003865856)
+[Read the analysis in the Taipei Times](https://www.taipeitimes.com/News/feat/archives/2026/10/13/2003865856)

@@ -14,4 +14,4 @@ heroImage: '../../assets/france-inter-un-jour-dans-le-monde.webp'
 
 節目討論的問題是：車諾比事故四十年後，哪些國家重新押注核電？
 
-→ [於 France Inter 收聽節目](https://www.radiofrance.fr/franceinter/podcasts/l-invite-d-un-jour-dans-le-monde/l-invite-d-un-jour-dans-le-monde-du-mercredi-09-decembre-2026-1323373)（16 分鐘，法語）
+[於 France Inter 收聽節目](https://www.radiofrance.fr/franceinter/podcasts/l-invite-d-un-jour-dans-le-monde/l-invite-d-un-jour-dans-le-monde-du-mercredi-09-decembre-2026-1323373)（16 分鐘，法語）

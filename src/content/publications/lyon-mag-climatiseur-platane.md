@@ -21,4 +21,4 @@ Je les lis à l'aide de la science politique. Michael Bauer et ses collègues cl
 
 Ma conclusion est institutionnelle. Une étude parue dans *Climate Policy*, qui compare le Danemark au Royaume-Uni, présente deux moyens de rendre crédibles des engagements de long terme ; les métropoles françaises, Lyon comprise, n'en appliquent aucun, si bien qu'une nouvelle majorité n'est pas liée par les choix de la précédente. Le platane promis n'aurait donné de l'ombre que vers 2045.
 
-→ [Lire la tribune dans Lyon Mag](https://www.lyonmag.com/article/153266/le-climatiseur-et-le-platane)
+[Lire la tribune dans Lyon Mag](https://www.lyonmag.com/article/153266/le-climatiseur-et-le-platane)

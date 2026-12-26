@@ -25,4 +25,4 @@ heroImage: ../../assets/energy-infrastructure.jpg
 
 最後，電網仍是薄弱環節：RTE 預計至 2030 年將在區內投入超過 15 億歐元，以配合這場轉型。
 
-→ [在 Lyon Mag 閱讀文章全文](https://www.lyonmag.com/article/152699/canicule-en-auvergne-rhone-alpes-le-vrai-defi-n-est-plus-de-produire-propre-mais-de-basculer-les-usages)
+[在 Lyon Mag 閱讀文章全文](https://www.lyonmag.com/article/152699/canicule-en-auvergne-rhone-alpes-le-vrai-defi-n-est-plus-de-produire-propre-mais-de-basculer-les-usages)

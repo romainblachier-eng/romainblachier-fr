@@ -20,4 +20,4 @@ I support this exchange. Until now, the works travelled from France to Taipei; i
 
 On a related subject: [my article on twenty years of Taiwanese presence at the Avignon Off](/en/publications/taiwan-insight/taiwan-insight-avignon-soft-power/) (14 August 2026).
 
-→ [Read the article on No Man Is An Island](https://nomanisanis.land/no-name-no-call/)
+[Read the article on No Man Is An Island](https://nomanisanis.land/no-name-no-call/)

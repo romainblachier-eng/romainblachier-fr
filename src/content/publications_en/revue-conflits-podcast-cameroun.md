@@ -15,6 +15,6 @@ Jean-Baptiste Noé interviewed me about Cameroon for the **Revue Conflits** podc
 
 Cameroon wants to become a major energy producer in Central Africa and to have enough electricity to develop its industry. The programme also covers the situation in the English-speaking regions and in the north.
 
-→ [Watch the programme on YouTube](https://www.youtube.com/watch?v=EsK0dbiTRqs) (43 min, in French)
+[Watch the programme on YouTube](https://www.youtube.com/watch?v=EsK0dbiTRqs) (43 min, in French)
 
-→ [Listen to the audio version on the Revue Conflits website](https://www.revueconflits.com/podcast-cameroun-les-defis-dun-pays-africain/) (in French)
+[Listen to the audio version on the Revue Conflits website](https://www.revueconflits.com/podcast-cameroun-les-defis-dun-pays-africain/) (in French)

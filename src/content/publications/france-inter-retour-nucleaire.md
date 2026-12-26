@@ -14,4 +14,4 @@ J'étais l'invité de Fabienne Sintes dans **« Un jour dans le monde »** sur F
 
 La question posée : quarante ans après Tchernobyl, quels pays misent à nouveau sur le nucléaire ?
 
-→ [Écouter l'émission sur France Inter](https://www.radiofrance.fr/franceinter/podcasts/l-invite-d-un-jour-dans-le-monde/l-invite-d-un-jour-dans-le-monde-du-mercredi-09-decembre-2026-1323373) (16 min)
+[Écouter l'émission sur France Inter](https://www.radiofrance.fr/franceinter/podcasts/l-invite-d-un-jour-dans-le-monde/l-invite-d-un-jour-dans-le-monde-du-mercredi-09-decembre-2026-1323373) (16 min)

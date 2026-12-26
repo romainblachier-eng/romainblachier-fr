@@ -17,4 +17,4 @@ heroImage: '../../assets/lyon-mag-logo.svg'
 
 最後，文章指出一種政治偏差，夏季里昂噴水池的爭議正是例證：被避免的故障永遠不會被看見，而延後維護卻能立刻省下預算，把帳單留給之後的任期。我的結論是：施工組織不良固然該批評，但沒有任何修繕才更令人憂心。
 
-→ [在 Lyon Mag 閱讀專欄全文](https://www.lyonmag.com/article/153382/en-chantier-nous-ralons-contre-ce-qui-empeche-la-ville-de-tomber-en-panne)
+[在 Lyon Mag 閱讀專欄全文](https://www.lyonmag.com/article/153382/en-chantier-nous-ralons-contre-ce-qui-empeche-la-ville-de-tomber-en-panne)

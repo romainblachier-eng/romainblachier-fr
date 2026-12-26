@@ -32,4 +32,4 @@ L'ARSEL établirait deux contrats types, avec des règles communes. Les premiers
 
 Ces mesures ne remplacent ni les nouvelles lignes ni les raccordements promis. Elles permettraient d'agir en attendant les travaux : **donner de la visibilité aux usines et libérer de la capacité sur le réseau existant**.
 
-→ [Lire la tribune sur EcoMatin](https://ecomatin.net/opinions/a-douala-les-usines-devraient-connaitre-la-veille-lheure-de-la-coupure)
+[Lire la tribune sur EcoMatin](https://ecomatin.net/opinions/a-douala-les-usines-devraient-connaitre-la-veille-lheure-de-la-coupure)

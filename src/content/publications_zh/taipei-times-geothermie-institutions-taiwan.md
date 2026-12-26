@@ -26,4 +26,4 @@ heroImage: '../../assets/taipei-times-logo.gif'
 
 日本透過 **JOGMEC** 機構，懂得吸收前期風險。然而地熱至今仍只供應其 **0.3% 的電力**，受制於地方的反對。教訓很清楚：制度能力是必要的，但並不充分。若缺乏持續的政治意志、缺乏跨越政黨輪替而長期維持的協調，再穩固的架構也只是一紙空文。
 
-→ [在台北時報閱讀全文](https://www.taipeitimes.com/News/feat/archives/2026/06/16/2003859166)
+[在台北時報閱讀全文](https://www.taipeitimes.com/News/feat/archives/2026/06/16/2003859166)

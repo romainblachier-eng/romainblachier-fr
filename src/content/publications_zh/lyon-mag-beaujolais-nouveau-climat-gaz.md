@@ -16,4 +16,4 @@ heroImage: '../../assets/lyon-mag-logo.svg'
 
 最後是能源。玻璃廠的熔爐主要以天然氣加熱，而天然氣批發價在 10 月中旬回到 2022 年以來未見的水準：連酒瓶本身都變貴了。薄酒萊因此既是環境議題，也是能源議題。
 
-→ [在《Lyon Mag》閱讀全文](https://www.lyonmag.com/article/155087/beaujolais-nouveau-entre-rechauffement-climatique-prix-du-gaz-et-changements-d-habitudes)
+[在《Lyon Mag》閱讀全文](https://www.lyonmag.com/article/155087/beaujolais-nouveau-entre-rechauffement-climatique-prix-du-gaz-et-changements-d-habitudes)

@@ -15,4 +15,4 @@ pubDate: 2026-11-16T18:25:12.000Z
 
 碼頭可以使用公共電網，也可以直接向剛果發電廠（Centrale électrique du Congo）購電：2023 年 10 月的一項部令允許符合資格的用戶這樣做。直接供電能保護碼頭，但鄰近的運輸業者與倉庫仍會受停電影響。我建議把港區納入 E2C 的績效合約，為每一條中壓線路計算供電連續性指標，並每年向企業說明結果。如果必須為碼頭強化變電站或線路，也可以依整個港區的需求來設計容量。
 
-→ [在 UNICONGO 網站閱讀法文全文](https://www.unicongo.cg/mole-est-le-port-tout-electrique-se-prepare-aussi-sur-le-reseau/)
+[在 UNICONGO 網站閱讀法文全文](https://www.unicongo.cg/mole-est-le-port-tout-electrique-se-prepare-aussi-sur-le-reseau/)

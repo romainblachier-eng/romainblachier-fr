@@ -19,4 +19,4 @@ Point de départ : selon Santé publique France, la canicule du 17 juin au 2 jui
 
 Je montre ensuite que les règles publiques creusent l'écart. MaPrimeRénov' aide la pompe à chaleur air-eau, pas sa jumelle air-air hors rénovation d'ampleur ; la TVA réduite ne vaut que pour les appareils fixes posés par une entreprise, alors que le climatiseur mobile, seule option d'un locataire sans travaux et appareil le plus gourmand, reste à 20 %. Enfin, personne ne pilote la question : six vice-présidences de la Métropole touchent à la chaleur sans qu'aucune en ait la charge, et la Ville, dont l'urbanisme et l'habitat relèvent de la Métropole depuis 2015, a peu de leviers sur les logements privés existants.
 
-→ [Lire l'enquête dans Lyon Mag](https://www.lyonmag.com/article/153513/la-clim-est-une-machine-son-acces-est-une-politique)
+[Lire l'enquête dans Lyon Mag](https://www.lyonmag.com/article/153513/la-clim-est-une-machine-son-acces-est-une-politique)

@@ -16,4 +16,4 @@ I start from Kinsuka-Pêcheur, a neighbourhood in the commune of Ngaliema, where
 
 My proposal: a market cold room, run by a cooperative of women and men vendors who rent space in it by the day, and kept running by solar panels during outages. For SNEL, it would be a single customer, simple to connect. There are precedents in Nigeria, with ColdHubs, and in Goma, with a solar mini-grid. Congolese law allows it: the Constitution leaves the exploitation of non-nuclear energy to the provinces, Kinshasa among them, as I noted in my [paper for the Fondation Jean-Jaurès](/en/publications/jean-jaures/jean-jaures-electricite-afrique-centrale/). Finally, the idea fits the country programming framework signed on 7 October 2026 by the DRC and the FAO, which aims to make the country less dependent on food imports.
 
-→ [Read the op-ed in Cœur d'Afrique](https://coeurdafrique.net/article/une-chambre-froide-peut-changer-l-economie-d-un-territoire)
+[Read the op-ed in Cœur d'Afrique](https://coeurdafrique.net/article/une-chambre-froide-peut-changer-l-economie-d-un-territoire)

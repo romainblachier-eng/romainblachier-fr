@@ -16,4 +16,4 @@ Elle porte sur un projet de loi bipartisan, le *Taiwan Energy Security and Anti-
 
 Ma thèse : une aide qui laisse Taïwan suspendue aux tankers, et à un seul allié dont les dispositions peuvent changer, ne fait pas une stratégie. Ce qui protège vraiment l'île, c'est l'électricité qu'elle produit elle-même, hors d'atteinte d'un blocus, et c'est là que devrait porter l'effort.
 
-→ [Lire la tribune sur le Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/06/25/2003859684)
+[Lire la tribune sur le Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/06/25/2003859684)

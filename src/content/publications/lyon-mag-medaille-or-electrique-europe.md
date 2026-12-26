@@ -19,4 +19,4 @@ J'y établis qu'Auvergne-Rhône-Alpes est, depuis 2023, la région d'Europe qui 
 
 Je pose moi-même deux limites : faute de classement européen officiel, je raisonne par élimination, et les chiffres allemands laissent de côté l'électricité que l'industrie produit pour ses propres besoins, ce qui réduit l'écart sans l'effacer. Je note enfin que la Région ne revendique pas ce rang dans le texte versé au débat public sur le réseau, et que le Rhône, sur lequel repose cette production, reste vulnérable au changement climatique.
 
-→ [Lire la contribution sur Lyon Mag](https://www.lyonmag.com/article/154070/le-jour-ou-notre-region-est-devenue-la-medaille-d-or-electrique-de-l-europe)
+[Lire la contribution sur Lyon Mag](https://www.lyonmag.com/article/154070/le-jour-ou-notre-region-est-devenue-la-medaille-d-or-electrique-de-l-europe)

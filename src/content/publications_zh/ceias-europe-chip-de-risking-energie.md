@@ -16,4 +16,4 @@ heroImage: '../../assets/ceias-logo.svg'
 
 真正的危險不在封鎖，而在逐步收緊：併網遭拒、擴廠延後、工業電價上漲，足以拖慢歐洲所需的產能，並讓每一片進口晶片變得更貴。我提出四項措施：在《晶片法案 2.0》規劃的監測中加入台灣電力指標；把與台灣的能源合作當作歐洲晶片供應的避險；以電力吃緊的台灣為情境檢驗歐洲產業規劃；並把能源列入歐盟與台灣經濟對話的議程。
 
-→ [閱讀 CEIAS 網站上的分析](https://ceias.eu/europes-chip-de-risking-has-no-energy-chapter/)
+[閱讀 CEIAS 網站上的分析](https://ceias.eu/europes-chip-de-risking-has-no-energy-chapter/)

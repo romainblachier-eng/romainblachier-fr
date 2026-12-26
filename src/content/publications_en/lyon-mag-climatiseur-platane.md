@@ -21,4 +21,4 @@ I read them with the help of political science. Michael Bauer and his colleagues
 
 My conclusion is institutional. A study published in *Climate Policy*, comparing Denmark with the United Kingdom, sets out two ways of making long-term commitments credible; French metropolitan areas, Lyon included, apply neither, so a new majority is not bound by the choices of the previous one. The promised plane tree would only have given shade around 2045.
 
-→ [Read the op-ed in Lyon Mag](https://www.lyonmag.com/article/153266/le-climatiseur-et-le-platane)
+[Read the op-ed in Lyon Mag](https://www.lyonmag.com/article/153266/le-climatiseur-et-le-platane)

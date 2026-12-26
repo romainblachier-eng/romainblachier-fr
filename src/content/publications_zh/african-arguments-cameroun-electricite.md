@@ -18,7 +18,7 @@ heroImage: '../../assets/african-arguments-logo.svg'
 
 分析聚焦於該電力行業的近期轉變（Eneo再國有化為Socadel、電費改革、營運商與公共機構之間的緊張關係）以及制約輸配電的系統性弱點：老化的電網、長期投資不足，以及中央與地方行為者之間分散的治理結構。
 
-→ [前往African Arguments閱讀完整文章](https://africanarguments.org/2026/08/cameroon-has-the-power-it-cannot-deliver-it/)
+[前往African Arguments閱讀完整文章](https://africanarguments.org/2026/08/cameroon-has-the-power-it-cannot-deliver-it/)
 
 ---
 

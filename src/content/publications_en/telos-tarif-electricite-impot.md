@@ -18,4 +18,4 @@ I propose starting with the grid connection of offshore wind farms, some €37 b
 
 ![Cover of the carousel presenting the article, with a photo of Romain Blachier (photo: Mark Holdefehr)](../../assets/telos-tarif-electricite-carrousel.jpg)
 
-→ [Read the article on Telos](https://www.telos-eu.com/fr/economie/electricite-garder-le-tarif-bas-et-le-financer-par-limpot.html)
+[Read the article on Telos](https://www.telos-eu.com/fr/economie/electricite-garder-le-tarif-bas-et-le-financer-par-limpot.html)

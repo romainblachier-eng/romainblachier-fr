@@ -27,7 +27,7 @@ heroImage: ../../assets/liberty-times-geothermie-eolien-hero.svg
 
 我的論點很直接：台灣的能源安全，應建立在本地自產的電力之上（來自地底與外海），而非永遠需要進口的燃料。
 
-→ [在《自由時報》閱讀全文](https://talk.ltn.com.tw/article/breakingnews/5479391)
+[在《自由時報》閱讀全文](https://talk.ltn.com.tw/article/breakingnews/5479391)
 
 ---
 

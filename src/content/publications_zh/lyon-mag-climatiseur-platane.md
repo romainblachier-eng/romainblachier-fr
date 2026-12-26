@@ -20,4 +20,4 @@ heroImage: '../../assets/lyon-mag-logo.svg'
 
 我的結論落在制度層面。《Climate Policy》期刊一篇比較丹麥與英國的研究，提出了讓長期承諾具有可信度的兩種方法；法國各大都會區，包括里昂在內，兩者都沒有採行，因此新的多數派不受前任選擇的約束。原本承諾的法國梧桐，要到 2045 年前後才會帶來遮蔭。
 
-→ [在 Lyon Mag 閱讀專欄全文](https://www.lyonmag.com/article/153266/le-climatiseur-et-le-platane)
+[在 Lyon Mag 閱讀專欄全文](https://www.lyonmag.com/article/153266/le-climatiseur-et-le-platane)

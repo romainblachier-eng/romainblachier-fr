@@ -15,4 +15,4 @@ In Pointe-Noire, Congo Terminal is due to open a 750-metre quay in the first hal
 
 The terminal can use the public grid or buy its power directly from the Centrale électrique du Congo, as an October 2023 order allows eligible customers to do. A direct supply would protect the quay, but neighbouring hauliers and warehouses would remain exposed to power cuts. I propose bringing the port area into E2C's performance contract, with a continuity indicator calculated for each medium-voltage line and presented to businesses every year. If a substation or a line has to be reinforced for the terminal, it can be sized for the whole area.
 
-→ [Read the analysis on the UNICONGO website (in French)](https://www.unicongo.cg/mole-est-le-port-tout-electrique-se-prepare-aussi-sur-le-reseau/)
+[Read the analysis on the UNICONGO website (in French)](https://www.unicongo.cg/mole-est-le-port-tout-electrique-se-prepare-aussi-sur-le-reseau/)

@@ -20,4 +20,4 @@ Hence two proposals: make the non-oil primary balance, which the Ministry of Fin
 
 **EcoMatin**, a Cameroonian business news outlet, covers business, banking, finance, public policy, mining and energy in Cameroon and the CEMAC zone, online, through a morning newsletter and in a magazine sold at newsstands; its Opinions section runs op-eds by experts. I had already published two pieces there on electricity in Douala, in [August](/en/publications/ecomatin/ecomatin-douala-distribution-electricite/) and [October 2026](/en/publications/ecomatin/ecomatin-douala-prevoir-coupures-usines/).
 
-→ [Read the op-ed on EcoMatin (in French)](https://ecomatin.net/opinions/le-cameroun-est-il-encore-un-pays-de-petroliers)
+[Read the op-ed on EcoMatin (in French)](https://ecomatin.net/opinions/le-cameroun-est-il-encore-un-pays-de-petroliers)
