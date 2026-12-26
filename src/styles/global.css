@@ -44,7 +44,7 @@
 }
 
 /* Le bordeaux disparaît sur le bleu nuit : version éclaircie sur les blocs sombres. */
-.contact-section, .hp-stats, .page-cta { --spark: #e08a9f }
+.contact-section, .page-cta { --spark: #e08a9f }
 
 /* Traditional Chinese: keep Latin elegant, render CJK glyphs with Noto Sans TC. */
 html[lang="zh-Hant"] {
@@ -456,18 +456,6 @@ p { text-wrap: pretty }
 	margin-bottom: .6rem;
 	overflow-wrap: anywhere;
 }
-.contact-cv {
-	margin-top: 1.5rem;
-	padding-top: 1rem;
-	border-top: 1px solid rgba(255,255,255,.12);
-}
-.contact-cv a {
-	font-size: .88rem;
-	color: rgba(255,255,255,.65);
-	text-decoration: none;
-}
-.contact-cv a:hover { color: #fff }
-
 .contact-form {
 	display: flex;
 	flex-direction: column;

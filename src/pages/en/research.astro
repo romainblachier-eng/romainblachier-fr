@@ -1,5 +1,6 @@
 ---
 import Page from '../../layouts/Page.astro';
+import { cairnUrl, halUrl } from '../../data/profile';
 ---
 
 <Page
@@ -61,7 +62,7 @@ import Page from '../../layouts/Page.astro';
 </div>
 </section>
 
-<section class="ip-sec">
+<section class="ip-sec" id="conferences">
 <h2>Lectures and series (selection)</h2>
 <div class="ip-sec-body">
 <div class="ip-cards">
@@ -76,7 +77,7 @@ import Page from '../../layouts/Page.astro';
 	<li>28th France–Taiwan Economic Cooperation Conference (MEDEF International, CIECA), Paris, 10 September 2026: "Energy security and geopolitics".</li>
 	<li>Cameroon Institute of International Relations (IRIC, University of Yaoundé II), 29 July 2026: "The geopolitics of electricity in Central Africa: sovereignty, regulation and interconnections".</li>
 	<li>Conference on Taiwan at the French National Assembly, November 2024.</li>
-	<li>FNSER-Condorcet conferences (Blois, 2023 and 2024).</li>
+	<li>FNESR-Condorcet conferences (Blois, 2023 and 2024).</li>
 	</ul>
 </div>
 
@@ -87,7 +88,7 @@ import Page from '../../layouts/Page.astro';
 
 <div class="hp-feature ip-card">
 	<h3>Université Ouverte de la Duchère</h3>
-	<p>Monthly public lecture series I founded within the Lyon La Duchère football club, in partnership with Ciné Duchère. The concept: each month, a guest — academic, artist, intellectual — addresses residents of the working-class Duchère neighbourhood in Lyon, followed by a discussion and a film screening.</p>
+	<p>Monthly public lecture series I founded within the Lyon La Duchère football club, in partnership with Ciné Duchère. The concept: each month, a guest (academic, artist or intellectual) addresses residents of the working-class Duchère neighbourhood in Lyon, followed by a discussion and a film screening.</p>
 	<p>Inaugurated in November 2022 with mathematician Cédric Villani. Past guests include Catou Faust (EM Lyon Business School). The series combines academic rigour with grassroots engagement, as an exercise in democratising knowledge.</p>
 </div>
 
@@ -117,7 +118,7 @@ import Page from '../../layouts/Page.astro';
 <div class="ip-sec-body">
 <ul>
 <li>Associate fellow, Fondation Jean-Jaurès. Civil society member, CSR Platform (France Stratégie).</li>
-<li><a href="https://orcid.org/0009-0008-3178-1600" rel="me noopener" target="_blank">ORCID 0009-0008-3178-1600</a> · <a href="https://sciencespo.academia.edu/RomainBlachier" rel="me noopener" target="_blank">Academia</a></li>
+<li>Identifiers: <a href="https://orcid.org/0009-0008-3178-1600" rel="me noopener" target="_blank">ORCID 0009-0008-3178-1600</a>, <a href={halUrl} rel="me noopener" target="_blank">HAL</a>, <a href={cairnUrl} rel="me noopener" target="_blank">Cairn</a>.</li>
 </ul>
 </div>
 </section>

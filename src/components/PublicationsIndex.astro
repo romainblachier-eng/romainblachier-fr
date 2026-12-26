@@ -1,11 +1,13 @@
 ---
 // Filtre par média et liste des publications, partagés par /publications, /en/publications
 // et /zh/publications. Le titre et le texte d'introduction restent dans chaque page.
-// Une seule liste chronologique, sans regroupement par année (CLAUDE.md, règle n°4).
-import FormattedDate from './FormattedDate.astro';
-import PublicationLogo from './PublicationLogo.astro';
-import { getPublications, cardTitle, type Lang } from '../lib/sections';
+// Les textes sont rangés par nature (champ `nature` des fiches), du plus récent au plus
+// ancien ; ceux d'avant 2020 sont repliés dans les archives (Romain, 26/12/2026).
+import PublicationRow from './PublicationRow.astro';
+import { communications } from '../data/communications';
+import { getPublications, cardTitle, isArchived, type Lang } from '../lib/sections';
 import { getLocalePath, useTranslations } from '../i18n/utils';
+import { routePath } from '../i18n/routes';
 
 interface Props {
 	lang: Lang;
@@ -16,15 +18,62 @@ const t = useTranslations(lang);
 const posts = await getPublications(lang); // du plus récent au moins récent
 
 const copy = {
-	fr: { label: 'Filtrer par média', all: 'Tous les médias', more: 'Autres médias' },
-	en: { label: 'Filter by outlet', all: 'All outlets', more: 'More outlets' },
-	zh: { label: '依媒體篩選', all: '全部媒體', more: '其他媒體' },
+	fr: {
+		label: 'Filtrer par média', all: 'Tous les médias', more: 'Autres médias',
+		natures: {
+			revue: 'Revues à comité de lecture',
+			colloque: 'Colloques et communications',
+			'think-tank': 'Notes de think tank',
+			presse: 'Presse nationale et internationale',
+			'presse-specialisee': 'Presse spécialisée',
+			'lyon-mag': 'Chroniques Lyon Mag',
+		},
+		archives: 'Archives (avant 2020)',
+		talks: 'Toutes les conférences →',
+	},
+	en: {
+		label: 'Filter by outlet', all: 'All outlets', more: 'More outlets',
+		natures: {
+			revue: 'Peer-reviewed journals',
+			colloque: 'Conferences and papers',
+			'think-tank': 'Think tank notes',
+			presse: 'National and international press',
+			'presse-specialisee': 'Specialist press',
+			'lyon-mag': 'Lyon Mag columns',
+		},
+		archives: 'Archive (before 2020)',
+		talks: 'All talks and conferences →',
+	},
+	zh: {
+		label: '依媒體篩選', all: '全部媒體', more: '其他媒體',
+		natures: {
+			revue: '同儕審查期刊',
+			colloque: '研討會論文',
+			'think-tank': '智庫文章',
+			presse: '法國與國際媒體',
+			'presse-specialisee': '專業媒體',
+			'lyon-mag': '《Lyon Mag》專欄',
+		},
+		archives: '早期文章（2020 年以前）',
+		talks: undefined, // la page Recherche n'existe pas en chinois
+	},
 }[lang];
 
+// Une rubrique par nature, dans l'ordre d'affichage. Les communications n'ont pas de
+// fiche : elles viennent de src/data/communications.ts.
+const NATURES = ['revue', 'colloque', 'think-tank', 'presse', 'presse-specialisee', 'lyon-mag'] as const;
+const sections = NATURES.map((nature) => ({
+	nature,
+	title: copy.natures[nature],
+	talks: nature === 'colloque' ? communications : [],
+	posts: posts.filter((p) => p.data.nature === nature && !isArchived(p)),
+})).filter((s) => s.talks.length + s.posts.length > 0);
+const archives = posts.filter(isArchived);
+
 // Médias visibles d'emblée : ceux que nomment les descriptions des pages Publications
-// (FR/EN : Le Monde, Taipei Times, Lyon Mag, Le Temps, Revue Conflits ; ZH : 聯合報),
-// plus tout média qui compte au moins trois textes. Les autres se replient.
-const NAMED_IN_DESCRIPTIONS = new Set(['le-monde', 'taipei-times', 'lyon-mag', 'le-temps', 'revue-conflits', 'udn']);
+// (La Revue de l'Énergie, Les Cahiers de l'IGRAC, Le Monde, Taipei Times), plus tout
+// média qui compte au moins trois textes. Les autres se replient.
+const NAMED_IN_DESCRIPTIONS = new Set(['revue-energie', 'cahiers-igrac', 'le-monde', 'taipei-times']);
 const FEATURED_MIN_COUNT = 3;
 
 const bySlug = new Map<string, { slug: string; name: string; count: number }>();
@@ -40,6 +89,16 @@ const others = medias.filter((m) => !isFeatured(m)).sort((a, b) => a.name.locale
 
 const kindPrefix = (kind: string) =>
 	kind === 'citation' ? `${t('publications.cited_in')} ` : kind === 'interview' ? `${t('publications.interviewed_by')} ` : '';
+const postRow = (p: (typeof posts)[number]) => ({
+	lang,
+	mediaSlug: p.data.mediaSlug,
+	media: p.data.media,
+	meta: kindPrefix(p.data.kind) + p.data.media,
+	date: p.data.pubDate,
+	href: getLocalePath(lang, `/publications/${p.data.mediaSlug}/${p.id}/`),
+	title: cardTitle(p.data.title, p.data.media),
+	desc: p.data.description,
+});
 ---
 
 <div class="pubs" data-pubs>
@@ -62,35 +121,63 @@ const kindPrefix = (kind: string) =>
 		)}
 	</div>
 
-	<ul class="pubs-list">
-		{posts.map((p) => (
-			<li class="pubs-row" data-media={p.data.mediaSlug}>
-				<PublicationLogo mediaSlug={p.data.mediaSlug} media={p.data.media} />
-				<p class="pubs-meta">{kindPrefix(p.data.kind)}{p.data.media}</p>
-				<p class="pubs-date"><FormattedDate date={p.data.pubDate} lang={lang} /></p>
-				<h2 class="pubs-title">
-					<a href={getLocalePath(lang, `/publications/${p.data.mediaSlug}/${p.id}/`)}>{cardTitle(p.data.title, p.data.media)}</a>
-				</h2>
-				<p class="pubs-desc">{p.data.description}</p>
-			</li>
-		))}
-	</ul>
+	{sections.map((s) => (
+		<section class="pubs-sec" id={s.nature} aria-labelledby={`${s.nature}-title`} data-pubs-sec>
+			<h2 class="pubs-heading" id={`${s.nature}-title`}>{s.title}</h2>
+			<ul class="pubs-list">
+				{s.talks.map((c) => (
+					<PublicationRow lang={lang} mediaSlug="colloque" media={c[lang].event} acronym={c.acronym} meta={c[lang].event} date={c[lang].when} href={c.url} title={c[lang].title} desc={c[lang].desc} />
+				))}
+				{s.posts.map((p) => <PublicationRow {...postRow(p)} />)}
+			</ul>
+			{s.talks.length > 0 && copy.talks && <p class="pubs-sec-more"><a class="link-arrow" href={`${routePath('recherche', lang)}#conferences`}>{copy.talks}</a></p>}
+		</section>
+	))}
+
+	{archives.length > 0 && (
+		<details class="pubs-sec pubs-archives" id="archives" data-pubs-sec>
+			<summary><h2 class="pubs-heading">{copy.archives}</h2></summary>
+			<ul class="pubs-list">
+				{archives.map((p) => <PublicationRow {...postRow(p)} />)}
+			</ul>
+		</details>
+	)}
 </div>
 
 <script>
 	for (const root of document.querySelectorAll<HTMLElement>('[data-pubs]')) {
 		const buttons = root.querySelectorAll<HTMLButtonElement>('.pubs-filter button[data-media]');
-		const rows = root.querySelectorAll<HTMLElement>('.pubs-row');
-		root.querySelector('.pubs-filter')?.addEventListener('click', (event) => {
-			const button = (event.target as Element).closest<HTMLButtonElement>('button[data-media]');
-			if (!button) return;
+		const sections = root.querySelectorAll<HTMLElement>('[data-pubs-sec]');
+		const select = (button: HTMLButtonElement) => {
 			const media = button.dataset.media;
 			for (const b of buttons) {
 				const on = b === button;
 				b.classList.toggle('hp-tag--hi', on);
 				b.setAttribute('aria-pressed', String(on));
 			}
-			for (const row of rows) row.hidden = media !== 'all' && row.dataset.media !== media;
+			// Une rubrique sans texte du média choisi disparaît avec son titre ; les archives
+			// s'ouvrent quand elles en contiennent un.
+			for (const section of sections) {
+				let shown = 0;
+				for (const row of section.querySelectorAll<HTMLElement>('.pubs-row')) {
+					row.hidden = media !== 'all' && row.dataset.media !== media;
+					if (!row.hidden) shown++;
+				}
+				section.hidden = shown === 0;
+				if (section instanceof HTMLDetailsElement) section.open = media !== 'all' && shown > 0;
+			}
+		};
+		root.querySelector('.pubs-filter')?.addEventListener('click', (event) => {
+			const button = (event.target as Element).closest<HTMLButtonElement>('button[data-media]');
+			if (button) select(button);
 		});
+		// Le fil d'Ariane des fiches mène à /publications/?media=<média>.
+		const wanted = new URLSearchParams(location.search).get('media');
+		const initial = wanted && [...buttons].find((b) => b.dataset.media === wanted);
+		if (initial) {
+			const more = initial.closest('details');
+			if (more) more.open = true;
+			select(initial);
+		}
 	}
 </script>

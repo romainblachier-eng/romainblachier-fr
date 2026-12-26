@@ -1,5 +1,6 @@
-// Place any global data in this file.
-// You can import this data from anywhere in your site by using the `import` keyword.
+// Balises title et description de l'accueil français, reprises dans og: et twitter: par BaseHead.
+// Le texte vit dans src/i18n/ui.ts, avec celui des versions anglaise et chinoise.
+import { ui } from './i18n/ui';
 
-export const SITE_TITLE = 'Romain Blachier — Énergie & géopolitique : expertise, enseignement, conseil, recherche';
-export const SITE_DESCRIPTION = "Énergie et géopolitique. Près de deux décennies dans l'énergie, travaux sur la France, l'Afrique et l'Indo-Pacifique. Expertise, enseignement en grandes écoles, conseil, recherche appliquée.";
+export const SITE_TITLE = ui.fr['seo.title'];
+export const SITE_DESCRIPTION = ui.fr['seo.description'];

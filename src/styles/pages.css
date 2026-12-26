@@ -3,7 +3,7 @@
    Recherche, Presse, À propos, Contact, Publications et pages de service.
    Jetons de global.css ; les composants communs avec l'accueil viennent de
    home.css (.hp-overline, .hp-feature, .hp-feature-kind, .hp-tag, .hp-tags,
-   .hp-tags-more, .hp-stats) et ne sont pas redéfinis ici.
+   .hp-tags-more) et ne sont pas redéfinis ici.
    ----------------------------------------------------------------------------- */
 
 /* Same column as the home (.hp-wrap) without a wrapper element: the side
@@ -95,8 +95,7 @@ html[lang="zh-Hant"] .page-title { letter-spacing: 0; line-height: 1.15 }
 :where(.page-body) blockquote { margin: 1.5rem 0 }
 
 /* Sectioned layout: the heading sits in a narrow left column and stays in
-   view while its section scrolls, the text runs in the right column. Echoes
-   the split heads of the home (.hp-head--split). */
+   view while its section scrolls, the text runs in the right column. */
 .ip-sec {
 	display: grid;
 	grid-template-columns: minmax(0, 1fr) minmax(0, 2.6fr);
@@ -196,21 +195,6 @@ html[lang="zh-Hant"] .page-title { letter-spacing: 0; line-height: 1.15 }
 .page-body p.ip-note + p.ip-note { margin-top: .6rem }
 .ip-actions { margin-top: 2rem }
 
-/* Key figures: the home's night stat panel, laid out as one row. */
-.hp-stats.ip-stats {
-	display: grid;
-	grid-template-columns: repeat(4, minmax(0, 1fr));
-	gap: 0;
-	padding: 1.6rem 0;
-	margin: 0 0 clamp(2.5rem, 5vw, 3.5rem);
-}
-.ip-stats .hp-stat {
-	padding: .4rem clamp(1rem, 2.4vw, 1.9rem);
-	border-bottom: 0;
-	border-left: 1px solid rgba(255, 255, 255, .12);
-}
-.ip-stats .hp-stat:first-child { border-left: 0 }
-
 /* Closing call to action: a night panel with a blue glow. */
 .page-cta {
 	margin-top: clamp(2.5rem, 5vw, 3.5rem);
@@ -292,7 +276,23 @@ html[lang="zh-Hant"] .page-title { letter-spacing: 0; line-height: 1.15 }
 .pubs-more { margin-top: .6rem }
 .pubs-more summary { color: var(--ink) }
 
-.pubs-list { list-style: none }
+/* One block per kind of text; the archives are a <details> with the same heading. */
+.pubs-sec { margin-top: clamp(2.5rem, 5vw, 3.75rem) }
+.pubs-heading { font-size: clamp(1.45rem, 2.1vw, 1.85rem); font-weight: 600; line-height: 1.15 }
+.pubs-sec-more { margin-top: 1.25rem }
+.pubs-archives summary {
+	display: flex;
+	align-items: center;
+	gap: .75rem;
+	min-height: 44px;
+	cursor: pointer;
+	list-style: none;
+}
+.pubs-archives summary::-webkit-details-marker { display: none }
+.pubs-archives summary::after { content: "+"; font-size: 1.5rem; line-height: 1; color: var(--accent-warm) }
+.pubs-archives[open] summary::after { content: "−" }
+
+.pubs-list { list-style: none; margin-top: 1rem; border-top: 2px solid var(--ink) }
 .pubs-row {
 	position: relative;
 	display: grid;
@@ -360,17 +360,11 @@ html[lang="zh-Hant"] .page-title { letter-spacing: 0; line-height: 1.15 }
 	.ip-sec { grid-template-columns: minmax(0, 1fr); gap: 1.1rem }
 	.ip-sec > h2 { position: static }
 	.ip-sec-body { grid-column: 1 }
-	.hp-stats.ip-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: .5rem 0 }
-	.ip-stats .hp-stat { padding: 1.1rem 1.4rem; border-left: 0 }
-	.ip-stats .hp-stat:nth-child(even) { border-left: 1px solid rgba(255, 255, 255, .12) }
-	.ip-stats .hp-stat:nth-child(n + 3) { border-top: 1px solid rgba(255, 255, 255, .12) }
 }
 @media (max-width: 640px) {
 	main.ip::before { width: 70%; height: 16rem }
 	.page-lede { padding-right: 0 }
 	.hp-feature.ip-card { padding: 1.35rem 1.25rem 1.25rem }
-	.ip-stats .hp-stat { padding: 1rem 1.1rem }
-	.ip-stats .hp-stat dt { font-size: 1.9rem }
 	.page-body .page-cta a { white-space: normal }
 
 	/* Featured outlets become one swipeable row of chips. */

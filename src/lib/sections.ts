@@ -9,9 +9,22 @@ export async function getPublications(lang: Lang) {
 	return entries.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 }
 
-// Mots significatifs d'un nom de média, pour reconnaître ce média dans un préfixe ou un suffixe de titre.
+/** Les textes parus avant cette date se lisent dans les archives de la page Publications. */
+const ARCHIVES_BEFORE = new Date('2020-01-01T00:00:00Z');
+export const isArchived = (p: CollectionEntry<'publications'>) => p.data.pubDate < ARCHIVES_BEFORE;
+
+// Mots significatifs d'un nom de média, pour reconnaître ce média dans un préfixe ou un suffixe
+// de titre. Les noms de lieux n'en font pas partie : « (Cameroun) » est une étiquette de pays,
+// pas une mention de « Cameroun Actuel ».
+const PLACES = new Set(['cameroun', 'taiwan', 'gabon', 'samoa']);
 const mediaWords = (media: string) =>
-	media.toLowerCase().split(/[\s/@'’-]+/).filter((w) => w.length >= 3);
+	media.toLowerCase().split(/[\s/@'’(),.·-]+/).filter((w) => w.length >= 3 && !PLACES.has(w));
+
+// Noms chinois de médias enregistrés sous leur nom occidental.
+const ZH_NAMES: Record<string, string> = {
+	'Taipei Times': '台北時報',
+	'Radio Taiwan International': '中央廣播電臺',
+};
 
 // Préfixes « Mon article dans X : », « My op-ed in X: », « 我在《X》的文章： », « Dans X : »…
 // En français et en anglais, ils ne sont retirés que si le segment nomme bien le média
@@ -27,15 +40,13 @@ const PREFIXES: RegExp[] = [
 
 /**
  * Titre d'affichage dans les listes qui montrent déjà le média à côté (cartes d'accueil,
- * index des publications) : retire le préfixe « Mon article dans X : » et le suffixe
- * « — X ». Le titre complet reste celui de la page détail et des métadonnées.
+ * index des publications) : retire le préfixe « Mon article dans X : » et la mention finale
+ * du média, « Titre (X) » ou « Titre (Pays), X ». L'étiquette de pays reste en place.
+ * Le titre complet reste celui de la page détail et des métadonnées.
  */
 export function cardTitle(title: string, media: string) {
-	const words = mediaWords(media);
-	const names = (s: string) => {
-		const l = s.toLowerCase();
-		return words.some((w) => l.includes(w)) || l.includes(media.toLowerCase());
-	};
+	const words = [...mediaWords(media), media.toLowerCase(), ...(ZH_NAMES[media] ? [ZH_NAMES[media]] : [])];
+	const names = (s: string) => words.some((w) => s.toLowerCase().includes(w));
 	// Étiquette de rubrique chinoise en tête (« 【投書】 » = tribune) : redondante dans une liste.
 	let out = title.replace(/^【[^】]{1,6}】\s*/, '');
 	for (const re of PREFIXES) {
@@ -45,15 +56,8 @@ export function cardTitle(title: string, media: string) {
 			break;
 		}
 	}
-	const s = out.match(/^(.*?)\s*—\s*([^—]+)$/);
-	if (s && names(s[2]) && s[2].length <= media.length + 16) out = s[1];
-	// Parenthèse finale qui ne contient que le média : « (Global Taiwan Institute) ».
-	// Une parenthèse qui nomme aussi un pays reste en place (règle des titres).
-	const paren = out.match(/^(.*?)\s*\(([^()]{2,60})\)\s*$/);
-	if (paren) {
-		const rest = paren[2].toLowerCase().replace(media.toLowerCase(), '');
-		if (names(paren[2]) && rest.replace(/[\s,·/-]/g, '') === '') out = paren[1];
-	}
+	const suffix = out.match(/^(.*[)）])\s*[,，]\s*(.+)$/) ?? out.match(/^(.*?)\s*[(（]([^()（）]{2,60})[)）]$/);
+	if (suffix && names(suffix[2]) && suffix[2].length <= media.length + 16) out = suffix[1];
 	out = out.trim();
 	return out ? out.charAt(0).toUpperCase() + out.slice(1) : title;
 }

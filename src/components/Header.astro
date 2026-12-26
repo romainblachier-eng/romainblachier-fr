@@ -10,11 +10,11 @@ const t = useTranslations(lang);
 // undefined and the link is simply not rendered, rather than pointing at a 404.
 // Home is reached through the name, Contact through the button on the right.
 const navLinks = [
-	{ href: getLocalePath(lang, '/publications'), label: t('nav.publications') },
-	{ href: routePath('conseil', lang), label: t('nav.consulting') },
-	{ href: routePath('formation', lang), label: t('nav.training') },
 	{ href: routePath('recherche', lang), label: t('nav.research') },
+	{ href: getLocalePath(lang, '/publications'), label: t('nav.publications') },
 	{ href: routePath('presse', lang), label: t('nav.press') },
+	{ href: routePath('formation', lang), label: t('nav.training') },
+	{ href: routePath('conseil', lang), label: t('nav.consulting') },
 	{ href: getLocalePath(lang, '/a-propos'), label: t('footer.about') },
 ].filter((l): l is { href: string; label: string } => Boolean(l.href));
 
@@ -103,7 +103,7 @@ const current = langLinks.find((l) => l.code === lang) ?? langLinks[0];
 						</li>
 					))}
 				</ul>
-				<a href={getLocalePath(lang, '/contact')} class="btn btn-primary btn-sm nav-cta">{t('hero.cta')}</a>
+				<a href={getLocalePath(lang, '/contact')} class="btn btn-primary btn-sm nav-cta">{t('nav.cta')}</a>
 			</div>
 		</div>
 	</nav>

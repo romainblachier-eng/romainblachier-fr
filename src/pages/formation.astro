@@ -1,6 +1,5 @@
 ---
 import Page from '../layouts/Page.astro';
-import TrainingLogosBand from '../components/TrainingLogosBand.astro';
 import { teachingInstitutions, upcomingInstitutions, institutionLabel } from '../data/profile';
 
 const taught = teachingInstitutions.map((i) => institutionLabel(i, 'fr'));
@@ -9,7 +8,7 @@ const upcoming = upcomingInstitutions.map((i) => institutionLabel(i, 'fr')).join
 
 <Page
 	title={"Formation & enseignement"}
-	description={"Cours en grande école et à l'université, formations sur mesure, formation d'élus, conférences : énergie, géopolitique, Taïwan et Indo-Pacifique. En français, anglais et espagnol."}
+	description={"Cours en grande école et à l'université, formations sur mesure, formation des élues et élus, conférences : énergie, géopolitique, Taïwan et Indo-Pacifique. En français, anglais et espagnol."}
 	lang="fr"
 	routeKey="formation"
 >
@@ -18,9 +17,9 @@ const upcoming = upcomingInstitutions.map((i) => institutionLabel(i, 'fr')).join
 	<div class="page-body ip-split">
 <section class="ip-sec ip-sec--intro">
 <div class="ip-sec-body">
-<p>J'enseigne depuis 2010 et je conçois des formations pour des publics qui n'ont pas le même point de départ&nbsp;: étudiants de grande école, cadres dirigeants, élus, agents publics. Le contenu change à chaque fois. La méthode, non&nbsp;: partir de leurs dossiers, montrer comment une politique énergétique se décide vraiment, et laisser de quoi s'en servir le lendemain.</p>
+<p>J'enseigne depuis 2010 et je conçois des formations pour des publics qui n'ont pas le même point de départ&nbsp;: étudiantes et étudiants de grande école, cadres de direction, élues et élus, agentes et agents publics. Le contenu change à chaque fois. La méthode reste la même&nbsp;: partir de leurs dossiers, montrer comment une politique énergétique se décide vraiment, et laisser de quoi s'en servir le lendemain.</p>
 
-<p>Les formations hors cadre académique sont portées par <strong>Lapin Bleu SASU</strong> (Lyon), organisme de formation déclaré sous le numéro NDA 84692485869.</p>
+<p>Les formations hors cadre académique sont portées par <strong>Lapin Bleu SASU</strong> (Lyon), organisme de formation enregistré sous le numéro 84692485869. Cet enregistrement ne vaut pas agrément de l'État.</p>
 </div>
 </section>
 
@@ -38,17 +37,17 @@ const upcoming = upcomingInstitutions.map((i) => institutionLabel(i, 'fr')).join
 
 <div class="hp-feature ip-card">
 	<h3>Formations sur mesure</h3>
-	<p>Modules bâtis sur un diagnostic préalable&nbsp;: séminaires de direction, formations d'équipes, journées thématiques. Le contenu part des dossiers de l'organisation, pas d'un catalogue.</p>
+	<p>Modules bâtis sur un diagnostic préalable&nbsp;: séminaires de direction, formations d'équipes, journées thématiques. Le contenu part des dossiers de l'organisation.</p>
 	<div class="ip-card-foot">
 		<span class="hp-feature-kind">Pour&nbsp;:</span> organisations publiques et privées, organismes de formation continue.
 	</div>
 </div>
 
 <div class="hp-feature ip-card">
-	<h3>Formation d'élus</h3>
-	<p>Énergie, communication de crise, relations institutionnelles et affaires publiques, avec douze ans de mandat exécutif à la Ville puis à la Métropole de Lyon comme point d'appui.</p>
+	<h3>Formation des élues et élus</h3>
+	<p>Énergie, communication de crise, relations institutionnelles et affaires publiques, par un ancien élu local.</p>
 	<div class="ip-card-foot">
-		<span class="hp-feature-kind">Pour&nbsp;:</span> élus locaux et leurs équipes, organismes de formation d'élus.
+		<span class="hp-feature-kind">Pour&nbsp;:</span> élues et élus locaux et leurs équipes, organismes qui les forment.
 	</div>
 </div>
 
@@ -82,7 +81,6 @@ const upcoming = upcomingInstitutions.map((i) => institutionLabel(i, 'fr')).join
 	{taught.map((name) => <li class="hp-tag">{name}</li>)}
 </ul>
 <p class="ip-note">Établissements où je suis intervenu depuis 2010, à des périodes et sur des durées variables. Programmé pour 2026-2027&nbsp;: {upcoming}. S'y ajoute un cycle invité annuel en espagnol à l'Universidad de Granada.</p>
-<TrainingLogosBand heading="J'interviens comme formateur pour" />
 </div>
 </section>
 
@@ -92,7 +90,7 @@ const upcoming = upcomingInstitutions.map((i) => institutionLabel(i, 'fr')).join
 <ul>
 <li>Langues d'enseignement&nbsp;: français, anglais, espagnol.</li>
 <li>Basé à Lyon, interventions en France et à l'international.</li>
-<li>Formations portées par Lapin Bleu, organisme de formation déclaré.</li>
+<li>Formations hors cadre académique portées par Lapin Bleu.</li>
 </ul>
 
 <p class="ip-note">Un besoin d'étude ou de diagnostic plutôt que de formation&nbsp;? Voir <a href="/conseil">les missions de conseil</a>.</p>
