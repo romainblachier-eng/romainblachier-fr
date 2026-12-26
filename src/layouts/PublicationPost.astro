@@ -4,8 +4,10 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
+import PublicationLogo from '../components/PublicationLogo.astro';
 import VideoEmbed from '../components/VideoEmbed.astro';
 import { getLangFromUrl, useTranslations, getLocalePath } from '../i18n/utils';
+import '../styles/pages.css';
 
 interface Props {
 	title: string;
@@ -28,6 +30,9 @@ const t = useTranslations(lang as 'fr' | 'en' | 'zh');
 const htmlLang = lang === 'zh' ? 'zh-Hant' : lang;
 const publicationsPath = getLocalePath(lang, '/publications/');
 const mediaPath = getLocalePath(lang, `/publications/?media=${mediaSlug}`);
+// L'image d'une fiche est souvent le logo du média : il figure déjà, à sa taille, dans la
+// référence. Seules les photos et les illustrations s'affichent en grand.
+const picture = heroImage && !/logo/i.test(heroImage.src) ? heroImage : undefined;
 
 const abs = (p: string) => new URL(p, Astro.site).toString();
 const breadcrumbSchema = {
@@ -49,54 +54,32 @@ const breadcrumbSchema = {
 		     which is exactly what we do not want. `lienCanonique` stays the outbound
 		     "read at the publisher" link, nothing more. -->
 		<BaseHead title={`${title} | ${t('site.name')}`} description={description} />
-		<style>
-			main { width: calc(100% - 2em); max-width: 100%; margin: 0; }
-			.hero-image { width: 100%; }
-			.hero-image img { display: block; margin: 0 auto; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,.06); }
-			.prose { width: 720px; max-width: calc(100% - 2em); margin: auto; padding: 1em; color: rgb(var(--gray-dark)); }
-			/* Visuel placé dans le texte d'une fiche (ex. couverture d'un carrousel en portrait) : hauteur bornée pour ne pas écraser la page. */
-			.prose :global(img) { width: auto; max-height: 600px; margin: 1.5em auto; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,.06); }
-			.breadcrumb { width: 720px; max-width: calc(100% - 2em); margin: 1.5em auto 0; font-size: 0.85rem; color: rgb(var(--gray)); }
-			.breadcrumb a { color: rgb(var(--gray)); }
-			.title { margin-bottom: 1em; padding: 1em 0; text-align: center; line-height: 1; }
-			.title h1 { margin: 0 0 0.5em 0; font-size: clamp(1.9rem, 4vw, 2.75rem); line-height: 1.15; letter-spacing: -.02em; }
-			.media-badge { display: inline-block; font-size: 0.92rem; font-weight: 600; color: rgb(var(--gray)); margin-bottom: 0.5em; }
-			.chapo { font-size: 1.15rem; color: rgb(var(--gray)); font-weight: 500; text-align: center; max-width: 640px; margin: 0 auto 1em; }
-			.video { margin: 0 0 1.75em; }
-			.date { margin-bottom: 0.5em; color: rgb(var(--gray)); }
-			.cta-external { display: block; width: 720px; max-width: calc(100% - 2em); margin: 1.5em auto; text-align: center; }
-			.print-only { margin: 0; font-size: 0.95rem; color: rgb(var(--gray)); }
-			.cta-external a { display: inline-block; padding: 0.7em 1.4em; border-radius: 8px; background: rgb(var(--black)); color: white; text-decoration: none; font-weight: 600; }
-		</style>
 	</head>
 	<body>
 		<script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
 		<Header />
-		<main>
+		<main class="ip">
 			<nav class="breadcrumb" aria-label="breadcrumb">
 				<a href={publicationsPath}>{t('nav.publications')}</a> › <a href={mediaPath}>{media}</a>
 			</nav>
-			<article>
-				<div class="hero-image">
-					{heroImage && !youtubeId && <Image width={1020} height={510} src={heroImage} alt={title} />}
+			<article class="pub">
+				<h1 class="pub-title">{title}</h1>
+				<div class="pub-ref">
+					<PublicationLogo mediaSlug={mediaSlug} media={media} eager />
+					<p>{kind === 'citation' ? t('publications.cited_in') : kind === 'interview' ? t('publications.interviewed_by') : t('publications.published_in')} <strong>{media}</strong></p>
+					<p><FormattedDate date={pubDate} lang={lang} /></p>
+					<p class="pub-original">
+						{lienCanonique
+							? <a class="btn" href={lienCanonique} target="_blank" rel="noopener nofollow">{youtubeId ? t('publications.watch') : t('publications.external')}</a>
+							: t('publications.print_only')}
+					</p>
 				</div>
-				<div class="prose">
-					<div class="title">
-						<span class="media-badge">{kind === 'citation' ? t('publications.cited_in') : kind === 'interview' ? t('publications.interviewed_by') : t('publications.published_in')} {media}</span>
-						<div class="date"><FormattedDate date={pubDate} lang={lang} /></div>
-						<h1>{title}</h1>
-						{chapo && <p class="chapo">{chapo}</p>}
-						<hr />
-					</div>
-					{youtubeId && heroImage && (
-						<div class="video"><VideoEmbed id={youtubeId} title={title} poster={heroImage} alt={title} lang={lang} /></div>
-					)}
-					<slot />
-				</div>
-				<div class="cta-external">
-					{lienCanonique
-						? <a href={lienCanonique} target="_blank" rel="noopener nofollow">{youtubeId ? t('publications.watch') : `${t('publications.external')} : ${media}`} ↗</a>
-						: <p class="print-only">{t('publications.print_only')}</p>}
+				<div class="pub-body">
+					{chapo && <p class="chapo">{chapo}</p>}
+					{youtubeId && heroImage
+						? <div class="pub-figure"><VideoEmbed id={youtubeId} title={title} poster={heroImage} alt={title} lang={lang} /></div>
+						: picture && <div class="pub-figure" style={`--ratio:${picture.width / picture.height}`}><Image src={picture} alt={title} widths={[480, 820, 1200]} sizes="(max-width: 799px) 92vw, 820px" loading="eager" fetchpriority="high" /></div>}
+					<div class="prose"><slot /></div>
 				</div>
 			</article>
 		</main>

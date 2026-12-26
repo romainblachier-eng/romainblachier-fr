@@ -1,15 +1,6 @@
 ---
-// Deux usages, une seule liste de logos : le bandeau complet (sans prop) et la
-// bande de preuve sous le hero (`featured` + `label`), qui n'en garde que
-// quelques-uns. Sélection par `alt` pour rester lisible côté page.
-interface Props {
-	/** Libellés `alt` à conserver, dans cet ordre. Sans valeur : tous les logos. */
-	featured?: string[];
-	/** Intitulé affiché devant les logos, ex. « Publié dans ». */
-	label?: string;
-}
-const { featured, label } = Astro.props;
-
+// Tous les logos de l'accueil (médias, puis Cairn et HAL), sans sélection : choix de
+// Romain du 12/11/2026.
 import { Image } from 'astro:assets';
 import afpFactuelLogo from '../assets/afp-factuel-logo.svg';
 import taipeiTimesLogo from '../assets/taipei-times-logo.gif';
@@ -67,14 +58,14 @@ const logos = [
 	{ src: cahiersIgracLogo, alt: "Les Cahiers de l'IGRAC", width: 40, height: 40, outline: true },
 	{ src: franceInterLogo, alt: 'France Inter', width: 40, height: 40 },
 	{ src: afpFactuelLogo, alt: 'AFP Factuel', width: 147, height: 40 },
-	{ src: taipeiTimesLogo, alt: 'Taipei Times', width: 320, height: 40, wide: true },
+	{ src: taipeiTimesLogo, alt: 'Taipei Times', width: 320, height: 40 },
 	{ src: rtiLogo, alt: 'Radio Taiwan International', width: 40, height: 40 },
 	{ src: udnLogo, alt: '聯合報 (United Daily News)', width: 127, height: 40 },
 	{ src: libertyTimesLogo, alt: '自由時報 (Liberty Times)', width: 40, height: 40 },
 	{ src: commonwealthLogo, alt: 'CommonWealth Magazine', width: 40, height: 40 },
 	{ src: cwOpinionLogo, alt: '獨立評論@天下 (Opinion@CommonWealth)', width: 40, height: 40 },
-	{ src: dominoTheoryLogo, alt: 'Domino Theory', width: 237, height: 40, wide: true },
-	{ src: jamestownLogo, alt: 'China Brief (Jamestown Foundation)', width: 188, height: 40, wide: true },
+	{ src: dominoTheoryLogo, alt: 'Domino Theory', width: 237, height: 40 },
+	{ src: jamestownLogo, alt: 'China Brief (Jamestown Foundation)', width: 188, height: 40 },
 	{ src: ceiasLogo, alt: 'CEIAS (Central European Institute of Asian Studies)', width: 134, height: 40 },
 	{ src: telosLogo, alt: 'Telos', width: 100, height: 40 },
 	{ src: jaurasLogo, alt: 'Fondation Jean-Jaurès', width: 120, height: 40 },
@@ -82,46 +73,53 @@ const logos = [
 	{ src: leVifLogo, alt: 'Le Vif', width: 80, height: 40 },
 	{ src: newBloomLogo, alt: 'New Bloom Magazine', width: 100, height: 40 },
 	{ src: conflitsLogo, alt: 'Revue Conflits', width: 172, height: 40 },
-	{ src: cairnLogo, alt: 'Cairn.info', width: 259, height: 40, wide: true },
+	{ src: cairnLogo, alt: 'Cairn.info', width: 259, height: 40 },
 	{ src: halLogo, alt: 'HAL', width: 109, height: 40 },
 	{ src: terraNovaLogo, alt: 'Terra Nova', width: 113, height: 40 },
 	{ src: grandeConvLogo, alt: 'La Grande Conversation', width: 98, height: 40 },
 	{ src: nottinghamLogo, alt: 'University of Nottingham (Taiwan Insight)', width: 100, height: 40 },
-	{ src: samoaObserverLogo, alt: 'Samoa Observer', width: 200, height: 40, wide: true },
+	{ src: samoaObserverLogo, alt: 'Samoa Observer', width: 200, height: 40 },
 	{ src: slateFrLogo, alt: 'Slate.fr', width: 107, height: 40 },
 	{ src: camerounActuelLogo, alt: 'Cameroun Actuel', width: 140, height: 40 },
-	{ src: defisActuelsLogo, alt: 'Défis Actuels', width: 193, height: 40, wide: true },
-	{ src: ecomatinLogo, alt: 'EcoMatin', width: 186, height: 40, wide: true },
-	{ src: journalDuCamerounLogo, alt: 'Journal du Cameroun', width: 318, height: 40, wide: true },
+	{ src: defisActuelsLogo, alt: 'Défis Actuels', width: 193, height: 40 },
+	{ src: ecomatinLogo, alt: 'EcoMatin', width: 186, height: 40 },
+	{ src: journalDuCamerounLogo, alt: 'Journal du Cameroun', width: 318, height: 40 },
 	{ src: tribuneEcoLogo, alt: 'Tribune Eco', width: 73, height: 40 },
-	{ src: coeurDAfriqueLogo, alt: "Cœur d'Afrique", width: 205, height: 40, wide: true },
-	{ src: huffpostLogo, alt: 'Le HuffPost', width: 180, height: 40, wide: true },
+	{ src: coeurDAfriqueLogo, alt: "Cœur d'Afrique", width: 205, height: 40 },
+	{ src: huffpostLogo, alt: 'Le HuffPost', width: 180, height: 40 },
 	{ src: liberationLogo, alt: 'Libération', width: 109, height: 40 },
 	{ src: lyonMagLogo, alt: 'Lyon Mag', width: 40, height: 40 },
 	{ src: rue89LyonLogo, alt: 'Rue89 Lyon', width: 160, height: 40 },
-	{ src: marianneLogo, alt: 'Marianne', width: 180, height: 40, wide: true },
+	{ src: marianneLogo, alt: 'Marianne', width: 180, height: 40 },
 	{ src: africanArgumentsLogo, alt: 'African Arguments', width: 125, height: 40 },
 	{ src: africanEnergyLogo, alt: 'African Energy', width: 113, height: 40 },
-	{ src: hespressLogo, alt: 'Hespress', width: 167, height: 40, wide: true },
+	{ src: hespressLogo, alt: 'Hespress', width: 167, height: 40 },
 	{ src: gabonreviewLogo, alt: 'Gabonreview', width: 142, height: 40 },
 	{ src: gabonMediaTimeLogo, alt: 'Gabon Media Time', width: 82, height: 40 },
 	{ src: gabonactuLogo, alt: 'Gabonactu', width: 133, height: 40 },
 ];
 
-const shown = featured
-	? featured
-			.map((name) => logos.find((l) => l.alt === name))
-			.filter((l): l is (typeof logos)[number] => Boolean(l))
-	: logos;
+// Même surface pour chaque logo : un nom long reste bas, un logo carré reste petit, et
+// aucun n'écrase ses voisins. Les logos au trait (`outline`) sont un peu agrandis.
+const AREA = 2500;
+const size = (l: { width: number; height: number; outline?: boolean }) => {
+	const ratio = l.width / l.height;
+	const h = Math.min(40, Math.sqrt(AREA / ratio)) * (l.outline ? 1.25 : 1);
+	return { w: Math.round(h * ratio), h: Math.round(h) };
+};
 ---
 
-<div class:list={['media-logos-band', { 'media-logos-band--proof': featured }]}>
-	<div class="media-logos-inner">
-		{label && <span class="media-logos-label">{label}</span>}
-		{shown.map((logo) => (
-			<div class:list={['media-logo-item', { 'media-logo-item--wide': logo.wide, 'media-logo-item--outline': logo.outline }]}>
-				<Image src={logo.src} alt={logo.alt} width={logo.width} height={40} />
-			</div>
-		))}
-	</div>
-</div>
+<ul class="logos">
+	{logos.map((logo) => (
+		<li><Image src={logo.src} alt={logo.alt} width={logo.width} height={40} style={`--w:${size(logo).w}px;--h:${size(logo).h}px`} /></li>
+	))}
+</ul>
+
+<style>
+	.logos { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 1.1rem 2rem }
+	.logos img { width: var(--w); height: var(--h); max-width: none; object-fit: contain }
+	@media (max-width: 639px) {
+		.logos { gap: .9rem 1.4rem }
+		.logos img { width: calc(var(--w) * .82); height: calc(var(--h) * .82) }
+	}
+</style>

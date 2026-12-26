@@ -27,17 +27,13 @@ const play = { fr: 'Lire la vidéo', en: 'Play the video', zh: '播放影片' }[
 </div>
 
 <style>
-	.video-embed { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: var(--night) }
+	.video-embed { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: var(--ink) }
 	.video-embed a { display: block; width: 100%; height: 100% }
-	.video-embed a:focus-visible { outline: 3px solid var(--spark); outline-offset: -3px }
-	.video-embed img { display: block; width: 100%; height: 100%; margin: 0; object-fit: cover; border-radius: 0 }
-	.video-embed-play {
-		/* En bas à gauche, pour ne pas masquer le visage au centre de l'image. */
-		position: absolute; left: clamp(.75rem, 3%, 1.5rem); bottom: clamp(.75rem, 3%, 1.5rem); width: clamp(52px, 11%, 72px); aspect-ratio: 1; border-radius: 50%;
-		display: grid; place-items: center; color: #fff; background: rgba(11, 27, 43, .82);
-		box-shadow: 0 6px 24px rgba(0, 0, 0, .35); transition: background .2s;
-	}
-	.video-embed-play svg { width: 48%; height: 48% }
+	.video-embed a:focus-visible { outline: 3px solid var(--accent-warm); outline-offset: -3px }
+	.video-embed img { display: block; width: 100%; height: 100%; margin: 0; object-fit: cover }
+	/* En bas à gauche, pour ne pas masquer le visage au centre de l'image. */
+	.video-embed-play { position: absolute; left: 0; bottom: 0; width: 4rem; height: 4rem; display: grid; place-items: center; color: #fff; background: var(--ink) }
+	.video-embed-play svg { width: 55%; height: 55% }
 	.video-embed a:hover .video-embed-play { background: var(--accent-warm) }
 	.video-embed :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0 }
 </style>

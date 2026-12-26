@@ -40,34 +40,26 @@ const elsewhere: { href: string; label: string; logo?: { src: string }; logoHeig
 ---
 
 <footer class="site-footer">
-	<div class="footer-inner">
+	<div class="footer-inner cols">
 		<div class="footer-brand">
-			<a class="footer-name" href={getLocalePath(lang, '/')}>
-				<span class="brand-mark" aria-hidden="true">RB</span>
-				Romain Blachier
-			</a>
-			<p class="footer-tagline">{t('footer.tagline')}</p>
-			<a
-				class="footer-affil"
-				href="https://www.jean-jaures.org/expert/romain-blachier/"
-				target="_blank"
-				rel="me noopener noreferrer"
-			>{t('footer.jaures')}</a>
-			<a class="footer-mail" href="mailto:romain.blachier@lapinbleu.art">romain.blachier@lapinbleu.art</a>
+			<p class="footer-name"><a href={getLocalePath(lang, '/')}>Romain Blachier</a></p>
+			<p>{t('footer.tagline')}</p>
+			<p><a href="https://www.jean-jaures.org/expert/romain-blachier/" target="_blank" rel="me noopener noreferrer">{t('footer.jaures')}</a></p>
+			<p><a class="footer-mail" href="mailto:romain.blachier@lapinbleu.art">romain.blachier@lapinbleu.art</a></p>
 		</div>
 
-		<nav class="footer-col" aria-label={t('footer.nav')}>
-			<h2 class="footer-heading">{t('footer.nav')}</h2>
+		<nav aria-label={t('footer.nav')}>
+			<h2>{t('footer.nav')}</h2>
 			<ul>{navLinks.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
 		</nav>
 
-		<nav class="footer-col" aria-label={t('footer.institutional')}>
-			<h2 class="footer-heading">{t('footer.institutional')}</h2>
+		<nav aria-label={t('footer.institutional')}>
+			<h2>{t('footer.institutional')}</h2>
 			<ul>{institutional.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
 		</nav>
 
-		<nav class="footer-col" aria-label={t('footer.elsewhere')}>
-			<h2 class="footer-heading">{t('footer.elsewhere')}</h2>
+		<nav aria-label={t('footer.elsewhere')}>
+			<h2>{t('footer.elsewhere')}</h2>
 			<ul>
 				{elsewhere.map((l) => (
 					<li>
@@ -78,106 +70,42 @@ const elsewhere: { href: string; label: string; logo?: { src: string }; logoHeig
 				))}
 			</ul>
 		</nav>
-	</div>
 
-	<div class="footer-bottom">
-		<p>&copy; {today.getFullYear()} Romain Blachier. {t('footer.rights')}</p>
+		<p class="footer-rights">&copy; {today.getFullYear()} Romain Blachier. {t('footer.rights')}</p>
 	</div>
 </footer>
 
 <style>
-	.site-footer {
-		background: var(--bg-alt);
-		color: var(--text);
-		border-top: 1px solid var(--line);
-		padding: 4.5rem 2rem 0;
-		font-size: .875rem;
-	}
+	.site-footer { font-size: .9375rem; line-height: 1.5 }
 	.footer-inner {
 		max-width: var(--max);
 		margin: 0 auto;
-		display: grid;
-		grid-template-columns: 1.7fr 1fr 1fr 1fr;
-		gap: 3rem 3rem;
-		padding-bottom: 3.5rem;
+		padding: 0 var(--gutter) 2rem;
+		row-gap: 2rem;
 	}
+	/* Un filet épais ferme la page, sur toute la largeur des colonnes. */
+	.footer-inner::before { content: ""; grid-column: 1 / -1; border-top: 4px solid var(--ink); margin-bottom: -1rem }
+	.footer-brand p { text-wrap: balance }
+	.footer-brand p + p { margin-top: .5rem }
+	.footer-name { font-family: var(--display); font-size: 1.375rem; font-weight: 600; line-height: 1.1; color: var(--ink) }
+	h2 { margin-bottom: .6rem; font-size: 1.125rem }
+	ul { list-style: none }
+	li + li { margin-top: .3rem }
+	a { color: var(--text); text-decoration: none }
+	.footer-name a { color: inherit }
+	a:hover { color: var(--accent-warm); text-decoration: underline; text-underline-offset: .2em }
+	.footer-mail { overflow-wrap: anywhere }
+	.footer-logo-link { display: inline-flex; align-items: center; min-height: 1.75rem }
+	.footer-logo { width: auto; max-width: none }
+	.footer-rights { grid-column: 1 / -1; font-size: .875rem; color: var(--muted) }
 
-	.footer-brand {
-		display: flex;
-		flex-direction: column;
-		align-items: flex-start;
-		gap: .7rem;
-		max-width: 34ch;
-	}
-	.footer-name {
-		display: inline-flex;
-		align-items: center;
-		gap: .7rem;
-		font-family: var(--display);
-		font-size: 1.6rem;
-		font-weight: 600;
-		color: var(--ink);
-		letter-spacing: -.02em;
-		line-height: 1.1;
-		text-decoration: none;
-	}
-	.footer-name .brand-mark { box-shadow: none }
-	.footer-name .brand-mark::after { box-shadow: 0 0 0 2px var(--bg-alt) }
-	.footer-tagline {
-		line-height: 1.65;
-		color: var(--muted);
-	}
-	.footer-affil,
-	.footer-mail {
-		text-decoration: none;
-		color: var(--ink);
-		border-bottom: 1px solid var(--faint);
-		padding-bottom: 1px;
-		transition: border-color .15s;
-	}
-	.footer-affil:hover,
-	.footer-mail:hover { border-color: var(--ink) }
-
-	.footer-heading {
-		font-family: var(--sans);
-		font-size: .95rem;
-		font-weight: 600;
-		color: var(--accent-warm);
-		margin-bottom: 1rem;
-	}
-	.footer-col ul {
-		list-style: none;
-		display: flex;
-		flex-direction: column;
-		gap: .5rem;
-	}
-	.footer-col a {
-		text-decoration: none;
-		color: var(--text);
-		transition: color .15s;
-	}
-	.footer-col a:hover { color: var(--accent-warm) }
-	.footer-logo-link { display: inline-flex; align-items: center; min-height: 24px }
-	.footer-logo { display: block; width: auto; max-width: none; opacity: .85; transition: opacity .15s }
-	.footer-logo-link:hover .footer-logo { opacity: 1 }
-
-	.footer-bottom {
-		max-width: var(--max);
-		margin: 0 auto;
-		border-top: 1px solid var(--line-strong);
-		padding: 1.5rem 0 2rem;
-	}
-	.footer-bottom p {
-		font-size: .78rem;
-		color: var(--muted);
-	}
-
-	@media (max-width: 900px) {
-		.footer-inner { grid-template-columns: 1fr 1fr; gap: 2.5rem }
+	@media (max-width: 899px) {
+		.footer-inner { grid-template-columns: repeat(3, minmax(0, 1fr)) }
 		.footer-brand { grid-column: 1 / -1 }
 	}
-	@media (max-width: 520px) {
-		.site-footer { padding: 3rem 1.5rem 0 }
-		.footer-inner { grid-template-columns: 1fr; gap: 2.25rem }
+	@media (max-width: 599px) {
+		.footer-inner { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+		li + li { margin-top: 0 }
+		li a { display: inline-flex; align-items: center; min-height: 2.5rem }
 	}
 </style>

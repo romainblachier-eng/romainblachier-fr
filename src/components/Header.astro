@@ -8,7 +8,7 @@ const t = useTranslations(lang);
 
 // Conseil, Formation, Recherche and Presse have no Chinese version yet: routePath returns
 // undefined and the link is simply not rendered, rather than pointing at a 404.
-// Home is reached through the name, Contact through the button on the right.
+// Home is reached through the name; Contact closes the row.
 const navLinks = [
 	{ href: routePath('recherche', lang), label: t('nav.research') },
 	{ href: getLocalePath(lang, '/publications'), label: t('nav.publications') },
@@ -38,95 +38,58 @@ const localized = (code: string) => {
 };
 
 const langLinks = [
-	{ code: "fr", short: "FR", name: "Français", aria: "Passer en français" },
-	{ code: "en", short: "EN", name: "English", aria: "Switch to English" },
-	{ code: "zh", short: "中", name: "繁體中文", aria: "切換為繁體中文" },
+	{ code: "fr", name: "Français", aria: "Passer en français" },
+	{ code: "en", name: "English", aria: "Switch to English" },
+	{ code: "zh", name: "繁體中文", aria: "切換為繁體中文" },
 ];
-const current = langLinks.find((l) => l.code === lang) ?? langLinks[0];
+
+// À l'accueil, l'en-tête porte le nom en grand : c'est le titre de la page.
+const isHome = bare === "/";
 ---
 
-<header class="site-header" data-nav>
-	<nav class="nav" aria-label={t('nav.main')}>
-		<a href={getLocalePath(lang, '/')} class="site-brand">
-			<span class="brand-mark" aria-hidden="true">RB</span>
-			<span class="brand-text">
-				<span class="brand-name">Romain Blachier</span>
-				<span class="brand-role">{t('nav.role')}</span>
-			</span>
-		</a>
+<header class:list={["site-header", { "site-header--home": isHome }]} data-nav>
+	<div class="site-bar">
+		{isHome
+			? <h1 class="site-name">{lang === "zh" ? <Fragment>羅曼·布拉希耶 <span>Romain Blachier</span></Fragment> : "Romain Blachier"}</h1>
+			: <p class="site-name"><a href={getLocalePath(lang, '/')}>Romain Blachier</a> <span class="site-role">{t('nav.role')}</span></p>}
 
-		<button
-			class="nav-toggle"
-			type="button"
-			aria-expanded="false"
-			aria-controls="nav-panel"
-			aria-label={t('nav.menu')}
-		>
-			<svg viewBox="0 0 24 24" aria-hidden="true"><path class="nav-toggle-top" d="M4 7h16" /><path class="nav-toggle-mid" d="M4 12h16" /><path class="nav-toggle-bot" d="M4 17h16" /></svg>
-		</button>
+		<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">{t('nav.menu')}</button>
 
 		<div class="nav-panel" id="nav-panel">
-			<div class="internal-links">
+			<nav class="nav-links" aria-label={t('nav.main')}>
 				{navLinks.map((l) => <HeaderLink href={l.href}>{l.label}</HeaderLink>)}
-			</div>
-			<div class="nav-actions">
-				<details class="lang-dd">
-					<summary class="lang-dd-toggle" aria-label="Language · Langue · 語言">
-						<svg class="lang-dd-globe" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.2 2.5 3.3 5.5 3.3 9s-1.1 6.5-3.3 9c-2.2-2.5-3.3-5.5-3.3-9S9.8 5.5 12 3Z"/></svg><span class="lang-dd-current">{current.short}</span><svg class="lang-dd-caret" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
-					</summary>
-					<ul class="lang-dd-menu">
-						{langLinks.map((l) => (
-							<li>
-								<a
-									href={localized(l.code)}
-									data-lang={l.code}
-									class={l.code === lang ? 'active' : ''}
-									aria-current={l.code === lang ? 'true' : undefined}
-									aria-label={l.aria}
-									lang={l.code === 'zh' ? 'zh-Hant' : l.code}
-								>{l.name}</a>
-							</li>
-						))}
-					</ul>
-				</details>
-				<ul class="lang-row">
-					{langLinks.map((l) => (
-						<li>
-							<a
-								href={localized(l.code)}
-								data-lang={l.code}
-								class={l.code === lang ? 'active' : ''}
-								aria-current={l.code === lang ? 'true' : undefined}
-								aria-label={l.aria}
-								lang={l.code === 'zh' ? 'zh-Hant' : l.code}
-							>{l.name}</a>
-						</li>
-					))}
-				</ul>
-				<a href={getLocalePath(lang, '/contact')} class="btn btn-primary btn-sm nav-cta">{t('nav.cta')}</a>
-			</div>
+				<HeaderLink href={getLocalePath(lang, '/contact')}>{t('nav.cta')}</HeaderLink>
+			</nav>
+			<ul class="lang-list" aria-label="Langue / Language / 語言">
+				{langLinks.map((l) => (
+					<li>
+						<a
+							href={localized(l.code)}
+							data-lang={l.code}
+							class:list={[{ active: l.code === lang }]}
+							aria-current={l.code === lang ? 'true' : undefined}
+							aria-label={l.aria}
+							lang={l.code === 'zh' ? 'zh-Hant' : l.code}
+						>{l.name}</a>
+					</li>
+				))}
+			</ul>
 		</div>
-	</nav>
+	</div>
 </header>
-<noscript><style>.site-header .nav-panel { display: flex !important } .site-header .nav-toggle { display: none !important }</style></noscript>
+<noscript><style>@media (max-width: 767px) { .site-header { position: static !important } .site-header .nav-panel { display: block !important; position: static; grid-column: 1 / -1; padding: 0 0 1rem; border: 0 } .site-header .nav-toggle { display: none !important } }</style></noscript>
 
 <script is:inline>
 	(function () {
 		// Remember the visitor's explicit language choice so auto-detection
 		// (see BaseHead) never overrides it on later visits.
-		document.querySelectorAll('.lang-dd a[data-lang], .lang-row a[data-lang]').forEach(function (el) {
+		document.querySelectorAll('.lang-list a[data-lang]').forEach(function (el) {
 			el.addEventListener('click', function () {
 				try { localStorage.setItem('preferred-lang', el.getAttribute('data-lang')); } catch (e) {}
 			});
 		});
-		// Close the dropdown when clicking outside it.
-		document.addEventListener('click', function (e) {
-			document.querySelectorAll('details.lang-dd[open]').forEach(function (d) {
-				if (!d.contains(e.target)) d.removeAttribute('open');
-			});
-		});
 
-		// Mobile menu: the panel is collapsed under 960 px and opened by the toggle.
+		// Mobile menu: under 768 px the links fold into a panel opened by the button.
 		var header = document.querySelector('[data-nav]');
 		if (!header) return;
 		var toggle = header.querySelector('.nav-toggle');
@@ -138,11 +101,11 @@ const current = langLinks.find((l) => l.code === lang) ?? langLinks[0];
 		toggle.addEventListener('click', function () {
 			setOpen(!header.classList.contains('is-open'));
 		});
-		// A tap on the dimmed backdrop (the header's ::after) lands on the header itself.
-		header.addEventListener('click', function (e) {
-			if (e.target === header && header.classList.contains('is-open')) setOpen(false);
+		// A tap anywhere else on the page closes the panel.
+		document.addEventListener('click', function (e) {
+			if (header.classList.contains('is-open') && !header.contains(e.target)) setOpen(false);
 		});
-		// In-page anchors (e.g. #contact) must close the panel after navigating.
+		// In-page anchors must close the panel after navigating.
 		header.querySelectorAll('.nav-panel a').forEach(function (a) {
 			a.addEventListener('click', function () { setOpen(false); });
 		});
@@ -152,13 +115,8 @@ const current = langLinks.find((l) => l.code === lang) ?? langLinks[0];
 				toggle.focus();
 			}
 		});
-		window.matchMedia('(min-width: 960px)').addEventListener('change', function (mq) {
+		window.matchMedia('(min-width: 768px)').addEventListener('change', function (mq) {
 			if (mq.matches) setOpen(false);
 		});
-
-		// Thin shadow once the page has scrolled, so the bar reads as separate.
-		var onScroll = function () { header.classList.toggle('is-scrolled', window.scrollY > 8); };
-		onScroll();
-		window.addEventListener('scroll', onScroll, { passive: true });
 	})();
 </script>

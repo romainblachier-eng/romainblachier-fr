@@ -3,22 +3,20 @@ import { getLangFromUrl, useTranslations } from '../i18n/utils';
 
 interface Props {
 	lang?: 'fr' | 'en' | 'zh';
-	variant?: 'dark' | 'light';
 	/** Prefills the subject field, e.g. for a page selling one specific offer. */
 	subject?: string;
-	/** Overrides the submit button label (defaults to the site-wide "Envoyer →" translation). */
+	/** Overrides the submit button label (defaults to the site-wide "Envoyer" translation). */
 	submitLabel?: string;
 }
 
 const lang = Astro.props.lang || getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
-const variant = Astro.props.variant || 'dark';
-const subject = Astro.props.subject;
-const submitLabel = Astro.props.submitLabel || `${t('contact.send')} →`;
+const { subject } = Astro.props;
+const submitLabel = Astro.props.submitLabel || t('contact.send');
 ---
 
 <form
-	class:list={['contact-form', variant === 'light' && 'contact-form--light']}
+	class="contact-form"
 	id="contact-form"
 	action="https://formsubmit.co/ajax/4b15693e7a47a940348f4848f483bf9e"
 	method="POST"
@@ -31,17 +29,27 @@ const submitLabel = Astro.props.submitLabel || `${t('contact.send')} →`;
 	<input type="hidden" name="_captcha" value="false" />
 	<input type="hidden" name="_subject" value="[romainblachier.fr] Nouveau message" />
 	<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;height:0;width:0;border:0;padding:0" />
-	<div class="form-row">
-		<input type="text" name="name" placeholder={t('contact.name')} required />
-		<input type="email" name="email" placeholder={t('contact.email')} required />
+	<div class="field field--half">
+		<label for="contact-name">{t('contact.name')}</label>
+		<input type="text" id="contact-name" name="name" autocomplete="name" required />
 	</div>
-	<input type="text" name="subject" placeholder={t('contact.subject')} value={subject} required />
-	<textarea name="message" placeholder={t('contact.message')} required></textarea>
-	<div class="captcha-row" id="captcha-row">
-		<label id="captcha-label"></label>
-		<input type="text" id="captcha-input" placeholder={t('contact.captcha.placeholder')} required autocomplete="off" />
+	<div class="field field--half">
+		<label for="contact-email">{t('contact.email')}</label>
+		<input type="email" id="contact-email" name="email" autocomplete="email" required />
 	</div>
-	<button type="submit" id="contact-submit">{submitLabel}</button>
+	<div class="field">
+		<label for="contact-subject">{t('contact.subject')}</label>
+		<input type="text" id="contact-subject" name="subject" value={subject} required />
+	</div>
+	<div class="field">
+		<label for="contact-message">{t('contact.message')}</label>
+		<textarea id="contact-message" name="message" required></textarea>
+	</div>
+	<div class="field field--captcha">
+		<label for="captcha-input" id="captcha-label"></label>
+		<input type="text" id="captcha-input" inputmode="numeric" placeholder={t('contact.captcha.placeholder')} required autocomplete="off" />
+	</div>
+	<button type="submit" class="btn" id="contact-submit">{submitLabel}</button>
 	<div id="contact-success" class="form-feedback" style="display:none">
 		{t('contact.success')}
 	</div>
@@ -65,7 +73,7 @@ const submitLabel = Astro.props.submitLabel || `${t('contact.send')} →`;
 			e.preventDefault();
 			const input = document.getElementById('captcha-input') as HTMLInputElement;
 			if (parseInt(input.value, 10) !== answer) {
-				input.style.borderColor = '#f87171';
+				input.style.borderColor = '#991b1b';
 				input.value = '';
 				input.placeholder = ds.captchaWrong || '';
 				return;

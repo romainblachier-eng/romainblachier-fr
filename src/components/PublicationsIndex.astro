@@ -29,7 +29,7 @@ const copy = {
 			'lyon-mag': 'Chroniques Lyon Mag',
 		},
 		archives: 'Archives (avant 2020)',
-		talks: 'Toutes les conférences →',
+		talks: 'Toutes les conférences',
 	},
 	en: {
 		label: 'Filter by outlet', all: 'All outlets', more: 'More outlets',
@@ -42,7 +42,7 @@ const copy = {
 			'lyon-mag': 'Lyon Mag columns',
 		},
 		archives: 'Archive (before 2020)',
-		talks: 'All talks and conferences →',
+		talks: 'All talks and conferences',
 	},
 	zh: {
 		label: '依媒體篩選', all: '全部媒體', more: '其他媒體',
@@ -102,25 +102,31 @@ const postRow = (p: (typeof posts)[number]) => ({
 ---
 
 <div class="pubs" data-pubs>
-	<div class="pubs-filter" role="group" aria-label={copy.label}>
-		<ul class="hp-tags">
-			<li><button type="button" class="hp-tag hp-tag--hi" data-media="all" aria-pressed="true">{copy.all} <span class="pubs-count">{posts.length}</span></button></li>
+	<div class="pubs-filter" role="group" aria-labelledby="pubs-filter-title">
+		<p class="pubs-filter-title" id="pubs-filter-title">{copy.label}</p>
+		<select class="pubs-select" aria-labelledby="pubs-filter-title">
+			<option value="all">{copy.all} ({posts.length})</option>
+			{[...featured, ...others].map((m) => <option value={m.slug}>{m.name} ({m.count})</option>)}
+		</select>
+		<ul>
+			<li><button type="button" data-media="all" aria-pressed="true">{copy.all} <span class="pubs-count">{posts.length}</span></button></li>
 			{featured.map((m) => (
-				<li><button type="button" class="hp-tag" data-media={m.slug} aria-pressed="false">{m.name} <span class="pubs-count">{m.count}</span></button></li>
+				<li><button type="button" data-media={m.slug} aria-pressed="false">{m.name} <span class="pubs-count">{m.count}</span></button></li>
 			))}
 		</ul>
 		{others.length > 0 && (
-			<details class="hp-tags-more pubs-more">
+			<details class="pubs-more">
 				<summary>{copy.more} ({others.length})</summary>
-				<ul class="hp-tags">
+				<ul>
 					{others.map((m) => (
-						<li><button type="button" class="hp-tag" data-media={m.slug} aria-pressed="false">{m.name} <span class="pubs-count">{m.count}</span></button></li>
+						<li><button type="button" data-media={m.slug} aria-pressed="false">{m.name} <span class="pubs-count">{m.count}</span></button></li>
 					))}
 				</ul>
 			</details>
 		)}
 	</div>
 
+	<div class="pubs-results">
 	{sections.map((s) => (
 		<section class="pubs-sec" id={s.nature} aria-labelledby={`${s.nature}-title`} data-pubs-sec>
 			<h2 class="pubs-heading" id={`${s.nature}-title`}>{s.title}</h2>
@@ -130,7 +136,7 @@ const postRow = (p: (typeof posts)[number]) => ({
 				))}
 				{s.posts.map((p) => <PublicationRow {...postRow(p)} />)}
 			</ul>
-			{s.talks.length > 0 && copy.talks && <p class="pubs-sec-more"><a class="link-arrow" href={`${routePath('recherche', lang)}#conferences`}>{copy.talks}</a></p>}
+			{s.talks.length > 0 && copy.talks && <p class="pubs-sec-more"><a class="text-link" href={`${routePath('recherche', lang)}#conferences`}>{copy.talks}</a></p>}
 		</section>
 	))}
 
@@ -142,19 +148,17 @@ const postRow = (p: (typeof posts)[number]) => ({
 			</ul>
 		</details>
 	)}
+	</div>
 </div>
 
 <script>
 	for (const root of document.querySelectorAll<HTMLElement>('[data-pubs]')) {
 		const buttons = root.querySelectorAll<HTMLButtonElement>('.pubs-filter button[data-media]');
+		const list = root.querySelector<HTMLSelectElement>('.pubs-select')!;
 		const sections = root.querySelectorAll<HTMLElement>('[data-pubs-sec]');
-		const select = (button: HTMLButtonElement) => {
-			const media = button.dataset.media;
-			for (const b of buttons) {
-				const on = b === button;
-				b.classList.toggle('hp-tag--hi', on);
-				b.setAttribute('aria-pressed', String(on));
-			}
+		const select = (media: string) => {
+			for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.media === media));
+			list.value = media;
 			// Une rubrique sans texte du média choisi disparaît avec son titre ; les archives
 			// s'ouvrent quand elles en contiennent un.
 			for (const section of sections) {
@@ -167,17 +171,18 @@ const postRow = (p: (typeof posts)[number]) => ({
 				if (section instanceof HTMLDetailsElement) section.open = media !== 'all' && shown > 0;
 			}
 		};
-		root.querySelector('.pubs-filter')?.addEventListener('click', (event) => {
+		root.querySelector('.pubs-filter')!.addEventListener('click', (event) => {
 			const button = (event.target as Element).closest<HTMLButtonElement>('button[data-media]');
-			if (button) select(button);
+			if (button) select(button.dataset.media!);
 		});
+		list.addEventListener('change', () => select(list.value));
 		// Le fil d'Ariane des fiches mène à /publications/?media=<média>.
 		const wanted = new URLSearchParams(location.search).get('media');
 		const initial = wanted && [...buttons].find((b) => b.dataset.media === wanted);
 		if (initial) {
 			const more = initial.closest('details');
 			if (more) more.open = true;
-			select(initial);
+			select(wanted);
 		}
 	}
 </script>
