@@ -221,6 +221,8 @@ main.home { width: auto; max-width: none; margin: 0; padding: 0 }
 .home .hp-press .media-logos-inner { gap: 1.25rem 2.25rem; max-width: 76rem }
 .home .hp-press .media-logo-item img { height: 30px; filter: grayscale(100%) opacity(.65) }
 .home .hp-press .media-logo-item--wide img { height: 22px }
+/* Logos au trait (La Revue de l'Énergie, Cahiers de l'IGRAC) : plus grands et plus foncés, sinon ils s'effacent. */
+.home .hp-press .media-logo-item--outline img { height: 38px; filter: grayscale(100%) brightness(.6) opacity(.9) }
 .home .hp-press .media-logo-item:hover img { filter: none }
 
 /* Enseignement et missions */
@@ -345,6 +347,7 @@ html.reveal-ready .home .reveal:not(.is-in) { opacity: 0; transform: translateY(
 	.home .hp-press .media-logo-item { height: 30px }
 	.home .hp-press .media-logo-item img { height: 26px }
 	.home .hp-press .media-logo-item--wide img { height: 19px }
+	.home .hp-press .media-logo-item--outline img { height: 32px }
 
 	.hp-ref { padding: 1.4rem 1.25rem }
 }
