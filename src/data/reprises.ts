@@ -264,6 +264,32 @@ export const reprises: Reprise[] = [
 		attribution: 'nominative',
 	},
 	{
+		section: 'specialise',
+		auteur: 'Blue Water Brief',
+		annee: 2026,
+		titre: 'Taiwan shipping and energy watch',
+		langue: 'en',
+		support: {
+			fr: 'page de veille indépendante sur les routes maritimes et l\'énergie, en anglais, version du 25 décembre 2026',
+			en: 'independent watch page on sea routes and energy, version of 25 December 2026',
+			zh: '獨立海運航線與能源觀察網頁，英文，2026 年 12 月 25 日版本',
+		},
+		url: 'https://www.bluewaterbrief.com/#t=sit',
+		cite: [{ titre: 'Beijing was watching diesel deal', langue: 'en', media: 'Taipei Times', fiche: 'taipei-times/taipei-times-diesel-russe-sanctions-reserves-gaz' }],
+		localisation: {
+			fr: 'onglet « Chokepoints », partie « Regional watches », note datée du 21 octobre 2026',
+			en: 'tab “Chokepoints”, part “Regional watches”, note dated 21 October 2026',
+			zh: '「Chokepoints」分頁「Regional watches」部分，2026 年 10 月 21 日條目',
+		},
+		usage: 'source',
+		precision: {
+			fr: 'Reprend les chiffres de la tribune sur les réserves de pétrole et de gaz de Taïwan, leurs minimums légaux et la part du Qatar dans ses achats de gaz. La note précise qu\'il s\'agit d\'un texte d\'opinion.',
+			en: 'Uses the op-ed\'s figures on Taiwan\'s oil and gas stocks, their legal minimums and Qatar\'s share of its gas purchases. The note states that this is an opinion piece.',
+			zh: '引用該評論有關台灣石油與天然氣存量、法定最低存量及卡達供氣占比的數據，並註明其為評論文章。',
+		},
+		attribution: 'nominative',
+	},
+	{
 		section: 'presse',
 		auteur: 'Viane Eyang Obame, E.',
 		annee: 2026,
