@@ -291,6 +291,32 @@ export const reprises: Reprise[] = [
 	},
 	{
 		section: 'presse',
+		auteur: 'Avila, D.',
+		annee: 2026,
+		titre: 'Residents of Greater Libreville now draw power from Kinguélé Aval, a 35 MW hydropower plant on the Mbei River with a 47-meter dam that cost 118 billion CFA francs and is Gabon\'s first private-led power producer',
+		langue: 'en',
+		support: {
+			fr: 'Click Petróleo e Gás, site d\'information sur l\'énergie, Brésil, édition en anglais, 25 décembre 2026',
+			en: 'Click Petróleo e Gás, energy news site, Brazil, English edition, 25 December 2026',
+			zh: 'Click Petróleo e Gás，巴西能源新聞網站，英文版，2026 年 12 月 25 日',
+		},
+		url: 'https://en.clickpetroleoegas.com.br/kinguele-aval-hydropower-plant-35-mw-libreville-davila',
+		cite: [{ titre: 'Kinguélé Aval : à quelles conditions le premier barrage privé du Gabon fera école', langue: 'fr', media: 'Gabon Media Time', fiche: 'gabon-media-time/gabon-media-time-kinguele-aval-barrage-prive' }],
+		localisation: {
+			fr: 'partie « What one dam cannot fix alone »',
+			en: 'section “What one dam cannot fix alone”',
+			zh: '「What one dam cannot fix alone」一節',
+		},
+		usage: 'source',
+		precision: {
+			fr: 'S\'appuie sur la tribune pour expliquer que la production d\'une centrale au fil de l\'eau dépend des pluies, et rappelle avec elle la retenue de Tchimbélé, montrée basse en juin 2024.',
+			en: 'Draws on the op-ed to explain that the output of a run-of-river plant depends on rainfall, and follows it in recalling the low Tchimbélé reservoir shown in June 2024.',
+			zh: '引用該評論說明川流式水力電廠的發電量取決於降雨，並援引其中提及的 2024 年 6 月 Tchimbélé 水庫低水位情形。',
+		},
+		attribution: 'nominative',
+	},
+	{
+		section: 'presse',
 		auteur: 'Viane Eyang Obame, E.',
 		annee: 2026,
 		titre: 'Gabon : deux mesures pour limiter les délestages après la réforme de la SEEG',
