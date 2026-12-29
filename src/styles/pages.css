@@ -197,6 +197,7 @@ main.ip > .pub { grid-column: 1 / -1; display: grid; grid-template-columns: repe
 .pub-ref strong { font-weight: 600; color: var(--ink) }
 .pub-ref > :first-child { margin-bottom: .8rem }
 .pub-body { grid-area: 2 / 2 / auto / -1 }
+.pub-visuel { display: block; width: 100%; max-width: 16rem; height: auto; margin-top: 1.5rem }
 .chapo { max-width: 32em; margin-bottom: 1.5rem; font-size: 1.25rem; line-height: 1.5; color: var(--ink) }
 .pub-figure { margin-bottom: 1.75rem }
 /* --ratio vient de la page : la place est réservée avant que l'image arrive. */
@@ -242,4 +243,5 @@ main.ip > .pub { grid-column: 1 / -1; display: grid; grid-template-columns: repe
 	.pub-title, .pub-ref, .pub-body { grid-area: auto }
 	.pub-title { font-size: 1.75rem }
 	.pub-ref { padding: 0; margin-bottom: 1.5rem }
+	.pub-visuel { max-width: 11rem }
 }

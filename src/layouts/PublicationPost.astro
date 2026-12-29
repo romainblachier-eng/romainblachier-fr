@@ -15,6 +15,8 @@ interface Props {
 	pubDate: Date;
 	updatedDate?: Date;
 	heroImage?: any;
+	visuel?: any;
+	visuelAlt?: string;
 	media: string;
 	mediaSlug: string;
 	lienCanonique?: string;
@@ -24,7 +26,7 @@ interface Props {
 	lang?: string;
 }
 
-const { title, description, pubDate, updatedDate, heroImage, media, mediaSlug, lienCanonique, youtubeId, chapo, kind } = Astro.props;
+const { title, description, pubDate, updatedDate, heroImage, visuel, visuelAlt, media, mediaSlug, lienCanonique, youtubeId, chapo, kind } = Astro.props;
 const lang = Astro.props.lang || getLangFromUrl(Astro.url);
 const t = useTranslations(lang as 'fr' | 'en' | 'zh');
 const htmlLang = lang === 'zh' ? 'zh-Hant' : lang;
@@ -73,6 +75,7 @@ const breadcrumbSchema = {
 							? <a class="btn" href={lienCanonique} target="_blank" rel="noopener nofollow">{youtubeId ? t('publications.watch') : t('publications.external')}</a>
 							: t('publications.print_only')}
 					</p>
+					{visuel && <Image class="pub-visuel" src={visuel} alt={visuelAlt ?? title} widths={[256, 512, 768]} sizes="256px" />}
 				</div>
 				<div class="pub-body">
 					{chapo && <p class="chapo">{chapo}</p>}

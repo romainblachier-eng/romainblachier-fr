@@ -136,6 +136,17 @@ const publicationFields = [
   },
   {
     type: "string",
+    name: "visuel",
+    label: "Visuel de présentation (facultatif), ex. ../../assets/nom-du-fichier.webp",
+    description: "Affiché sous la référence, hors du corps du texte.",
+  },
+  {
+    type: "string",
+    name: "visuelAlt",
+    label: "Description du visuel (texte de remplacement)",
+  },
+  {
+    type: "string",
     name: "body",
     label: "Contenu",
     isBody: true,

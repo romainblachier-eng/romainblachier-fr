@@ -13,6 +13,9 @@ const publicationSchema = ({ image }: { image: Function }) =>
 		pubDate: z.coerce.date(),
 		updatedDate: z.coerce.date().optional(),
 		heroImage: image().optional(),
+		// Visuel de présentation, affiché sous la référence, hors du corps de la fiche.
+		visuel: image().optional(),
+		visuelAlt: z.string().optional(),
 		media: z.string(),
 		mediaSlug: z.string(),
 		// Optional: some pieces run in print only and have no online source URL.
