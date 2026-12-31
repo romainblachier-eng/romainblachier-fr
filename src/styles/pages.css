@@ -90,6 +90,13 @@ main.ip > :is(.ip-split, .pubs, .contact-grid) { grid-column: 1 / -1 }
 .ip-bio blockquote p { max-width: 42rem }
 
 /* Liste à entrées longues : un filet entre deux entrées, sur toute la largeur. */
+/* Page Presse : deux portraits visibles, entiers (crédit incrusté), cliquables */
+.ip-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); max-width: 42rem }
+.ip-photos figure { margin: 0 }
+.ip-photos > figure > a { display: block }
+.ip-photos img { display: block; width: 100%; height: auto; margin: 0 }
+.ip-photos figcaption { margin-top: .6rem; font-size: .9375rem; line-height: 1.5; text-align: left }
+
 .page-body .ip-list { max-width: none; list-style: none; padding: 0 }
 .ip-list > li { margin: 0; padding: .7rem max(0px, 100% - 42rem) .7rem 0; border-top: 1px solid var(--line) }
 .ip-list > li:first-child { padding-top: 0; border-top: 0 }
